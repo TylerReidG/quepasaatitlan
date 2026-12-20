@@ -116,7 +116,7 @@ main{flex:1;position:relative;overflow:hidden}
 .ev i:not(.pl) .pin{margin-left:5px}
 .ev img{flex:1 1 0;min-height:0;width:100%;object-fit:cover;object-position:top;border-radius:6px;margin-top:4px}
 .ev.row{padding:4px 10px;justify-content:center}
-.ev.row b{-webkit-line-clamp:1}
+.ev.row b,.ev.sm b{-webkit-line-clamp:1}
 .ev .ds{font-size:12.5px;line-height:1.28;opacity:.92;margin-top:1px;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
 .ev.wt{padding-right:calc(var(--th) + 12px)}
 .ev img.th{position:absolute;right:5px;top:5px;width:var(--th);height:var(--th);flex:none;margin:0;border-radius:7px}
@@ -388,33 +388,36 @@ function evsFor(d){const k=ymd(d);return (F.types.length?REAL.concat(HO):REAL).f
 function classOcc(){const out=[];(Array.isArray(SCHED.classes)?SCHED.classes:[]).forEach((c,ci)=>{if(!c||!Array.isArray(c.days))return;for(let n=N0;n<=N1;n++){const d=addD(T0,n);if(!c.days.includes(DOW[d.getDay()]))continue;const e=norm({...c,event_id:'class-'+ci,date:ymd(d),source:c.source||'the host\'s schedule'});if(e){e.ho=1;out.push(e)}}});return out}
 const pos=m=>(Math.max(m,H0*60)-H0*60)/60*PX;
 const isPast=e=>e.day<T0||(+e.day===+T0&&!e.ad&&e.b<=NOWM);
-const lanesFor=()=>cw<260?2:cw<430?3:cw<640?4:5;
+const lanesFor=()=>cw<430?2:cw<640?4:5;
 function bub(e,st,h,lanes,row){
   const time=fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e)),price=e.p<0?'':money(e.p),one=row||lanes===1;
   const th=e.img&&one&&h>=38?Math.min(84,h-10):0,big=e.img&&!th&&h>=150&&lanes<3;
   /* How many lines of the description fit under the title, time and price. */
-  /* The place gets its own line when the card is tall enough; on a short full-width card it sits after the time. */
-  const where=e.v||e.town,base=12+(one?(row||e.t.length<=34?17:34)+16:34+16+(price||where?16:0)),ownLine=one&&where&&!row&&h>=base+16,
+  /* What fits: a short card shows a one-line title and the time; the price and place join when there is room.
+     On a full-width card the place sits after the time, or on its own line when the card is tall enough. */
+  const where=e.v||e.town,n=Math.floor((h-10)/17),t1=one?(row||e.t.length<=34||h<62):n<4,pp=!one&&n>=3&&(price||where),
+    base=12+(t1?17:34)+16+(pp?16:0),ownLine=one&&where&&!row&&h>=base+16,
     pl=where?`<svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg>${esc(where)}`:'';
   const used=base+(ownLine?16:0),dl=!(e.bl||e.d)?0:row?(h>=60?1:0):Math.min(big?2:3,Math.floor((h-used)/16));
-  return `<button class="ev${row?' row':''}${th?' wt':''}${isPast(e)?' past':''}" data-o="${e.oid}" style="--c:${TYPES[e.type].c};${th?'--th:'+th+'px;':''}${st}"><b>${esc(e.t)}</b>`+
-    (one?`<i>${time}${price?', '+price:''}${ownLine?'':' '+pl}</i>`:`<i>${time}</i>${price||where?'<i>'+price+(where?' '+pl:'')+'</i>':''}`)+
+  return `<button class="ev${row?' row':''}${t1&&!row?' sm':''}${th?' wt':''}${isPast(e)?' past':''}" data-o="${e.oid}" style="--c:${TYPES[e.type].c};${th?'--th:'+th+'px;':''}${st}"><b>${esc(e.t)}</b>`+
+    (one?`<i>${time}${price?', '+price:''}${ownLine?'':' '+pl}</i>`:`<i>${time}</i>${pp?'<i>'+price+(where?' '+pl:'')+'</i>':''}`)+
     (ownLine?`<i class="pl">${pl}</i>`:'')+
     (dl>0?`<span class="ds" style="-webkit-line-clamp:${dl}">${esc(e.bl||e.d)}</span>`:'')+
     (th?`<img class="th" src="${e.img}" alt="" loading="lazy">`:big?`<img src="${e.img}" alt="" loading="lazy">`:'')+'</button>';
 }
 /* Events that overlap share the column in lanes. When too many overlap for the width, they stack as rows instead, each near its start time. */
 function dayHtml(l){
-  l.forEach(e=>{e.a=toMin(e.s);e.b=toMin(e.e)});
+  const MINH=46,minMin=Math.ceil(MINH/PX*60);
+  l.forEach(e=>{e.a=toMin(e.s);e.b=toMin(e.e);e.vb=Math.max(e.b,e.a+minMin)});
   l.sort((x,y)=>x.a-y.a||y.b-x.b);
   const maxL=lanesFor(),groups=[];let cur=null,floor=0,out='';
-  l.forEach(e=>{if(cur&&e.a<cur.end){cur.ev.push(e);cur.end=Math.max(cur.end,e.b)}else groups.push(cur={ev:[e],end:e.b})});
+  l.forEach(e=>{if(cur&&e.a<cur.end){cur.ev.push(e);cur.end=Math.max(cur.end,e.vb)}else groups.push(cur={ev:[e],end:e.vb})});
   groups.forEach(g=>{
     const lanes=[];
-    g.ev.forEach(e=>{let i=0;while(lanes[i]!==undefined&&lanes[i]>e.a)i++;lanes[i]=e.b;e.ln=i});
+    g.ev.forEach(e=>{let i=0;while(lanes[i]!==undefined&&lanes[i]>e.a)i++;lanes[i]=e.vb;e.ln=i});
     if(lanes.length<=maxL){
       const w=100/lanes.length;let bot=floor;
-      g.ev.forEach(e=>{const top=Math.max(pos(e.a)+1,floor),h=Math.max(30,pos(e.b)-top-1);bot=Math.max(bot,top+h+2);out+=bub(e,`top:${top}px;height:${h}px;left:calc(${w*e.ln}% + 2px);width:calc(${w}% - 4px)`,h,lanes.length)});
+      g.ev.forEach(e=>{const top=Math.max(pos(e.a)+1,floor),h=Math.max(MINH-2,pos(e.b)-top-1);bot=Math.max(bot,top+h+2);out+=bub(e,`top:${top}px;height:${h}px;left:calc(${w*e.ln}% + 2px);width:calc(${w}% - 4px)`,h,lanes.length)});
       floor=bot;
     }else{const rh=PX<60?44:62;g.ev.forEach(e=>{const top=Math.max(pos(e.a)+1,floor);floor=top+rh+2;out+=bub(e,`top:${top}px;height:${rh}px;left:2px;right:2px`,rh,9,1)})}
   });
