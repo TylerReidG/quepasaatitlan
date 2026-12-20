@@ -1,12 +1,45 @@
 [
  {
+  "name": "Blues Joel",
+  "type": "music",
+  "town": "San Marcos",
+  "title": "Guitar lessons",
+  "about": "Private guitar lessons in rock and blues at Casa Ammala, Muse and Multikulti. Q500 a month for one 1-hour class a week, at flexible times.",
+  "contact": "+502 3497 0518",
+  "link": "",
+  "posted": "2026-12-18",
+  "source": "WhatsApp events group"
+ },
+ {
+  "name": "Xibalba",
+  "type": "workshop",
+  "town": "Tzununá",
+  "title": "Art studio and sessions",
+  "about": "Community art studio below Trece Cielos. Weekly printmaking, flash tattoo, painting and zine workshops, plus private sessions.",
+  "contact": "+502 4098 8123",
+  "link": "",
+  "posted": "2026-12-18",
+  "source": "WhatsApp events group"
+ },
+ {
+  "name": "Mahadevi",
+  "type": "healing",
+  "town": "Tzununá",
+  "title": "Thai massage",
+  "about": "Thai massage of 2 hours (allow 2.5) in lower Tzununá. Q800 or US$108, with a community sliding scale. Group sessions for up to 4, and temazcal, on request.",
+  "contact": "+1 919 996 0480",
+  "link": "",
+  "posted": "2026-12-19",
+  "source": "WhatsApp events group"
+ },
+ {
   "name": "Mahana",
   "type": "healing",
   "town": "",
   "title": "Massage",
-  "about": "Massage sessions of 1 h 15 or 2 hours, blending techniques from India and Hawaii.",
+  "about": "Massage blending Lomi Lomi and Aithein bodywork, with techniques from India and Hawaii. Q550 for 75 minutes or Q900 for 2 hours.",
   "contact": "+91 81100 60167",
-  "link": "https://www.instagram.com/_voiceofthewomb_/",
+  "link": "https://www.instagram.com/_voiceofthewomb_",
   "posted": "2026-12-19",
   "source": "WhatsApp events group"
  }
