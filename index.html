@@ -91,11 +91,11 @@ main{flex:1;position:relative;overflow:hidden}
 #cal{max-width:860px;margin-inline:auto;scrollbar-width:none;scroll-snap-type:x mandatory;scroll-padding-inline-start:40px;overscroll-behavior-x:contain;touch-action:pan-y}
 .grid{display:grid;grid-template-columns:40px repeat(var(--n),var(--cw,160px));width:max-content}
 .gut{position:sticky;left:0;z-index:3;background:var(--bg)}
-.hd{position:sticky;top:0;height:60px;background:var(--bg);border-bottom:1px solid var(--line)}
-.ad{position:sticky;top:60px;z-index:2;height:34px;display:flex;gap:3px;padding:3px;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd{position:sticky;top:0;height:var(--hd,60px);background:var(--bg);border-bottom:1px solid var(--line)}
+.ad{position:sticky;top:var(--hd,60px);z-index:2;height:34px;display:flex;gap:3px;padding:3px;background:var(--bg);border-bottom:1px solid var(--line)}
 .gut .hd,.gut .ad{z-index:4}
 .noad .ad{display:none}
-.hrs{position:relative;height:calc(18 * 72px)}
+.hrs{position:relative;height:calc(18 * var(--px,72px))}
 .hrs span{position:absolute;right:6px;font-size:11px;color:var(--mute);transform:translateY(-8px)}
 .day{scroll-snap-align:start;border-left:1px solid var(--line)}
 .day .hd{z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:0 10px}
@@ -105,7 +105,7 @@ main{flex:1;position:relative;overflow:hidden}
 .day.today .hd small{color:var(--acc);font-weight:600}
 .hd .nw{font-size:11.5px;line-height:1.35;color:var(--mute);text-align:right;white-space:nowrap;overflow:hidden}
 .hd .nw svg{width:18px;height:18px;vertical-align:-4px;margin-right:5px;fill:var(--acc)}
-.body{position:relative;height:calc(18 * 72px);background:repeating-linear-gradient(to bottom,transparent 0 71px,var(--line) 71px 72px)}
+.body{position:relative;height:calc(18 * var(--px,72px));background:repeating-linear-gradient(to bottom,transparent 0 calc(var(--px,72px) - 1px),var(--line) calc(var(--px,72px) - 1px) var(--px,72px))}
 .ev{position:absolute;border:0;border-radius:10px;padding:6px 9px;overflow:hidden;text-align:left;background:var(--c);color:#fff;display:flex;flex-direction:column;gap:1px}
 .ev b{font-size:14.5px;line-height:1.18;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .ev i{font-style:normal;font-size:12.5px;line-height:1.25;opacity:.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -216,6 +216,35 @@ nav.tabs a[aria-current=page]{color:var(--lake);font-weight:700}
 :root[data-theme=dark] nav.tabs a[aria-current=page]{color:var(--ink)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) nav.tabs a[aria-current=page]{color:var(--ink)}}
 </style>
+<style>
+/* On a phone the calendar gets the screen: a slim title bar, small date and filter rows, a one-line day header and a low tab bar.
+   The hour scale is set in size() so that about ten hours fit. */
+@media (max-width:600px){
+:root{--hd:32px}
+.brand{height:calc(40px + env(safe-area-inset-top));padding:max(8px,env(safe-area-inset-top)) 12px 0}
+.brand h1{font-size:22px}
+.brand p{display:none}
+.dayrow{gap:6px;padding:5px 0 2px 8px}
+#today{height:38px;padding:0 12px;font-size:13px}
+.dp{width:40px;height:44px;border-radius:12px}
+.dp span{font-size:10.5px}
+.dp b{font-size:18px}
+.dp i{margin-top:1px}
+.chips{padding:3px 8px 6px;gap:5px}
+.chip{height:32px;padding:0 11px;font-size:13px}
+select.chip{padding-right:26px}
+.hd small{display:inline;margin-right:6px}
+.hd strong{display:inline;font-size:18px}
+.hd .nw{font-size:10.5px}
+.hd .nw br{display:none}
+.hd .nw svg{width:14px;height:14px;vertical-align:-3px;margin:0 3px 0 5px}
+.ev{padding:4px 8px;border-radius:8px}
+.ev b{font-size:13.5px}
+.ev i,.ev .ds{font-size:12px}
+nav.tabs a{flex-direction:row;justify-content:center;gap:6px;padding:0;min-height:44px;font-size:12.5px}
+nav.tabs svg{width:20px;height:20px}
+}
+</style>
 <nav class="tabs">
   <a href="#calendar" data-v="cal"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 10v11"/></svg>Calendar</a>
   <a href="#hosts" data-v="hosts"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.3c2.6.2 4.3 1.9 5 4.7"/></svg>Hosts</a>
@@ -291,7 +320,7 @@ const nawal=d=>{const n=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getD
 /* Maya numeral: a bar is five, a dot is one. */
 const mnum=n=>{const bars=Math.floor(n/5),dots=n%5;let g='';for(let i=0;i<bars;i++)g+=`<rect x="1" y="${12.4-5*i}" width="14" height="3.4" rx="1.2"/>`;for(let j=0;j<dots;j++)g+=`<circle cx="${8+(j-(dots-1)/2)*4}" cy="${13.6-5*bars}" r="1.7"/>`;return `<svg viewBox="0 0 16 16" role="img" aria-label="${n}">${g}</svg>`};
 
-const H0=6,PX=72,N0=-3,N1=45,GUT=40,DAYS=[];
+const H0=6,N0=-3,N1=45,GUT=40,DAYS=[];let PX=72;
 for(let i=N0;i<=N1;i++)DAYS.push(addD(T0,i));
 const cal=$('#cal'),strip=$('#strip'),sheet=$('#sheet'),zoom=$('#zoom');
 let REAL=[],STATE='loading',OCC={},cw=320,shown=-1,bucket=3;
@@ -325,7 +354,7 @@ function bub(e,st,h,lanes,row){
   /* The place gets its own line when the card is tall enough; on a short full-width card it sits after the time. */
   const base=12+(one?(row||e.t.length<=34?17:34)+16:34+16+(price?16:0)),where=e.v||e.town,ownLine=where&&!row&&h>=base+16,
     pl=where?`<svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg>${esc(where)}`:'';
-  const used=base+(ownLine?16:0),dl=!(e.bl||e.d)?0:row?1:Math.min(big?2:3,Math.floor((h-used)/16));
+  const used=base+(ownLine?16:0),dl=!(e.bl||e.d)?0:row?(h>=60?1:0):Math.min(big?2:3,Math.floor((h-used)/16));
   return `<button class="ev${row?' row':''}${th?' wt':''}${isPast(e)?' past':''}" data-o="${e.oid}" style="--c:${TYPES[e.type].c};${th?'--th:'+th+'px;':''}${st}"><b>${esc(e.t)}</b>`+
     (one?`<i>${time}${price?', '+price:''}${ownLine?'':' '+pl}</i>`:`<i>${time}</i>${price?'<i>'+price+'</i>':''}`)+
     (ownLine?`<i class="pl">${pl}</i>`:'')+
@@ -345,7 +374,7 @@ function dayHtml(l){
       const w=100/lanes.length;let bot=floor;
       g.ev.forEach(e=>{const top=Math.max(pos(e.a)+1,floor),h=Math.max(30,pos(e.b)-top-1);bot=Math.max(bot,top+h+2);out+=bub(e,`top:${top}px;height:${h}px;left:calc(${w*e.ln}% + 2px);width:calc(${w}% - 4px)`,h,lanes.length)});
       floor=bot;
-    }else g.ev.forEach(e=>{const top=Math.max(pos(e.a)+1,floor);floor=top+64;out+=bub(e,`top:${top}px;height:62px;left:2px;right:2px`,62,9,1)});
+    }else{const rh=PX<60?44:62;g.ev.forEach(e=>{const top=Math.max(pos(e.a)+1,floor);floor=top+rh+2;out+=bub(e,`top:${top}px;height:${rh}px;left:2px;right:2px`,rh,9,1)})}
   });
   return out;
 }
@@ -375,7 +404,15 @@ function mark(){
   [...strip.children].forEach((p,n)=>p.classList.toggle('first',n===i));
   const p=strip.children[i];if(p)strip.scrollTo({left:Math.max(0,p.offsetLeft-strip.offsetLeft-8)});
 }
-function size(){const i=shown<0?-N0:shown;cw=Math.max(200,cal.clientWidth-GUT);cal.style.setProperty('--cw',cw+'px');if(lanesFor()!==bucket){bucket=lanesFor();renderCal()}cal.scrollLeft=i*cw;shown=-1;mark()}
+function size(){
+  const i=shown<0?-N0:shown;cw=Math.max(200,cal.clientWidth-GUT);cal.style.setProperty('--cw',cw+'px');
+  /* Hour height: 72px on wide screens; on a phone, whatever makes about ten hours fit under the day header. */
+  const want=innerWidth<=600?Math.round(Math.min(72,Math.max(38,(cal.clientHeight-32)/10))):72,hrsTop=cal.scrollTop/PX;
+  const rescale=Math.abs(want-PX)>=3;
+  if(rescale){PX=want;document.documentElement.style.setProperty('--px',PX+'px');bucket=-1}
+  if(lanesFor()!==bucket){bucket=lanesFor();renderCal()}
+  cal.scrollLeft=i*cw;if(rescale)cal.scrollTop=hrsTop*PX;shown=-1;mark()
+}
 const goDay=i=>cal.scrollTo({left:Math.max(0,Math.min(i,DAYS.length-1))*cw,behavior:'smooth'});
 /* Open on what is on now: an hour back, or just above today's next event if that is later. */
 const toNow=()=>{const k=ymd(T0),up=REAL.filter(o=>o.date===k&&!o.ad&&toMin(o.e)>NOWM).map(o=>toMin(o.s)),top=up.length?Math.max(NOWM-60,Math.min(...up)-30):NOWM-60;cal.scrollTop=Math.max(0,(top/60-H0)*PX)};
