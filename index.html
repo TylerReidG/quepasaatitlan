@@ -134,10 +134,19 @@ main{flex:1;position:relative;overflow:hidden}
 .pane h2{font:400 32px/1.05 var(--disp);margin:0 0 4px}
 .lead{color:var(--mute);margin:0 0 16px}
 #q{width:100%;height:48px;border-radius:14px;border:1px solid var(--line);background:var(--soft);padding:0 14px;font-size:16px;margin-bottom:6px}
-.host{padding:16px 0;border-bottom:1px solid var(--line)}
-.host h3{margin:0;font-size:18px;line-height:1.25}
-.host p{margin:2px 0 8px;font-size:14px;color:var(--mute)}
+.host{border-bottom:1px solid var(--line)}
+.host summary{display:flex;align-items:center;gap:10px;min-height:54px;cursor:pointer;list-style:none;font-size:17px;font-weight:600;line-height:1.25}
+.host summary::-webkit-details-marker{display:none}
+.host summary span{flex:1;min-width:0}
+.host summary small{flex:none;font-size:13px;font-weight:500;color:var(--mute)}
+.host summary svg{flex:none;width:20px;height:20px;fill:none;stroke:var(--mute);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
+.host[open] summary svg{transform:rotate(180deg)}
+.host .hb{padding:0 0 14px}
+.host .hb p{margin:0 0 8px;font-size:14px;color:var(--mute)}
+.host h4{margin:8px 0 2px;font-size:12.5px;font-weight:600;color:var(--mute)}
 .host ul{list-style:none;margin:0;padding:0}
+.host .hl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.host .hl a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--ink);text-decoration:none}
 .host li button{width:100%;min-height:44px;border:0;background:none;padding:6px 0;text-align:left;display:grid;grid-template-columns:10px minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
 .host li i{width:10px;height:10px;border-radius:50%;background:var(--c)}
 .host li span{display:block;font-size:13px;color:var(--mute)}
@@ -145,7 +154,7 @@ main{flex:1;position:relative;overflow:hidden}
   <div class="view" id="hosts" hidden>
     <div class="pane">
       <h2>Hosts</h2>
-      <p class="lead">The people and places behind the events, with what they have coming up.</p>
+      <p class="lead">Tap a host to see what is coming up and their regular classes.</p>
       <input id="q" type="search" placeholder="Search a host or place" aria-label="Search hosts">
       <div id="hlist"></div>
     </div>
@@ -326,6 +335,8 @@ const H0=6,N0=-3,N1=45,GUT=40,DAYS=[];let PX=72;
 for(let i=N0;i<=N1;i++)DAYS.push(addD(T0,i));
 const cal=$('#cal'),strip=$('#strip'),sheet=$('#sheet'),zoom=$('#zoom');
 let REAL=[],STATE='loading',OCC={},cw=320,shown=-1,bucket=3;
+/* Regular classes (a host's weekly schedule). They fill the Hosts page, and join the calendar only when a type filter is on, so the open calendar stays for events. */
+let SCHED={hosts:{},classes:[]},HO=[],HOCC={};const OPEN=new Set(),DOW=['sun','mon','tue','wed','thu','fri','sat'];
 let F=store.get('qp-f',{types:[],town:'all'}),SUBS=store.get('qp-subs',[]);
 if(!F||!Array.isArray(F.types))F={types:[],town:'all'};
 
@@ -345,7 +356,8 @@ function norm(r){
     from:String(r.source||'').slice(0,40),bl:String(r.blurb||'').slice(0,90),ct:contactUrl(r.contact),t:String(r.title||'Event'),type:ty,s:s,e:e,p:p,v:String(r.place||''),town:String(r.town||''),hn:String(r.host||''),url:String(r.link||''),d:String(r.description||'')};
 }
 const pass=e=>(!F.types.length||F.types.includes(e.type))&&(F.town==='all'||e.town===F.town);
-function evsFor(d){const k=ymd(d);return REAL.filter(o=>o.date===k&&pass(o)).map(t=>({...t,oid:t.id+'_'+k,day:d}))}
+function evsFor(d){const k=ymd(d);return (F.types.length?REAL.concat(HO):REAL).filter(o=>o.date===k&&pass(o)).map(t=>({...t,oid:t.id+'_'+k,day:d}))}
+function classOcc(){const out=[];(Array.isArray(SCHED.classes)?SCHED.classes:[]).forEach((c,ci)=>{if(!c||!Array.isArray(c.days))return;for(let n=N0;n<=N1;n++){const d=addD(T0,n);if(!c.days.includes(DOW[d.getDay()]))continue;const e=norm({...c,event_id:'class-'+ci,date:ymd(d),source:c.source||'the host\'s schedule'});if(e){e.ho=1;out.push(e)}}});return out}
 const pos=m=>(Math.max(m,H0*60)-H0*60)/60*PX;
 const isPast=e=>e.day<T0||(+e.day===+T0&&!e.ad&&e.b<=NOWM);
 const lanesFor=()=>cw<260?2:cw<430?3:cw<640?4:5;
@@ -354,11 +366,11 @@ function bub(e,st,h,lanes,row){
   const th=e.img&&one&&h>=38?Math.min(84,h-10):0,big=e.img&&!th&&h>=150&&lanes<3;
   /* How many lines of the description fit under the title, time and price. */
   /* The place gets its own line when the card is tall enough; on a short full-width card it sits after the time. */
-  const base=12+(one?(row||e.t.length<=34?17:34)+16:34+16+(price?16:0)),where=e.v||e.town,ownLine=where&&!row&&h>=base+16,
+  const where=e.v||e.town,base=12+(one?(row||e.t.length<=34?17:34)+16:34+16+(price||where?16:0)),ownLine=one&&where&&!row&&h>=base+16,
     pl=where?`<svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg>${esc(where)}`:'';
   const used=base+(ownLine?16:0),dl=!(e.bl||e.d)?0:row?(h>=60?1:0):Math.min(big?2:3,Math.floor((h-used)/16));
   return `<button class="ev${row?' row':''}${th?' wt':''}${isPast(e)?' past':''}" data-o="${e.oid}" style="--c:${TYPES[e.type].c};${th?'--th:'+th+'px;':''}${st}"><b>${esc(e.t)}</b>`+
-    (one?`<i>${time}${price?', '+price:''}${ownLine?'':' '+pl}</i>`:`<i>${time}</i>${price?'<i>'+price+'</i>':''}`)+
+    (one?`<i>${time}${price?', '+price:''}${ownLine?'':' '+pl}</i>`:`<i>${time}</i>${price||where?'<i>'+price+(where?' '+pl:'')+'</i>':''}`)+
     (ownLine?`<i class="pl">${pl}</i>`:'')+
     (dl>0?`<span class="ds" style="-webkit-line-clamp:${dl}">${esc(e.bl||e.d)}</span>`:'')+
     (th?`<img class="th" src="${e.img}" alt="" loading="lazy">`:big?`<img src="${e.img}" alt="" loading="lazy">`:'')+'</button>';
@@ -420,7 +432,7 @@ const goDay=i=>cal.scrollTo({left:Math.max(0,Math.min(i,DAYS.length-1))*cw,behav
 const toNow=()=>{const k=ymd(T0),up=REAL.filter(o=>o.date===k&&!o.ad&&toMin(o.e)>NOWM).map(o=>toMin(o.s)),top=up.length?Math.max(NOWM-60,Math.min(...up)-30):NOWM-60;cal.scrollTop=Math.max(0,(top/60-H0)*PX)};
 
 function renderFilters(){
-  const have=new Set(REAL.map(e=>e.type));F.types.forEach(t=>have.add(t));
+  const have=new Set(REAL.concat(HO).map(e=>e.type));F.types.forEach(t=>have.add(t));
   const towns=['all','San Marcos','Tzununá'];
   $('#chips').innerHTML=`<select class="chip" id="town" aria-label="Town">${towns.map(t=>`<option value="${t}"${F.town===t?' selected':''}>${t==='all'?'All towns':t}</option>`).join('')}</select>`+
     `<button class="chip all" style="--c:var(--ink)" data-k="" aria-pressed="${!F.types.length}">All</button>`+
@@ -445,7 +457,7 @@ cal.addEventListener('click',e=>{const b=e.target.closest('.ev');if(b)openSheet(
 
 /* Event details */
 function openSheet(oid){
-  const e=OCC[oid];if(!e)return;
+  const e=OCC[oid]||HOCC[oid];if(!e)return;
   const t=TYPES[e.type],when=e.ad?'Time not posted':e.ne?'From '+fmtT(e.s):fmtT(e.s)+' – '+fmtT(e.e);
   const where=[e.v,e.town].filter(Boolean).join(', ')||'Place not posted';
   const how=/wa\.me\//.test(e.ct)?'Message the host on WhatsApp':/instagram\.com\//.test(e.ct)?'Message the host on Instagram':'Contact the host';
@@ -483,14 +495,32 @@ addEventListener('keydown',e=>{if(e.key==='Escape'){if(!zoom.hidden)closeZoom();
 
 /* Hosts, built from the events themselves */
 function renderHosts(){
-  const q=$('#q').value.trim().toLowerCase(),today=ymd(T0),by=new Map();
-  REAL.filter(e=>e.hn&&e.date>=today).sort((a,b)=>(a.date+a.s).localeCompare(b.date+b.s)).forEach(e=>{if(!by.has(e.hn))by.set(e.hn,[]);by.get(e.hn).push(e)});
-  const list=[...by].filter(([n,ev])=>!q||(n+' '+ev.map(e=>e.v+' '+e.t).join(' ')).toLowerCase().includes(q)).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
-  $('#hlist').innerHTML=list.length?list.map(([n,ev])=>`<article class="host"><h3>${esc(n)}</h3><p>${ev.length} upcoming event${ev.length>1?'s':''}</p><ul>${ev.map(e=>{const d=new Date(+e.date.slice(0,4),+e.date.slice(5,7)-1,+e.date.slice(8,10));return `<li><button data-up="${e.id}_${e.date}" style="--c:${TYPES[e.type].c}"><i></i><div>${esc(e.t)}<span>${fmtD(d)}${e.ad?'':', '+fmtT(e.s)}${e.v?' at '+esc(e.v):''}</span></div></button></li>`}).join('')}</ul></article>`).join('')
+  const q=$('#q').value.trim().toLowerCase(),today=ymd(T0),by=new Map(),info=SCHED.hosts&&typeof SCHED.hosts==='object'?SCHED.hosts:{};
+  const live=e=>e.date>today||(e.date===today&&(e.ad||toMin(e.e)>NOWM)),get=n=>{if(!by.has(n))by.set(n,{ev:[],cl:[]});return by.get(n)};
+  HOCC={};
+  REAL.filter(e=>(e.hn||e.v)&&live(e)).sort((a,b)=>(a.date+a.s).localeCompare(b.date+b.s)).forEach(e=>get(e.hn||e.v).ev.push(e));
+  /* A class shows once per weekday and time, with its next date. */
+  HO.filter(live).sort((a,b)=>(a.date+a.s).localeCompare(b.date+b.s)).forEach(e=>{const g=get(e.hn||e.v);if(g.cl.length<60)g.cl.push(e)});
+  Object.keys(info).forEach(n=>get(n));
+  const day=e=>new Date(+e.date.slice(0,4),+e.date.slice(5,7)-1,+e.date.slice(8,10));
+  const row=(e,ho)=>{const oid=e.id+'_'+e.date;if(ho)HOCC[oid]={...e,oid:oid,day:day(e)};return `<li><button ${ho?'data-ho':'data-up'}="${oid}" style="--c:${TYPES[e.type].c}"><i></i><div>${esc(e.t)}<span>${fmtD(day(e))}${e.ad?'':', '+fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e))}${e.v&&e.v!==(e.hn||e.v)?' at '+esc(e.v):''}</span></div></button></li>`};
+  const list=[...by].filter(([n,g])=>!q||(n+' '+g.ev.concat(g.cl).map(e=>e.v+' '+e.t).join(' ')).toLowerCase().includes(q)).sort((a,b)=>(b[1].ev.length+b[1].cl.length?1:0)-(a[1].ev.length+a[1].cl.length?1:0)||a[0].localeCompare(b[0]));
+  $('#hlist').innerHTML=list.length?list.map(([n,g])=>{
+    const h=info[n]&&typeof info[n]==='object'?info[n]:{},sch=/^https:\/\//.test(String(h.schedule||''))?String(h.schedule):'',ct=contactUrl(h.contact),next=g.cl.filter(e=>e.date<=ymd(addD(T0,6)));
+    const count=g.ev.length?g.ev.length+' event'+(g.ev.length>1?'s':''):next.length?'Classes':'';
+    return `<details class="host" data-h="${esc(n)}"${OPEN.has(n)?' open':''}><summary><span>${esc(n)}</span><small>${count}</small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="hb">`+
+      (h.about?`<p>${esc(String(h.about).slice(0,160))}</p>`:'')+
+      (g.ev.length?`<h4>Coming up</h4><ul>${g.ev.map(e=>row(e,0)).join('')}</ul>`:'')+
+      (next.length?`<h4>Regular classes, next 7 days</h4><ul>${next.map(e=>row(e,1)).join('')}</ul>`:'')+
+      (!g.ev.length&&!next.length?'<p>Nothing posted for the coming days.</p>':'')+
+      (sch||ct?`<div class="hl">${sch?`<a href="${esc(sch)}" target="_blank" rel="noopener">Full schedule on the host's page</a>`:''}${ct?`<a href="${esc(ct)}" target="_blank" rel="noopener">${/wa\.me\//.test(ct)?'Message on WhatsApp':'Contact the host'}</a>`:''}</div>`:'')+
+      '</div></details>'}).join('')
     :`<p class="note" style="margin-top:14px">${STATE==='loading'?'Loading hosts…':q?'No host matches that search.':'No upcoming events have a host listed yet.'}</p>`;
 }
+$('#hlist').addEventListener('toggle',e=>{const n=e.target.dataset&&e.target.dataset.h;if(n)e.target.open?OPEN.add(n):OPEN.delete(n)},true);
 $('#q').addEventListener('input',renderHosts);
 $('#hlist').addEventListener('click',e=>{
+  const c=e.target.closest('[data-ho]');if(c){openSheet(c.dataset.ho);return}
   const b=e.target.closest('[data-up]');if(!b)return;const oid=b.dataset.up,k=oid.slice(-10);
   if(!OCC[oid]){F={types:[],town:'all'};store.set('qp-f',F);renderFilters();renderCal()}
   location.hash='calendar';const i=DAYS.findIndex(d=>ymd(d)===k);
@@ -570,7 +600,7 @@ addEventListener('hashchange',route);
 renderStrip();renderFilters();renderCal();renderHosts();renderSubs();route();
 new ResizeObserver(()=>{if(!cal.hidden)size()}).observe(cal);
 requestAnimationFrame(()=>{size();toNow()});
-Promise.all([fetch('events.json',{cache:'no-store'}).then(r=>r.json()),fetch('posters.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('events-web.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[]),fetch('blurbs.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('contacts.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('contacts-venues.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({}))]).then(([a,pm,wb,bm,cm,vm])=>{
+Promise.all([fetch('events.json',{cache:'no-store'}).then(r=>r.json()),fetch('posters.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('events-web.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[]),fetch('blurbs.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('contacts.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('contacts-venues.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('schedules.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({}))]).then(([a,pm,wb,bm,cm,vm,sc])=>{
   if(!Array.isArray(a))throw 0;
   const m=pm&&typeof pm==='object'?pm:{};
   const b=bm&&typeof bm==='object'?bm:{},add=(r,k,map)=>r&&typeof r==='object'&&!r[k]&&Object.hasOwn(map,String(r.event_id))?{...r,[k]:map[r.event_id]}:r;
@@ -580,6 +610,7 @@ Promise.all([fetch('events.json',{cache:'no-store'}).then(r=>r.json()),fetch('po
   /* Events found on the web join the list unless the WhatsApp feed already has them. */
   const key=e=>e.date+'|'+e.t.toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,12),seen=new Set(REAL.flatMap(e=>[e.id,key(e)]));
   (Array.isArray(wb)?wb:[]).map(norm).filter(Boolean).forEach(e=>{if(!seen.has(e.id)&&!seen.has(key(e))){seen.add(e.id);seen.add(key(e));REAL.push(e)}});
+  if(sc&&typeof sc==='object'){SCHED=sc;HO=classOcc()}
   STATE='ok';renderFilters();renderCal();renderHosts();if(idx()===-N0)toNow();
 }).catch(()=>{STATE='error';renderCal();renderHosts()});
 }

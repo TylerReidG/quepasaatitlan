@@ -1,0 +1,118 @@
+{
+ "hosts": {
+  "Eagle's Nest Atitlán": {
+   "about": "Yoga and movement classes most days, from early morning. Drop-in from US$15. Class times are on their page.",
+   "schedule": "https://eaglesnestatitlan.com/yoga-classes",
+   "contact": "+1 737 383 1831"
+  },
+  "Kawoq Forest": {
+   "about": "The Yoga Forest. Daily meditation and yoga in the hills, about 20 minutes on foot above town. Drop-ins welcome.",
+   "schedule": "https://kawoqforest.com",
+   "contact": "+502 3301 1835"
+  },
+  "Doron Yoga & Zen Center": {
+   "about": "Daily morning yoga, meditation and pranayama. Not held when a private event is on.",
+   "schedule": "https://doronyoga.secure.retreat.guru/program/drop-ins-buddha-cafe/"
+  },
+  "Las Pirámides del Ka": {
+   "about": "Meditation centre. Yoga and meditation classes at Q100 each. Ask there for the times."
+  }
+ },
+ "classes": [
+  {
+   "host": "Kawoq Forest",
+   "place": "Kawoq Forest",
+   "town": "San Marcos",
+   "title": "Morning Meditation",
+   "type": "healing",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "07:30",
+   "end": "08:00",
+   "price_q": "",
+   "link": "https://kawoqforest.com",
+   "contact": "+502 3301 1835",
+   "blurb": "Daily sit before yoga",
+   "description": "Daily morning meditation at Kawoq Forest (The Yoga Forest). The forest is about 20 minutes on foot above San Marcos.",
+   "source": "kawoqforest.com"
+  },
+  {
+   "host": "Kawoq Forest",
+   "place": "Kawoq Forest",
+   "town": "San Marcos",
+   "title": "Energizing Yoga",
+   "type": "yoga",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "08:00",
+   "end": "09:30",
+   "price_q": 190,
+   "link": "https://kawoqforest.com",
+   "contact": "+502 3301 1835",
+   "blurb": "Daily morning class, all levels",
+   "description": "Daily morning yoga at Kawoq Forest (The Yoga Forest), all levels, drop-ins welcome. About 20 minutes on foot above San Marcos.",
+   "source": "kawoqforest.com"
+  },
+  {
+   "host": "Kawoq Forest",
+   "place": "Kawoq Forest",
+   "town": "San Marcos",
+   "title": "Restorative Yoga",
+   "type": "yoga",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "15:00",
+   "end": "16:30",
+   "price_q": 190,
+   "link": "https://kawoqforest.com",
+   "contact": "+502 3301 1835",
+   "blurb": "Daily slow afternoon class",
+   "description": "Daily afternoon restorative yoga at Kawoq Forest (The Yoga Forest), drop-ins welcome. About 20 minutes on foot above San Marcos.",
+   "source": "kawoqforest.com"
+  },
+  {
+   "host": "Doron Yoga & Zen Center",
+   "place": "Doron Yoga & Zen Center",
+   "town": "Tzununá",
+   "title": "Morning Yoga, Meditation and Pranayama",
+   "type": "yoga",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "07:00",
+   "end": "08:55",
+   "price_q": 100,
+   "link": "https://doronyoga.secure.retreat.guru/program/drop-ins-buddha-cafe/",
+   "blurb": "Daily drop-in practice",
+   "description": "Daily drop-in yoga, meditation and pranayama with the Doron Yoga staff. Not held when a private event is on. Breakfast afterwards if you ask ahead.",
+   "source": "doronyoga.com"
+  }
+ ]
+}
