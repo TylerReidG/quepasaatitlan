@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Qué Pasa San Marcos</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="All events in San Marcos La Laguna and Tzununá, Lake Atitlán, in one calendar.">
+<meta name="theme-color" content="#ead9bd">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Qué Pasa">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Lake Atitlan identity: pumice sand ground, basalt ink, deep lake teal, clay accent, and the three volcanoes in the header. Marcellus for names and dates, Figtree for everything else. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e7,#1b1714);--ink:light-dark(#2a2420,#f1eadd);--mute:light-dark(#6f655a,#a89c8c);--line:light-dark(#e2d8c6,#352e28);--soft:light-dark(#ece4d4,#27211d);--lake:light-dark(#1f5f6b,#1d5560);--acc:light-dark(#b5523a,#e08a5f);--disp:Marcellus,Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.note{font-size:13px;color:var(--mute)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.brand{flex:none;position:relative;height:104px;padding:max(12px,env(safe-area-inset-top)) 16px 0;overflow:hidden;--sky:light-dark(#ead9bd,#231d19);--sun:light-dark(#d98a4e,#e7c79a);--v1:light-dark(#a6a892,#3d3b33);--v2:light-dark(#7f8566,#302f28);--v3:light-dark(#565b41,#24241e);--w1:light-dark(#2c6e78,#123b43);--w2:light-dark(#7db1b3,#2c666e);background:var(--sky)}
+.brand::before{content:"";position:absolute;left:0;right:0;bottom:0;height:18.2%;background:var(--w1)}
+.brand svg{position:absolute;right:0;bottom:0;height:100%;width:auto;aspect-ratio:400/110}
+.brand h1{position:relative;margin:0;font:400 34px/1 var(--disp);letter-spacing:.01em;white-space:nowrap}
+.brand p{position:relative;margin:5px 0 0;font-size:13px;white-space:nowrap}
+@media (max-height:700px){.brand{height:84px}.brand p{display:none}}
+</style>
+<header class="brand">
+  <svg viewBox="0 0 400 110" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+    <circle cx="300" cy="30" r="12" style="fill:var(--sun)"/>
+    <path d="M120 110Q180 72 212 30Q219 23 226 30Q262 72 320 110Z" style="fill:var(--v1)"/>
+    <path d="M190 110Q232 82 256 54Q261 49 266 54Q270 57 274 53Q279 48 285 54Q312 84 350 110Z" style="fill:var(--v2)"/>
+    <path d="M268 110Q322 74 352 26Q360 16 368 26Q386 52 400 70L400 110Z" style="fill:var(--v3)"/>
+    <rect y="90" width="400" height="20" style="fill:var(--w1)"/>
+    <path d="M24 97h70M150 102h90M286 96h64M60 105h40M330 104h50" style="stroke:var(--w2);stroke-width:1.400;stroke-linecap:round;fill:none"/>
+  </svg>
+  <h1>Qué Pasa</h1>
+  <p>San Marcos and Tzununá, Lake Atitlán</p>
+</header>
+
+<style>
+#bar{flex:none;border-bottom:1px solid var(--line)}
+.dayrow{display:flex;align-items:center;gap:8px;padding:10px 0 4px 12px}
+#today{flex:none;height:44px;padding:0 15px;border-radius:22px;border:1px solid var(--line);background:var(--bg);font-weight:600;font-size:14px}
+#strip{flex:1;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-right:12px;scroll-behavior:smooth}
+#strip::-webkit-scrollbar,.chips::-webkit-scrollbar,#cal::-webkit-scrollbar{display:none}
+.dp{flex:none;width:44px;height:54px;border:0;border-radius:14px;background:none;display:grid;justify-items:center;align-content:center}
+.dp span{font-size:11.5px;line-height:1.2;color:var(--mute)}
+.dp b{font:400 20px/1.1 var(--disp)}
+.dp i{width:4px;height:4px;margin-top:2px;border-radius:50%}
+.dp.has i{background:var(--acc)}
+.dp.tdy b{color:var(--acc)}
+.dp.first{background:var(--lake);color:#fff}
+.dp.first span{color:#fff;opacity:.8}
+.dp.first b{color:#fff}
+.dp.first.has i{background:#fff}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:6px 12px 10px;scrollbar-width:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);font-size:14px;white-space:nowrap}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.chip[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff;font-weight:600}
+.chip[aria-pressed=true] i{background:#fff}
+.chip.all[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+select.chip{appearance:none;-webkit-appearance:none;padding-right:30px;font-size:16px;background:linear-gradient(45deg,transparent 50%,currentColor 50%) calc(100% - 17px) 54%/5px 5px no-repeat,linear-gradient(135deg,currentColor 50%,transparent 50%) calc(100% - 12px) 54%/5px 5px no-repeat,var(--bg)}
+</style>
+<div id="bar">
+  <div class="dayrow">
+    <button id="today">Today</button>
+    <div id="strip" aria-label="Choose a day"></div>
+  </div>
+  <div class="chips" id="chips"></div>
+</div>
+
+<style>
+main{flex:1;position:relative;overflow:hidden}
+.view{position:absolute;inset:0;overflow:auto}
+.view[hidden]{display:none}
+#cal{max-width:860px;margin-inline:auto;scrollbar-width:none;scroll-snap-type:x mandatory;scroll-padding-inline-start:40px;overscroll-behavior-x:contain;touch-action:pan-y}
+.grid{display:grid;grid-template-columns:40px repeat(var(--n),var(--cw,160px));width:max-content}
+.gut{position:sticky;left:0;z-index:3;background:var(--bg)}
+.hd{position:sticky;top:0;height:60px;background:var(--bg);border-bottom:1px solid var(--line)}
+.ad{position:sticky;top:60px;z-index:2;height:34px;display:flex;gap:3px;padding:3px;background:var(--bg);border-bottom:1px solid var(--line)}
+.gut .hd,.gut .ad{z-index:4}
+.noad .ad{display:none}
+.hrs{position:relative;height:calc(18 * 72px)}
+.hrs span{position:absolute;right:6px;font-size:11px;color:var(--mute);transform:translateY(-8px)}
+.day{scroll-snap-align:start;border-left:1px solid var(--line)}
+.day .hd{z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:0 10px}
+.hd small{display:block;font-size:12px;line-height:1.25;color:var(--mute)}
+.hd strong{display:block;font:400 25px/1.05 var(--disp);white-space:nowrap}
+.hd strong span{font:500 13px/1 Figtree,system-ui,sans-serif;color:var(--mute);margin-left:4px}
+.day.today .hd small{color:var(--acc);font-weight:600}
+.hd .nw{font-size:11.5px;line-height:1.35;color:var(--mute);text-align:right;white-space:nowrap;overflow:hidden}
+.hd .nw svg{width:18px;height:18px;vertical-align:-4px;margin-right:5px;fill:var(--acc)}
+.body{position:relative;height:calc(18 * 72px);background:repeating-linear-gradient(to bottom,transparent 0 71px,var(--line) 71px 72px)}
+.ev{position:absolute;border:0;border-radius:10px;padding:6px 9px;overflow:hidden;text-align:left;background:var(--c);color:#fff;display:flex;flex-direction:column;gap:1px}
+.ev b{font-size:14.5px;line-height:1.18;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ev i{font-style:normal;font-size:12.5px;line-height:1.25;opacity:.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ev .pin{width:11px;height:11px;flex:none;vertical-align:-1.5px;margin-right:2px;fill:none;stroke:currentColor;stroke-width:2.2}
+.ev i:not(.pl) .pin{margin-left:5px}
+.ev img{flex:1 1 0;min-height:0;width:100%;object-fit:cover;object-position:top;border-radius:6px;margin-top:4px}
+.ev.row{padding:4px 10px;justify-content:center}
+.ev.row b{-webkit-line-clamp:1}
+.ev .ds{font-size:12.5px;line-height:1.28;opacity:.92;margin-top:1px;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+.ev.wt{padding-right:calc(var(--th) + 12px)}
+.ev img.th{position:absolute;right:5px;top:5px;width:var(--th);height:var(--th);flex:none;margin:0;border-radius:7px}
+.ev.past{opacity:.5}
+.ad .ev{position:static;flex:1 1 0;padding:3px 9px;justify-content:center}
+.ad .ev b{-webkit-line-clamp:1;font-size:12px}
+.now{position:absolute;left:0;right:0;height:2px;background:var(--acc);z-index:1;pointer-events:none}
+.now::before{content:"";position:absolute;left:-5px;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.none{position:absolute;top:30px;left:10px;right:10px;margin:0;text-align:center;font-size:13px;color:var(--mute)}
+</style>
+<main>
+  <div class="view" id="cal" tabindex="0" aria-label="Day calendar"></div>
+
+<style>
+.pane{max-width:720px;margin:0 auto;padding:20px 16px 30px}
+.pane h2{font:400 32px/1.05 var(--disp);margin:0 0 4px}
+.lead{color:var(--mute);margin:0 0 16px}
+#q{width:100%;height:48px;border-radius:14px;border:1px solid var(--line);background:var(--soft);padding:0 14px;font-size:16px;margin-bottom:6px}
+.host{padding:16px 0;border-bottom:1px solid var(--line)}
+.host h3{margin:0;font-size:18px;line-height:1.25}
+.host p{margin:2px 0 8px;font-size:14px;color:var(--mute)}
+.host ul{list-style:none;margin:0;padding:0}
+.host li button{width:100%;min-height:44px;border:0;background:none;padding:6px 0;text-align:left;display:grid;grid-template-columns:10px minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
+.host li i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.host li span{display:block;font-size:13px;color:var(--mute)}
+</style>
+  <div class="view" id="hosts" hidden>
+    <div class="pane">
+      <h2>Hosts</h2>
+      <p class="lead">The people and places behind the events, with what they have coming up.</p>
+      <input id="q" type="search" placeholder="Search a host or place" aria-label="Search hosts">
+      <div id="hlist"></div>
+    </div>
+  </div>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.steps li{background:var(--soft);border-radius:14px;padding:12px;font-size:14px;line-height:1.3}
+.steps strong{display:block;font:400 18px/1.2 var(--disp);margin-bottom:2px}
+form{display:grid;gap:14px}
+label{display:grid;gap:5px;font-size:14px;font-weight:600}
+label small{font-weight:400;color:var(--mute)}
+.f2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+form input,form select,form textarea{height:48px;border-radius:12px;border:1px solid var(--line);background:var(--soft);padding:0 12px;font-size:16px;font-weight:400;width:100%}
+form textarea{height:auto;min-height:88px;padding:10px 12px;resize:vertical}
+.err{color:var(--acc);font-size:14px;font-weight:600;margin:0;min-height:1px}
+.go{display:grid;place-items:center;width:100%;min-height:52px;padding:8px 16px;border:0;border-radius:26px;background:var(--acc);color:#fff;font-weight:700;font-size:16px;text-decoration:none;text-align:center}
+:root[data-theme=dark] .go{color:#2a2420}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .go{color:#2a2420}}
+:root .go.alt.alt{margin-top:10px;background:none;color:var(--ink);border:1.5px solid var(--ink)}
+.subs{margin-top:26px}
+.subs h3{font:400 22px/1.2 var(--disp);margin:0 0 8px}
+.sub{border-bottom:1px solid var(--line);padding:10px 0;font-size:14px}
+.sub strong{font-size:15px}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:10px;background:var(--soft);margin-left:6px}
+</style>
+  <div class="view" id="submit" hidden>
+    <div class="pane">
+      <h2>Add your event</h2>
+      <p class="lead">Free to list. Tell us what, when, where and the price.</p>
+      <ol class="steps">
+        <li><strong>1. Send</strong>At least 3 days before the event.</li>
+        <li><strong>2. Check</strong>We confirm it with you.</li>
+        <li><strong>3. Live</strong>It shows on the calendar.</li>
+      </ol>
+      <form id="form" novalidate>
+        <label>Event name<input id="f-title" required maxlength="60" placeholder="Sunset sound bath"></label>
+        <div class="f2">
+          <label>Type<select id="f-type"></select></label>
+          <label>Town<select id="f-town"><option>San Marcos</option><option>Tzununá</option></select></label>
+        </div>
+        <div class="f2">
+          <label>Date<input id="f-date" type="date" required></label>
+          <label>Starts<input id="f-start" type="time" required value="18:00"></label>
+          <label>Ends<input id="f-end" type="time" required value="19:30"></label>
+        </div>
+        <div class="f2">
+          <label>Price in quetzales <small>0 if free</small><input id="f-price" type="number" min="0" step="5" inputmode="numeric" value="0"></label>
+          <label>Place<input id="f-place" required maxlength="60" placeholder="Venue name"></label>
+        </div>
+        <label>Short description <small id="f-left">200 characters left</small><textarea id="f-desc" maxlength="200" required placeholder="What happens, who it is for, what to bring."></textarea></label>
+        <div class="f2">
+          <label>Your name<input id="f-host" required maxlength="50"></label>
+          <label>WhatsApp number<input id="f-wa" type="tel" required inputmode="tel" placeholder="+502 5555 0000"></label>
+        </div>
+        <p class="err" id="ferr" role="alert"></p>
+        <button class="go" type="submit">Send for review</button>
+        <p class="note" style="margin:0">This form is a preview. Your event is saved on this phone only and is not sent yet.</p>
+      </form>
+      <div class="subs" id="subs"></div>
+    </div>
+  </div>
+</main>
+
+<style>
+nav.tabs{flex:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);background:var(--bg);padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 10px;min-height:58px;font-size:12px;font-weight:500;color:var(--mute);text-decoration:none}
+nav.tabs svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+nav.tabs a[aria-current=page]{color:var(--lake);font-weight:700}
+:root[data-theme=dark] nav.tabs a[aria-current=page]{color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) nav.tabs a[aria-current=page]{color:var(--ink)}}
+</style>
+<nav class="tabs">
+  <a href="#calendar" data-v="cal"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 10v11"/></svg>Calendar</a>
+  <a href="#hosts" data-v="hosts"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.3c2.6.2 4.3 1.9 5 4.7"/></svg>Hosts</a>
+  <a href="#add-event" data-v="submit"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v9M7.5 12h9"/></svg>Add event</a>
+</nav>
+
+<style>
+#sheet{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center;background:rgb(6 22 28/.55)}
+#sheet[hidden],#zoom[hidden]{display:none}
+.sh{position:relative;background:var(--bg);width:100%;max-width:560px;max-height:92dvh;overflow:auto;border-radius:22px 22px 0 0;animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(36px);opacity:0}}
+.x{position:absolute;top:10px;right:10px;z-index:1;width:44px;height:44px;border:0;border-radius:50%;background:var(--bg);font-size:22px;line-height:1;box-shadow:0 1px 6px rgb(6 22 28/.25)}
+.pz{position:relative;display:block;width:100%;padding:0;border:0;background:var(--soft)}
+.pz span{position:absolute;right:10px;bottom:10px;background:rgb(6 22 28/.72);color:#fff;font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:14px}
+.poster{display:block;width:100%;max-height:48dvh;object-fit:cover;object-position:top}
+.shb{padding:18px 18px 24px}
+.tag{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:600}
+.tag i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.sh h2{font:400 30px/1.05 var(--disp);margin:6px 44px 12px 0}
+.facts{display:grid;gap:10px;margin:0 0 16px}
+.facts div{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start}
+.facts dt{color:var(--mute);height:24px;display:grid;place-items:center}
+.facts dt svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.facts dd{margin:0;font-size:16px;font-weight:500}
+.facts dd small{display:block;font-size:13px;font-weight:400;color:var(--mute)}
+.sh p.d{margin:0 0 18px;max-width:60ch}
+/* Add to home screen invitation */
+#a2hs{position:fixed;inset:0;z-index:25;display:flex;align-items:flex-end;justify-content:center;background:rgb(6 22 28/.55)}
+#a2hs[hidden]{display:none}
+.a2h{display:flex;gap:14px;align-items:center;margin:0 44px 18px 0}
+.a2h svg{width:60px;height:60px;border-radius:14px;flex:none}
+.sh .a2h h2{margin:0 0 4px;font-size:24px;line-height:1.1}
+.a2h p{margin:0;color:var(--mute);font-size:14.5px}
+.a2s{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:10px}
+.a2s li{display:flex;align-items:center;gap:12px;font-size:15.5px;line-height:1.3}
+.a2s li>svg{width:84px;height:56px;flex:none;border-radius:12px;background:var(--soft)}
+.a2s .n{font:400 22px/1 var(--disp);color:var(--acc);width:14px;flex:none;text-align:center}
+.a2s .f{fill:var(--bg)}.a2s .m{fill:var(--line)}.a2s .af{fill:var(--acc)}
+.a2s .a{fill:none;stroke:var(--acc);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.a2s small{display:block;color:var(--mute);font-size:13px}
+.a2no{display:block;width:100%;min-height:48px;margin-top:6px;border:0;background:none;color:var(--mute);font-weight:600;font-size:15px}
+#zoom{position:fixed;inset:0;z-index:30;background:rgb(4 14 18/.94);display:grid;place-items:center;padding:12px;border:0;width:100%}
+#zoom img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}
+</style>
+<div id="sheet" hidden></div>
+<button id="zoom" hidden aria-label="Close poster"></button>
+<div id="a2hs" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const pad=n=>String(n).padStart(2,'0');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const now=new Date(),T0=new Date(now.getFullYear(),now.getMonth(),now.getDate()),NOWM=now.getHours()*60+now.getMinutes();
+const addD=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const toMin=s=>{const[h,m]=s.split(':').map(Number);return h*60+m};
+const fmtT=s=>{let[h,m]=s.split(':').map(Number);const ap=h>=12?'pm':'am';h=h%12||12;return h+(m?':'+pad(m):'')+' '+ap};
+const WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmtD=d=>WD[d.getDay()]+' '+d.getDate()+' '+MO[d.getMonth()];
+const money=p=>p<0?'Not posted':p?'Q'+p:'Free';
+const TYPES={yoga:{n:'Yoga',c:'#5c7638'},dance:{n:'Dance',c:'#b5523a'},music:{n:'Music',c:'#7a4b6a'},food:{n:'Food',c:'#96671a'},cultural:{n:'Cultural',c:'#2f5f7a'},healing:{n:'Healing',c:'#2a7a73'},workshop:{n:'Workshop',c:'#7a5a3c'},show:{n:'Performance',c:'#a34a62'},other:{n:'Other',c:'#6b655d'}};
+const ICON={
+ when:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+ where:'<svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>',
+ price:'<svg viewBox="0 0 24 24"><path d="M3 12.500V5a2 2 0 0 1 2-2h7.500L21 11.500 12.500 20z"/><circle cx="8" cy="8" r="1.300"/></svg>',
+ host:'<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.200 4.200-6.500 8-6.500s7 2.300 8 6.500"/></svg>'
+};
+/* Maya day count (Cholq'ij). Anchor: 21 Dec 2012 is 4 Ajpu. */
+const NAW=["B'atz'","E","Aj","I'x","Tz'ikin","Ajmaq","No'j","Tijax","Kawoq","Ajpu","Imox","Iq'","Aq'ab'al","K'at","Kan","Kame","Kej","Q'anil","Toj","Tz'i'"];
+const nawal=d=>{const n=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2012,11,21))/864e5);return {n:((n+3)%13+13)%13+1,name:NAW[((n+9)%20+20)%20]}};
+/* Maya numeral: a bar is five, a dot is one. */
+const mnum=n=>{const bars=Math.floor(n/5),dots=n%5;let g='';for(let i=0;i<bars;i++)g+=`<rect x="1" y="${12.4-5*i}" width="14" height="3.4" rx="1.2"/>`;for(let j=0;j<dots;j++)g+=`<circle cx="${8+(j-(dots-1)/2)*4}" cy="${13.6-5*bars}" r="1.7"/>`;return `<svg viewBox="0 0 16 16" role="img" aria-label="${n}">${g}</svg>`};
+
+const H0=6,PX=72,N0=-3,N1=45,GUT=40,DAYS=[];
+for(let i=N0;i<=N1;i++)DAYS.push(addD(T0,i));
+const cal=$('#cal'),strip=$('#strip'),sheet=$('#sheet'),zoom=$('#zoom');
+let REAL=[],STATE='loading',OCC={},cw=320,shown=-1,bucket=3;
+let F=store.get('qp-f',{types:[],town:'all'}),SUBS=store.get('qp-subs',[]);
+if(!F||!Array.isArray(F.types))F={types:[],town:'all'};
+
+const T24=/^([01]?\d|2[0-3]):[0-5]\d$/;
+/* A contact is a web link, or a phone number that becomes a WhatsApp chat link. */
+const contactUrl=c=>{c=String(c||'').trim();if(/^https:\/\//.test(c))return c;const n=c.replace(/[^0-9]/g,'');return /^\+?[0-9 ()-]{8,20}$/.test(c)&&n.length>=8?'https://wa.me/'+n:''};
+function norm(r){
+  if(!r||typeof r!=='object')return null;
+  const s=String(r.start||'').trim(),en=String(r.end||'').trim();
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(String(r.date||''))||(s&&!T24.test(s))||/^(cancelled|rejected)$/.test(String(r.status||'')))return null;
+  const ad=!s;let e=en,ne=0;
+  if(!ad&&(!T24.test(en)||toMin(en)<=toMin(s))){ne=1;const m=Math.min(toMin(s)+90,1439);e=pad(Math.floor(m/60))+':'+pad(m%60)}
+  const ty=r.type==='performance'?'show':Object.hasOwn(TYPES,String(r.type))?String(r.type):'other';
+  const p=r.price_q===''||r.price_q==null||isNaN(Number(r.price_q))?-1:Number(r.price_q);
+  return {id:String(r.event_id||'').replace(/[^A-Za-z0-9-]/g,'')||'ev',date:String(r.date),ad:ad?1:0,ne:ne,
+    img:/^posters\/[A-Za-z0-9-]+\.(jpg|png|webp)$/.test(String(r.poster||''))?String(r.poster):'',
+    from:String(r.source||'').slice(0,40),bl:String(r.blurb||'').slice(0,90),ct:contactUrl(r.contact),t:String(r.title||'Event'),type:ty,s:s,e:e,p:p,v:String(r.place||''),town:String(r.town||''),hn:String(r.host||''),url:String(r.link||''),d:String(r.description||'')};
+}
+const pass=e=>(!F.types.length||F.types.includes(e.type))&&(F.town==='all'||e.town===F.town);
+function evsFor(d){const k=ymd(d);return REAL.filter(o=>o.date===k&&pass(o)).map(t=>({...t,oid:t.id+'_'+k,day:d}))}
+const pos=m=>(Math.max(m,H0*60)-H0*60)/60*PX;
+const isPast=e=>e.day<T0||(+e.day===+T0&&!e.ad&&e.b<=NOWM);
+const lanesFor=()=>cw<260?2:cw<430?3:cw<640?4:5;
+function bub(e,st,h,lanes,row){
+  const time=fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e)),price=e.p<0?'':money(e.p),one=row||lanes===1;
+  const th=e.img&&one&&h>=38?Math.min(84,h-10):0,big=e.img&&!th&&h>=150&&lanes<3;
+  /* How many lines of the description fit under the title, time and price. */
+  /* The place gets its own line when the card is tall enough; on a short full-width card it sits after the time. */
+  const base=12+(one?(row||e.t.length<=34?17:34)+16:34+16+(price?16:0)),where=e.v||e.town,ownLine=where&&!row&&h>=base+16,
+    pl=where?`<svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg>${esc(where)}`:'';
+  const used=base+(ownLine?16:0),dl=!(e.bl||e.d)?0:row?1:Math.min(big?2:3,Math.floor((h-used)/16));
+  return `<button class="ev${row?' row':''}${th?' wt':''}${isPast(e)?' past':''}" data-o="${e.oid}" style="--c:${TYPES[e.type].c};${th?'--th:'+th+'px;':''}${st}"><b>${esc(e.t)}</b>`+
+    (one?`<i>${time}${price?', '+price:''}${ownLine?'':' '+pl}</i>`:`<i>${time}</i>${price?'<i>'+price+'</i>':''}`)+
+    (ownLine?`<i class="pl">${pl}</i>`:'')+
+    (dl>0?`<span class="ds" style="-webkit-line-clamp:${dl}">${esc(e.bl||e.d)}</span>`:'')+
+    (th?`<img class="th" src="${e.img}" alt="" loading="lazy">`:big?`<img src="${e.img}" alt="" loading="lazy">`:'')+'</button>';
+}
+/* Events that overlap share the column in lanes. When too many overlap for the width, they stack as rows instead, each near its start time. */
+function dayHtml(l){
+  l.forEach(e=>{e.a=toMin(e.s);e.b=toMin(e.e)});
+  l.sort((x,y)=>x.a-y.a||y.b-x.b);
+  const maxL=lanesFor(),groups=[];let cur=null,floor=0,out='';
+  l.forEach(e=>{if(cur&&e.a<cur.end){cur.ev.push(e);cur.end=Math.max(cur.end,e.b)}else groups.push(cur={ev:[e],end:e.b})});
+  groups.forEach(g=>{
+    const lanes=[];
+    g.ev.forEach(e=>{let i=0;while(lanes[i]!==undefined&&lanes[i]>e.a)i++;lanes[i]=e.b;e.ln=i});
+    if(lanes.length<=maxL){
+      const w=100/lanes.length;let bot=floor;
+      g.ev.forEach(e=>{const top=Math.max(pos(e.a)+1,floor),h=Math.max(30,pos(e.b)-top-1);bot=Math.max(bot,top+h+2);out+=bub(e,`top:${top}px;height:${h}px;left:calc(${w*e.ln}% + 2px);width:calc(${w}% - 4px)`,h,lanes.length)});
+      floor=bot;
+    }else g.ev.forEach(e=>{const top=Math.max(pos(e.a)+1,floor);floor=top+64;out+=bub(e,`top:${top}px;height:62px;left:2px;right:2px`,62,9,1)});
+  });
+  return out;
+}
+const adblk=e=>`<button class="ev${isPast(e)?' past':''}" data-o="${e.oid}" style="--c:${TYPES[e.type].c}"><b>${esc(e.t)}</b></button>`;
+const EMPTY={loading:'Loading events…',error:'Events did not load. Check your connection and open the page again.',ok:'Nothing posted for this day yet.'};
+
+function renderCal(){
+  const sl=cal.scrollLeft,st=cal.scrollTop;OCC={};
+  let hrs='';for(let h=H0+1;h<24;h++)hrs+=`<span style="top:${(h-H0)*PX}px">${h%12||12}${h<12?'am':'pm'}</span>`;
+  const nt=(NOWM-H0*60)/60*PX,cols=[];let anyAd=false;
+  DAYS.forEach((d,i)=>{
+    const all=evsFor(d),ad=all.filter(e=>e.ad),l=all.filter(e=>!e.ad);all.forEach(e=>OCC[e.oid]=e);
+    if(ad.length)anyAd=true;
+    const off=i+N0,lab=off===0?'Today':off===1?'Tomorrow':WD[d.getDay()];
+    cols.push(`<section class="day${off===0?' today':''}"><div class="hd"><div><small>${lab}</small><strong>${d.getDate()}<span>${MO[d.getMonth()]}</span></strong></div><div class="nw">Nawal<br>${mnum(nawal(d).n)}${nawal(d).n} ${esc(nawal(d).name)}</div></div><div class="ad">${ad.map(adblk).join('')}</div><div class="body">${dayHtml(l)}${off===0&&nt>0?`<div class="now" style="top:${nt}px"></div>`:''}${all.length?'':`<p class="none">${EMPTY[STATE]}</p>`}</div></section>`);
+    const pill=strip.children[i];if(pill)pill.classList.toggle('has',all.length>0);
+  });
+  cal.innerHTML=`<div class="grid${anyAd?'':' noad'}" style="--n:${DAYS.length}"><div class="gut"><div class="hd"></div><div class="ad"></div><div class="hrs">${hrs}</div></div>${cols.join('')}</div>`;
+  cal.scrollLeft=sl;cal.scrollTop=st;
+}
+function renderStrip(){
+  strip.innerHTML=DAYS.map((d,i)=>`<button class="dp${i+N0===0?' tdy':''}" data-i="${i}" aria-label="${fmtD(d)}"><span>${d.getDate()===1?MO[d.getMonth()]:WD[d.getDay()]}</span><b>${d.getDate()}</b><i></i></button>`).join('');
+}
+const idx=()=>Math.min(Math.max(Math.round(cal.scrollLeft/cw),0),DAYS.length-1);
+function mark(){
+  const i=idx();if(i===shown)return;shown=i;
+  [...strip.children].forEach((p,n)=>p.classList.toggle('first',n===i));
+  const p=strip.children[i];if(p)strip.scrollTo({left:Math.max(0,p.offsetLeft-strip.offsetLeft-8)});
+}
+function size(){const i=shown<0?-N0:shown;cw=Math.max(200,cal.clientWidth-GUT);cal.style.setProperty('--cw',cw+'px');if(lanesFor()!==bucket){bucket=lanesFor();renderCal()}cal.scrollLeft=i*cw;shown=-1;mark()}
+const goDay=i=>cal.scrollTo({left:Math.max(0,Math.min(i,DAYS.length-1))*cw,behavior:'smooth'});
+/* Open on what is on now: an hour back, or just above today's next event if that is later. */
+const toNow=()=>{const k=ymd(T0),up=REAL.filter(o=>o.date===k&&!o.ad&&toMin(o.e)>NOWM).map(o=>toMin(o.s)),top=up.length?Math.max(NOWM-60,Math.min(...up)-30):NOWM-60;cal.scrollTop=Math.max(0,(top/60-H0)*PX)};
+
+function renderFilters(){
+  const have=new Set(REAL.map(e=>e.type));F.types.forEach(t=>have.add(t));
+  const towns=['all','San Marcos','Tzununá'];
+  $('#chips').innerHTML=`<select class="chip" id="town" aria-label="Town">${towns.map(t=>`<option value="${t}"${F.town===t?' selected':''}>${t==='all'?'All towns':t}</option>`).join('')}</select>`+
+    `<button class="chip all" style="--c:var(--ink)" data-k="" aria-pressed="${!F.types.length}">All</button>`+
+    Object.entries(TYPES).filter(([k])=>have.has(k)).map(([k,t])=>`<button class="chip" style="--c:${t.c}" data-k="${k}" aria-pressed="${F.types.includes(k)}"><i></i>${t.n}</button>`).join('');
+}
+$('#chips').addEventListener('click',e=>{
+  const b=e.target.closest('button.chip');if(!b)return;const k=b.dataset.k;
+  F.types=!k?[]:F.types.includes(k)?F.types.filter(x=>x!==k):F.types.concat(k);
+  store.set('qp-f',F);renderFilters();renderCal();
+});
+$('#chips').addEventListener('change',e=>{if(e.target.id==='town'){F.town=e.target.value;store.set('qp-f',F);renderCal()}});
+strip.addEventListener('click',e=>{const b=e.target.closest('.dp');if(b)goDay(+b.dataset.i)});
+$('#today').addEventListener('click',()=>{goDay(-N0);toNow()});
+let tick=0;cal.addEventListener('scroll',()=>{if(!tick){tick=1;requestAnimationFrame(()=>{tick=0;mark()})}},{passive:true});
+/* On a phone a finger only scrolls the day up and down. A clear sideways swipe changes the day; a slanted scroll does not. */
+let sw=null;
+cal.addEventListener('touchstart',e=>{const t=e.touches[0];sw=e.touches.length===1?{x:t.clientX,y:t.clientY}:null},{passive:true});
+cal.addEventListener('touchend',e=>{if(!sw)return;const t=e.changedTouches[0],dx=t.clientX-sw.x,dy=t.clientY-sw.y;sw=null;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))goDay(idx()+(dx<0?1:-1))},{passive:true});
+cal.addEventListener('touchcancel',()=>{sw=null},{passive:true});
+cal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();goDay(idx()+1)}if(e.key==='ArrowLeft'){e.preventDefault();goDay(idx()-1)}});
+cal.addEventListener('click',e=>{const b=e.target.closest('.ev');if(b)openSheet(b.dataset.o)});
+
+/* Event details */
+function openSheet(oid){
+  const e=OCC[oid];if(!e)return;
+  const t=TYPES[e.type],when=e.ad?'Time not posted':e.ne?'From '+fmtT(e.s):fmtT(e.s)+' – '+fmtT(e.e);
+  const where=[e.v,e.town].filter(Boolean).join(', ')||'Place not posted';
+  const how=/wa\.me\//.test(e.ct)?'Message the host on WhatsApp':/instagram\.com\//.test(e.ct)?'Message the host on Instagram':'Contact the host';
+  const isBook=/ticketspice|luma\.com|lu\.ma|eventbrite|ticket|book|reserv|register|retreat|checkout/i.test(e.url);
+  const book=/^https:\/\//.test(e.url)&&e.url!==e.ct?`<a class="go" href="${esc(e.url)}" target="_blank" rel="noopener">${isBook?'Book on the host\'s page':'See the host\'s page'}</a>`:'';
+  const dm=e.ct?`<a class="${book?'go alt':'go'}" href="${esc(e.ct)}" target="_blank" rel="noopener">${how}</a>`:'';
+  const link=book||dm?book+dm:`<p class="note" style="margin:0">No contact was posted for this event.${e.img?' Look for details on the poster.':''}</p>`;
+  sheet.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="sht" style="--c:${t.c}">
+    <button class="x" id="shx" aria-label="Close">×</button>
+    ${e.img?`<button class="pz" id="pz" aria-label="See the full poster"><img class="poster" src="${e.img}" alt="Poster for this event"><span>See full poster</span></button>`:''}
+    <div class="shb">
+      <span class="tag"><i></i>${t.n}</span>
+      <h2 id="sht">${esc(e.t)}</h2>
+      <dl class="facts">
+        <div><dt>${ICON.when}<span class="vh">When</span></dt><dd>${fmtD(e.day)}<small>${when}</small></dd></div>
+        <div><dt>${ICON.where}<span class="vh">Where</span></dt><dd>${esc(where)}</dd></div>
+        <div><dt>${ICON.price}<span class="vh">Price</span></dt><dd>${e.p<0?'Price not posted':money(e.p)}</dd></div>
+        <div><dt>${ICON.host}<span class="vh">Host</span></dt><dd>${esc(e.hn||'Host not posted')}</dd></div>
+      </dl>
+      ${e.d?`<p class="d">${esc(e.d)}</p>`:''}
+      ${link}
+      ${e.from?`<p class="note" style="margin:12px 0 0">${/^a /.test(e.from)?'Seen on':'Found on'} ${esc(e.from)}. Check the details with the host.</p>`:''}
+    </div>
+  </div>`;
+  sheet.dataset.img=e.img;sheet.hidden=false;$('#shx').focus();
+}
+const closeSheet=()=>{sheet.hidden=true;sheet.innerHTML=''};
+const closeZoom=()=>{zoom.hidden=true;zoom.innerHTML=''};
+sheet.addEventListener('click',ev=>{
+  if(ev.target===sheet||ev.target.id==='shx'){closeSheet();return}
+  if(ev.target.closest('#pz')&&sheet.dataset.img){zoom.innerHTML=`<img src="${sheet.dataset.img}" alt="Event poster, full size">`;zoom.hidden=false}
+});
+zoom.addEventListener('click',closeZoom);
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(!zoom.hidden)closeZoom();else if(!sheet.hidden)closeSheet()}});
+
+/* Hosts, built from the events themselves */
+function renderHosts(){
+  const q=$('#q').value.trim().toLowerCase(),today=ymd(T0),by=new Map();
+  REAL.filter(e=>e.hn&&e.date>=today).sort((a,b)=>(a.date+a.s).localeCompare(b.date+b.s)).forEach(e=>{if(!by.has(e.hn))by.set(e.hn,[]);by.get(e.hn).push(e)});
+  const list=[...by].filter(([n,ev])=>!q||(n+' '+ev.map(e=>e.v+' '+e.t).join(' ')).toLowerCase().includes(q)).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
+  $('#hlist').innerHTML=list.length?list.map(([n,ev])=>`<article class="host"><h3>${esc(n)}</h3><p>${ev.length} upcoming event${ev.length>1?'s':''}</p><ul>${ev.map(e=>{const d=new Date(+e.date.slice(0,4),+e.date.slice(5,7)-1,+e.date.slice(8,10));return `<li><button data-up="${e.id}_${e.date}" style="--c:${TYPES[e.type].c}"><i></i><div>${esc(e.t)}<span>${fmtD(d)}${e.ad?'':', '+fmtT(e.s)}${e.v?' at '+esc(e.v):''}</span></div></button></li>`}).join('')}</ul></article>`).join('')
+    :`<p class="note" style="margin-top:14px">${STATE==='loading'?'Loading hosts…':q?'No host matches that search.':'No upcoming events have a host listed yet.'}</p>`;
+}
+$('#q').addEventListener('input',renderHosts);
+$('#hlist').addEventListener('click',e=>{
+  const b=e.target.closest('[data-up]');if(!b)return;const oid=b.dataset.up,k=oid.slice(-10);
+  if(!OCC[oid]){F={types:[],town:'all'};store.set('qp-f',F);renderFilters();renderCal()}
+  location.hash='calendar';const i=DAYS.findIndex(d=>ymd(d)===k);
+  requestAnimationFrame(()=>{if(i>=0)goDay(i);openSheet(oid)});
+});
+
+/* Add event */
+const minD=addD(T0,3);
+$('#f-type').innerHTML=Object.entries(TYPES).map(([k,t])=>`<option value="${k}">${t.n}</option>`).join('');
+$('#f-date').min=ymd(minD);
+$('#f-desc').addEventListener('input',e=>{$('#f-left').textContent=(200-e.target.value.length)+' characters left'});
+function renderSubs(){
+  $('#subs').innerHTML=SUBS.length?`<h3>Your events</h3>`+SUBS.map(s=>`<div class="sub"><strong>${esc(s.title)}</strong><span class="pill">Saved on this phone</span><br>${esc(s.date)}, ${esc(fmtT(s.start))}, ${esc(s.place)}, ${esc(s.town)}, ${s.price?'Q'+esc(s.price):'Free'}</div>`).join(''):'';
+}
+$('#form').addEventListener('submit',e=>{
+  e.preventDefault();const v=id=>$('#f-'+id).value.trim(),err=$('#ferr');
+  const miss=['title','date','start','end','place','desc','host','wa'].find(k=>!v(k));
+  if(miss){err.textContent='Fill in every field to continue.';$('#f-'+miss).focus();return}
+  if(v('date')<ymd(minD)){err.textContent='Events need 3 days notice. The earliest date is '+fmtD(minD)+'.';$('#f-date').focus();return}
+  if(v('end')<=v('start')){err.textContent='The end time must be after the start time.';$('#f-end').focus();return}
+  err.textContent='';
+  SUBS.unshift({title:v('title'),type:v('type'),town:v('town'),date:v('date'),start:v('start'),end:v('end'),price:Number(v('price'))||0,place:v('place'),desc:v('desc'),host:v('host')});
+  store.set('qp-subs',SUBS);e.target.reset();$('#f-left').textContent='200 characters left';renderSubs();
+  $('#subs').scrollIntoView({behavior:'smooth',block:'start'});
+});
+
+/* Views */
+const VIEWS={calendar:'cal',hosts:'hosts',practitioners:'hosts','add-event':'submit'};
+function showView(v){
+  ['cal','hosts','submit'].forEach(x=>$('#'+x).hidden=x!==v);
+  $('#bar').hidden=v!=='cal';
+  document.querySelectorAll('nav.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(v==='cal')requestAnimationFrame(size);
+}
+const route=()=>showView(VIEWS[location.hash.slice(1)]||'cal');
+addEventListener('hashchange',route);
+
+/* Add to home screen. Offered once someone has used the calendar for two minutes, on a phone, in a browser tab of its own.
+   Android gives a one-tap install when it can; everywhere else the steps are shown as pictures. Asked twice at most, a week apart. */
+(()=>{
+  const el=$('#a2hs'),st=store.get('qp-a2',{n:0,t:0}),ua=navigator.userAgent;
+  const ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),android=/Android/.test(ua);
+  const installed=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+  if(self!==top||installed||!(ios||android)||st.done||st.n>=2||Date.now()-st.t<7*864e5)return;
+  let used=+store.get('qp-use',0)||0,last=Date.now(),dp=null;
+  const mark=(x,y,w)=>`<svg x="${x}" y="${y}" width="${w}" height="${w}" viewBox="0 0 18 18"><rect width="18" height="18" fill="#ead9bd"/><circle cx="13" cy="5" r="1.7" fill="#d98a4e"/><path d="M0 14L6 6.5l3 4 2.6-3.2L18 14z" fill="#565b41"/><rect y="13.5" width="18" height="4.5" fill="#1f5f6b"/></svg>`;
+  const pics={
+    share:'<svg viewBox="0 0 84 56" aria-hidden="true"><path class="a" d="M42 32V11M35 17l7-7 7 7M33 25v17a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V25"/></svg>',
+    dots:'<svg viewBox="0 0 84 56" aria-hidden="true"><circle class="af" cx="42" cy="14" r="3.6"/><circle class="af" cx="42" cy="28" r="3.6"/><circle class="af" cx="42" cy="42" r="3.6"/></svg>',
+    row:'<svg viewBox="0 0 84 56" aria-hidden="true"><rect class="f" x="7" y="5" width="70" height="13" rx="4"/><rect class="m" x="13" y="10" width="34" height="3" rx="1.5"/><rect class="f" x="7" y="21.5" width="70" height="13" rx="4"/><rect class="a" x="7" y="21.5" width="70" height="13" rx="4"/><rect class="a" x="12.5" y="24" width="8" height="8" rx="2" style="stroke-width:1.6"/><path class="a" d="M16.5 26v4M14.5 28h4" style="stroke-width:1.6"/><rect class="af" x="26" y="26.5" width="40" height="3" rx="1.5"/><rect class="f" x="7" y="38" width="70" height="13" rx="4"/><rect class="m" x="13" y="43" width="26" height="3" rx="1.5"/></svg>',
+    home:`<svg viewBox="0 0 84 56" aria-hidden="true"><rect class="m" x="9" y="7" width="18" height="18" rx="5"/><rect class="m" x="57" y="7" width="18" height="18" rx="5"/><rect class="m" x="9" y="31" width="18" height="18" rx="5"/><rect class="m" x="33" y="31" width="18" height="18" rx="5"/><rect class="m" x="57" y="31" width="18" height="18" rx="5"/><clipPath id="a2c"><rect x="33" y="7" width="18" height="18" rx="5"/></clipPath><g clip-path="url(#a2c)">${mark(33,7,18)}</g><rect class="a" x="33" y="7" width="18" height="18" rx="5" style="stroke-width:1.6"/></svg>`};
+  const step=(n,pic,text)=>`<li><span class="n">${n}</span>${pic}<span>${text}</span></li>`;
+  const close=()=>{el.hidden=true;el.innerHTML=''};
+  function show(){
+    const steps=dp?'':ios
+      ?step(1,pics.share,'Tap <b>Share</b> in your browser\'s bar.<small>On newer iPhones, tap ••• first.</small>')+step(2,pics.row,'Choose <b>Add to Home Screen</b>.')+step(3,pics.home,'Tap <b>Add</b>. Qué Pasa sits with your apps.')
+      :step(1,pics.dots,'Tap the <b>menu</b> at the top right of your browser.')+step(2,pics.row,'Choose <b>Add to Home screen</b>.')+step(3,pics.home,'Tap <b>Add</b>. Qué Pasa sits with your apps.');
+    el.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="a2t"><button class="x" id="a2x" aria-label="Close">×</button><div class="shb">
+      <div class="a2h">${mark(0,0,60)}<div><h2 id="a2t">Add Qué Pasa to your home screen</h2><p>Open today's events in one tap.</p></div></div>
+      ${dp?`<ol class="a2s">${step('',pics.home,'Qué Pasa sits with your apps, like any other app.')}</ol><button class="go" id="a2go">Add to home screen</button>`:`<ol class="a2s">${steps}</ol>`}
+      <button class="a2no" id="a2no">Not now</button></div></div>`;
+    el.hidden=false;store.set('qp-a2',{n:st.n+1,t:Date.now()});$('#a2x').focus();
+  }
+  addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e});
+  addEventListener('appinstalled',()=>{store.set('qp-a2',{done:1});close()});
+  el.addEventListener('click',e=>{
+    if(e.target.id==='a2go'&&dp){dp.prompt();dp.userChoice.then(r=>{if(r.outcome==='accepted')store.set('qp-a2',{done:1})}).catch(()=>{});dp=null;close();return}
+    if(e.target===el||e.target.id==='a2x'||e.target.id==='a2no')close();
+  });
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&!el.hidden)close()});
+  /* Count only time with the page in view; a long gap means the phone slept. */
+  const tick=setInterval(()=>{
+    const t=Date.now();if(document.visibilityState==='visible'&&t-last<5000)used+=(t-last)/1000;last=t;store.set('qp-use',Math.round(used));
+    if(used>=120&&sheet.hidden&&zoom.hidden){clearInterval(tick);show()}
+  },2000);
+})();
+renderStrip();renderFilters();renderCal();renderHosts();renderSubs();route();
+new ResizeObserver(()=>{if(!cal.hidden)size()}).observe(cal);
+requestAnimationFrame(()=>{size();toNow()});
+Promise.all([fetch('events.json',{cache:'no-store'}).then(r=>r.json()),fetch('posters.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('events-web.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[]),fetch('blurbs.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('contacts.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('contacts-venues.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({}))]).then(([a,pm,wb,bm,cm,vm])=>{
+  if(!Array.isArray(a))throw 0;
+  const m=pm&&typeof pm==='object'?pm:{};
+  const b=bm&&typeof bm==='object'?bm:{},add=(r,k,map)=>r&&typeof r==='object'&&!r[k]&&Object.hasOwn(map,String(r.event_id))?{...r,[k]:map[r.event_id]}:r;
+  /* A contact from the post wins; the venue's public number fills the gap. */
+  const c={...(vm&&typeof vm==='object'?vm:{}),...(cm&&typeof cm==='object'?cm:{})};
+  REAL=a.map(r=>norm(add(add(add(r,'poster',m),'blurb',b),'contact',c))).filter(Boolean);
+  /* Events found on the web join the list unless the WhatsApp feed already has them. */
+  const key=e=>e.date+'|'+e.t.toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,12),seen=new Set(REAL.flatMap(e=>[e.id,key(e)]));
+  (Array.isArray(wb)?wb:[]).map(norm).filter(Boolean).forEach(e=>{if(!seen.has(e.id)&&!seen.has(key(e))){seen.add(e.id);seen.add(key(e));REAL.push(e)}});
+  STATE='ok';renderFilters();renderCal();renderHosts();if(idx()===-N0)toNow();
+}).catch(()=>{STATE='error';renderCal();renderHosts()});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
