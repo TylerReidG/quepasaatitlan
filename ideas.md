@@ -15,4 +15,4 @@ or more without a "no". Medium and large ideas wait for Tyler.
 
 ## Done
 
-- 2026-12-20 | Venue posters with this week's schedule, made new each week | venues can print their own
+- 2026-12-20 | A poster per venue with its name, photo and QR code, and no dates on it | venues can print their own and it never goes out of date

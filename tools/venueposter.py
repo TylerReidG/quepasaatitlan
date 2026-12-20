@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Qué Pasa: one printable poster (Letter size PDF) per venue.
 
-    python3 venueposter.py <data folder> <output folder> [--start YYYY-MM-DD] [--only "Host name"] [--site]
+    python3 venueposter.py <data folder> <output folder> [--start YYYY-MM-DD] [--only "Host name"] [--site] [--schedule]
 
 Each poster carries the venue's name, a photo from the venue's own page when photos.json has one, colours taken from
-that photo (or the colours set below for venues without a photo), the venue's classes and events for 7 days from
---start (default: tomorrow in Guatemala), and a QR code that opens the venue's page on quepasaatitlan.com, where the
-schedule is always current. No logo is used: a venue can add its own.
+that photo (or the colours set below for venues without a photo), the kinds of things that happen there, and a large
+QR code that opens the venue's page on quepasaatitlan.com, where the schedule is always current. It prints no dates
+or times, so it never goes out of date. With --schedule it prints the venue's classes and events for 7 days from
+--start (default: tomorrow in Guatemala) instead. No logo is used: a venue can add its own.
 """
 import colorsys, datetime, html, json, os, re, sys, unicodedata, glob
 from PIL import Image
@@ -253,9 +254,59 @@ def poster(host, days, h, hosts, photos, folder, qrjs, site, th, k):
 </body></html>""", link
 
 
+GCSS = """
+.g .top{height:var(--th)}
+.g .name{bottom:38px}
+.g .name h1{font-size:var(--fs)}
+.g .name p{font-size:23px;margin-top:12px;max-width:640px;line-height:1.3}
+.gm{position:absolute;left:0;right:0;top:calc(var(--th) + 10px);bottom:74px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 60px}
+.gm h2{margin:0 0 6px;font-family:Marcellus,Georgia,serif;font-weight:400;font-size:46px;line-height:1.08;color:var(--deep);text-wrap:balance}
+.gm .es{margin:0 0 20px;font-size:21px;font-style:italic;color:#5c544a}
+.gq{padding:18px;background:#fff;border-radius:26px;border:5px solid var(--acc)}
+.gq svg{display:block;width:var(--qs);height:var(--qs)}
+.kinds{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px 0 0}
+.kinds span{padding:7px 18px;border-radius:99px;font-size:18px;font-weight:600;color:#fff;background:var(--c)}
+.gm .how{margin:16px 0 0;font-size:18px;line-height:1.4;color:#4a4339;max-width:560px}
+.gf{position:absolute;left:0;right:0;bottom:0;height:74px;padding:0 48px 6px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--deep);color:#fff;font-size:16px}
+.gf b{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:24px}
+"""
+KIND = {'yoga': 'Yoga', 'dance': 'Dance', 'music': 'Music', 'food': 'Food', 'cultural': 'Community', 'healing': 'Healing', 'workshop': 'Workshops', 'performance': 'Shows'}
+
+
+def generic(host, h, hosts, photos, folder, qrjs, site):
+    """A poster with no dates or times: the name, a photo, what kind of things happen there, and a large QR code."""
+    esc = html.escape
+    ph = [p for p in (photos.get(host) or []) if os.path.exists(os.path.join(folder, p))]
+    acc, deep = palette(os.path.join(folder, ph[0])) if ph else SET.get(host, ('#c2552d', '#2f4a3f'))
+    count = {}
+    for i in list(h['weekly']) + h['dated'] + h['events']:
+        if i['type'] in KIND:
+            count[i['type']] = count.get(i['type'], 0) + 1
+    kinds = [k for k, _ in sorted(count.items(), key=lambda x: -x[1])][:4]
+    about = str((hosts.get(host) or {}).get('about') or '')
+    tag = about.split('. ')[0].rstrip('.')[:110] if about else ''
+    fs = 86 if len(host) <= 14 else 72 if len(host) <= 20 else 60
+    th = 400 if ph else 330
+    link = SITE + '?ref=qr-venue#h=' + slug(host)
+    dom = re.sub(r'^https?://(www\.)?', '', site).split('/')[0] if site else ''
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{esc(host)}: poster</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Marcellus&display=swap" rel="stylesheet">
+<style>{CSS}{GCSS}</style></head><body class="g" style="--acc:{acc};--deep:{deep};--th:{th}px;--fs:{fs}px;--qs:{250 if kinds else 280}px">
+<div class="top{'' if ph else ' plain'}">{f'<img src="file://{os.path.join(folder, ph[0])}" alt="">' if ph else '<div class="arc"></div><div class="arc b"></div>'}
+{f'<div class="site">{esc(dom)}</div>' if dom else ''}<div class="name"><h1>{esc(host)}</h1>{f'<p>{esc(tag)}</p>' if tag else ''}</div></div><div class="bar"></div>
+<div class="gm"><h2>What is on today?</h2><p class="es">¿Qué hay hoy?</p><div class="gq" id="qr"></div>
+{('<div class="kinds">' + ''.join(f'<span style="--c:{TYPEC[k]}">{KIND[k]}</span>' for k in kinds) + '</div>') if kinds else ''}
+<p class="how">Scan the code with your phone camera to see our classes and events, always up to date.<br><i>Escanea el código para ver nuestras clases y eventos, siempre al día.</i></p></div>
+<div class="gf"><b>Qué Pasa</b><span>All events in San Marcos and Tzununá · quepasaatitlan.com</span></div>
+<script>{qrjs}</script><script>(function(){{var q=qrcode(0,'M');q.addData({json.dumps(link)});q.make();document.getElementById('qr').innerHTML=q.createSvgTag({{cellSize:4,margin:0,scalable:true}})}})()</script>
+</body></html>""", link
+
+
 def main():
     folder, out = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2])
     only = sys.argv[sys.argv.index('--only') + 1] if '--only' in sys.argv else None
+    dated = '--schedule' in sys.argv  # print this week's classes and events on the poster; without it the poster carries no dates and never goes out of date
     forsite = '--site' in sys.argv  # name each file <venue page name>.pdf and write index.json, for the site's print folder
     if '--start' in sys.argv:
         start = datetime.date.fromisoformat(sys.argv[sys.argv.index('--start') + 1])
@@ -289,8 +340,14 @@ def main():
             name = slug(host) if forsite else 'Poster ' + re.sub(r'[^A-Za-z0-9 ]+', '', unicodedata.normalize('NFD', host).encode('ascii', 'ignore').decode()).strip()
             hp = os.path.join(out, name + '.html')
             has_photo = bool(photos.get(host))
-            # try the roomy layout first, then a shorter picture and smaller type until everything fits above the QR code
-            for th, k in [(470 if has_photo else 360, 1.5), (420 if has_photo else 320, 1.3), (370 if has_photo else 280, 1.15), (320 if has_photo else 240, 1), (260 if has_photo else 200, 1), (220 if has_photo else 170, .93), (190 if has_photo else 150, .86), (160, .8), (140, .74)]:
+            if not dated:
+                doc, link = generic(host, items[host], hosts, photos, folder, qrjs, site_of(host))
+                with open(hp, 'w', encoding='utf-8') as f:
+                    f.write(doc)
+                p.goto('file://' + hp, wait_until='networkidle'); p.wait_for_timeout(500)
+                over = p.evaluate("(()=>{const m=document.querySelector('.gm');return Math.round(m.scrollHeight-m.clientHeight)})()")
+            # the dated poster: try the roomy layout first, then a shorter picture and smaller type until everything fits above the QR code
+            for th, k in ([(470 if has_photo else 360, 1.5), (420 if has_photo else 320, 1.3), (370 if has_photo else 280, 1.15), (320 if has_photo else 240, 1), (260 if has_photo else 200, 1), (220 if has_photo else 170, .93), (190 if has_photo else 150, .86), (160, .8), (140, .74)] if dated else []):
                 doc, link = poster(host, days, items[host], hosts, photos, folder, qrjs, site_of(host), th, k)
                 with open(hp, 'w', encoding='utf-8') as f:
                     f.write(doc)
