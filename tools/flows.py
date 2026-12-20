@@ -143,9 +143,28 @@ with sync_playwright() as pw:
             check('tapping a host event opens its details', p.evaluate("!document.querySelector('#sheet').hidden"))
             p.locator('#shx').click(); p.wait_for_timeout(300)
 
+    # 8b. Follow a host, then see only that host on the calendar
+    p.locator('nav.tabs a[data-v=hosts]').click(); p.wait_for_timeout(400)
+    star = p.locator('#hlist .fv').first
+    name = star.get_attribute('data-fav'); star.click(); p.wait_for_timeout(300)
+    check('a host can be followed', p.locator('#hlist .fv[aria-pressed=true]').count() == 1)
+    p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(400)
+    chip = p.locator('#chips .chip.fav')
+    check('the calendar offers Following', chip.count() == 1)
+    if chip.count():
+        chip.click(); p.wait_for_timeout(400)
+        n_f = p.evaluate("document.querySelectorAll('.day .body .ev, .day .ad .ev').length")
+        check('Following shows only the followed host (' + str(name) + ')', n_f > 0, n_f)
+        p.locator('#chips .chip.all').click(); p.wait_for_timeout(300)
+        n_all = p.evaluate("document.querySelectorAll('.day .body .ev, .day .ad .ev').length")
+        check('All brings every event back', n_all > n_f, (n_all, n_f))
+    p.locator('nav.tabs a[data-v=hosts]').click(); p.wait_for_timeout(300)
+    p.locator('#hlist .fv[aria-pressed=true]').first.click(); p.wait_for_timeout(300)
+    check('a host can be unfollowed', p.locator('#hlist .fv[aria-pressed=true]').count() == 0)
+
     # 9. Add event
     p.locator('nav.tabs a[data-v=submit]').click(); p.wait_for_timeout(400)
-    check('Add event form shows', p.locator('#f-date').is_visible())
+    check('Add event page explains how to list an event', p.locator('#submit .steps').is_visible() and not p.locator('#f-date').is_visible())
     p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(400)
     s = state(); check('back on the calendar, still on today', s['i'] == s0['i'] and s['inView'], s)
 
