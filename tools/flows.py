@@ -117,6 +117,8 @@ with sync_playwright() as pw:
               p.locator('#sheet a.go').count() > 0 or 'No contact was posted' in text, text[:80])
         m = p.locator('#sheet a.map')
         check('the place opens Google Maps (when a place is posted)', m.count() == 0 or (m.get_attribute('href') or '').startswith('https://www.google.com/maps/search/?api=1&query='))
+        g = p.locator('#sheet .addcal a')
+        check('details offer Google Calendar and Apple Calendar', g.count() == 1 and (g.get_attribute('href') or '').startswith('https://calendar.google.com/calendar/render?action=TEMPLATE&text=') and p.locator('#sheet #ics').count() == 1)
         p.locator('#shx').click(); p.wait_for_timeout(300)
         check('details close', p.evaluate("document.querySelector('#sheet').hidden"))
     p.locator('#today').click(); p.wait_for_timeout(500)
@@ -132,6 +134,10 @@ with sync_playwright() as pw:
         p.locator('#chips .chip.every').click(); p.wait_for_timeout(400)
         n_every = p.evaluate("document.querySelectorAll('.day .body .ev, .day .ad .ev').length")
         check('All adds the regular classes to the events', n_every > n_ev, (n_ev, n_every))
+        off = p.evaluate("""(()=>{const px=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--px')),bad=[];
+          document.querySelectorAll('.day .body .ev').forEach(b=>{const a=+b.dataset.a,want=(Math.max(a,360)-360)/60*px+1;
+            if(!(Math.abs(b.offsetTop-want)<=1.5))bad.push(b.textContent.slice(0,30))});return bad})()""")
+        check('every event and class sits at its own start time', not off, off[:4])
         p.locator('#chips .chip.all').click(); p.wait_for_timeout(300)
         check('Events returns to events only', p.evaluate("document.querySelectorAll('.day .body .ev, .day .ad .ev').length") == n_ev)
     else:
@@ -202,6 +208,7 @@ with sync_playwright() as pw:
         p.locator('#shx').click(); p.wait_for_timeout(300)
         p.locator('nav.tabs a[data-v=mine]').click(); p.wait_for_timeout(400)
         check('My list shows the event under its day', p.locator('#mlist li').count() == 1 and p.locator('#mlist h3').count() == 1)
+        check('My list offers to add the whole list to Google or Apple Calendar', p.locator('#mlist #mgc').is_visible() and p.locator('#mlist #mics').is_visible())
         p.locator('#mlist .mi').first.click(); p.wait_for_timeout(400)
         check('My list opens the event details', p.evaluate("!document.querySelector('#sheet').hidden"))
         p.locator('#shx').click(); p.wait_for_timeout(300)

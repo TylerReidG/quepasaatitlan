@@ -115,12 +115,13 @@ main{flex:1;position:relative;overflow:hidden}
 .ev .pin{width:11px;height:11px;flex:none;vertical-align:-1.5px;margin-right:2px;fill:none;stroke:currentColor;stroke-width:2.2}
 .ev i:not(.pl) .pin{margin-left:5px}
 .ev img{flex:1 1 0;min-height:0;width:100%;object-fit:cover;object-position:top;border-radius:6px;margin-top:4px}
-.ev.row{padding:4px 10px;justify-content:center}
-.ev.row b,.ev.sm b{-webkit-line-clamp:1}
+.ev.sm b{display:block;white-space:nowrap;text-overflow:ellipsis}
 .ev .ds{font-size:12.5px;line-height:1.28;opacity:.92;margin-top:1px;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
 .ev.wt{padding-right:calc(var(--th) + 12px)}
 .ev img.th{position:absolute;right:5px;top:5px;width:var(--th);height:var(--th);flex:none;margin:0;border-radius:7px}
-.ev.past{opacity:.5}
+.ev.past{background:color-mix(in srgb,var(--c) 50%,var(--bg));color:color-mix(in srgb,#fff 50%,var(--bg))}
+.ev.past img{opacity:.5}
+.body .ev{box-shadow:0 0 0 1.5px var(--bg)}
 .ad .ev{position:static;flex:1 1 0;padding:3px 9px;justify-content:center}
 .ad .ev b{-webkit-line-clamp:1;font-size:12px}
 .now{position:absolute;left:0;right:0;height:2px;background:var(--acc);z-index:1;pointer-events:none}
@@ -171,11 +172,24 @@ main{flex:1;position:relative;overflow:hidden}
 .mi span{display:block;font-size:13.5px;font-weight:400;color:var(--mute)}
 #mlist .fv{margin:0 -10px 0 0}
 #mlist .go{display:inline-flex;margin-top:14px}
-.want{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;margin:0 0 16px;border-radius:22px;border:1px solid var(--line);background:none;font-size:15px;font-weight:600;color:var(--ink)}
+#mlist .addcal{margin:14px 0 4px}
+.glist{list-style:none;margin:0 0 8px;padding:0}
+.glist li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.glist div{flex:1;min-width:0;font-weight:600;font-size:15px}
+.glist span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.glist a{flex:none;min-width:76px;min-height:40px;display:flex;align-items:center;justify-content:center;border-radius:20px;background:var(--acc);color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+.glist a.ok{background:none;border:1px solid var(--line);color:var(--mute)}
+.want{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;margin:0 0 14px;border-radius:22px;border:1px solid var(--line);background:none;font-size:15px;font-weight:600;color:var(--ink)}
 .want svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
 .want[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
 .want[aria-pressed=true] svg{fill:var(--acc)}
+.addcal{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 18px}
+.addcal p{grid-column:1/-1;margin:0;font-size:13px;font-weight:600;color:var(--mute)}
+.addcal a,.addcal button{display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:0 8px;border-radius:22px;border:1px solid var(--line);background:none;font:inherit;font-size:14.5px;font-weight:600;color:var(--ink);text-decoration:none}
+.addcal svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ev.wl::after{content:"\2665\FE0E";position:absolute;right:7px;bottom:4px;font-size:13px;line-height:1;color:#fff}
+.ev.cv.wl::after{bottom:auto;top:6px}
+.ev.cv.wl b{padding-right:16px}
 </style>
   <div class="view" id="mine" hidden>
     <div class="pane">
@@ -209,8 +223,8 @@ form input,form select,form textarea{height:48px;border-radius:12px;border:1px s
 form textarea{height:auto;min-height:88px;padding:10px 12px;resize:vertical}
 .err{color:var(--acc);font-size:14px;font-weight:600;margin:0;min-height:1px}
 .go{display:grid;place-items:center;width:100%;min-height:52px;padding:8px 16px;border:0;border-radius:26px;background:var(--acc);color:#fff;font-weight:700;font-size:16px;text-decoration:none;text-align:center}
-:root[data-theme=dark] .go{color:#2a2420}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .go{color:#2a2420}}
+:root[data-theme=dark] .go,:root[data-theme=dark] .glist a:not(.ok){color:#2a2420}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .go,:root:not([data-theme=light]) .glist a:not(.ok){color:#2a2420}}
 :root .go.alt.alt{margin-top:10px;background:none;color:var(--ink);border:1.5px solid var(--ink)}
 .subs{margin-top:26px}
 .subs h3{font:400 22px/1.2 var(--disp);margin:0 0 8px}
@@ -291,7 +305,7 @@ select.chip{padding-right:26px}
 .hd .nw{font-size:10.5px}
 .hd .nw br{display:none}
 .hd .nw svg{width:14px;height:14px;vertical-align:-3px;margin:0 3px 0 5px}
-.ev{padding:4px 8px;border-radius:8px}
+.ev{padding:3px 8px 4px;border-radius:8px}
 .ev b{font-size:13.5px}
 .ev i,.ev .ds{font-size:12px}
 nav.tabs a{flex-direction:row;justify-content:center;gap:6px;padding:0;min-height:44px;font-size:12.5px}
@@ -413,7 +427,7 @@ const nawal=d=>{const n=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getD
 /* Maya numeral: a bar is five, a dot is one. */
 const mnum=n=>{const bars=Math.floor(n/5),dots=n%5;let g='';for(let i=0;i<bars;i++)g+=`<rect x="1" y="${12.4-5*i}" width="14" height="3.4" rx="1.2"/>`;for(let j=0;j<dots;j++)g+=`<circle cx="${8+(j-(dots-1)/2)*4}" cy="${13.6-5*bars}" r="1.7"/>`;return `<svg viewBox="0 0 16 16" role="img" aria-label="${n}">${g}</svg>`};
 
-const H0=6,N0=-3,N1=45,GUT=40,DAYS=[];let PX=72;
+const H0=6,N0=-3,N1=45,GUT=40,DAYS=[];let PX=72,BASE=72;
 for(let i=N0;i<=N1;i++)DAYS.push(addD(T0,i));
 const cal=$('#cal'),strip=$('#strip'),sheet=$('#sheet'),zoom=$('#zoom');
 let REAL=[],STATE='loading',OCC={},cw=320,shown=-1,bucket=3;
@@ -456,38 +470,54 @@ function classOcc(){const out=[],iso=x=>/^\d{4}-\d{2}-\d{2}$/.test(String(x||'')
 function setAlias(){for(const k of Object.keys(ALIAS))delete ALIAS[k];const h=SCHED.hosts&&typeof SCHED.hosts==='object'?SCHED.hosts:{};Object.keys(h).forEach(n=>{const pl=h[n]&&h[n].places;if(Array.isArray(pl))pl.forEach(x=>{if(typeof x==='string'&&x&&x!==n&&!Object.hasOwn(h,x))ALIAS[x]=n})})}
 const pos=m=>(Math.max(m,H0*60)-H0*60)/60*PX;
 const isPast=e=>e.day<T0||(+e.day===+T0&&!e.ad&&e.b<=NOWM);
-const lanesFor=()=>cw<430?2:cw<640?4:5;
-function bub(e,st,h,lanes,row){
-  const time=fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e)),price=e.pl,one=row||lanes===1;
-  const th=e.img&&one&&h>=38?Math.min(84,h-10):0,big=e.img&&!th&&h>=150&&lanes<3;
-  /* How many lines of the description fit under the title, time and price. */
+const lanesFor=()=>cw<430?2:cw<640?3:cw<900?4:5;
+function bub(e,st,h,one,wpx,cv){
+  const time=fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e)),price=e.pl;
+  const th=e.img&&one&&h>=38?Math.min(84,h-10):0,big=e.img&&!th&&!cv&&h>=150&&wpx>=150;
   /* What fits: a short card shows a one-line title and the time; the price and place join when there is room.
      On a full-width card the place sits after the time, or on its own line when the card is tall enough. */
-  const where=e.v||e.town,n=Math.floor((h-10)/17),t1=one?(row||e.t.length<=34||h<62):n<4,pp=!one&&n>=3&&(price||where),
-    base=12+(t1?17:34)+16+(pp?16:0),ownLine=one&&where&&!row&&h>=base+16,
+  const where=e.v||e.town,n=Math.floor((h-7)/16),long=e.t.length>Math.floor((wpx-16)/7.3),t1=one?(e.t.length<=34||h<62):!(long&&n>=3),
+    pp=!one&&n-(t1?1:2)>=2&&(price||where),base=12+(t1?17:34)+16+(pp?16:0),ownLine=one&&where&&h>=base+16,
     pl=where?`<svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg>${esc(where)}`:'';
-  const used=base+(ownLine?16:0),dl=!(e.bl||e.d)?0:row?(h>=60?1:0):Math.min(big?2:3,Math.floor((h-used)/16));
-  return `<button class="ev${row?' row':''}${t1&&!row?' sm':''}${th?' wt':''}${isPast(e)?' past':''}${WANT[wk(e)]?' wl':''}" data-o="${e.oid}" style="--c:${TYPES[e.type].c};${th?'--th:'+th+'px;':''}${st}"><b>${esc(e.t)}</b>`+
-    (one?`<i>${time}${price?', '+price:''}${ownLine?'':' '+pl}</i>`:`<i>${time}</i>${pp?'<i>'+price+(where?' '+pl:'')+'</i>':''}`)+
+  /* A narrow card with room for one line under the title: the place counts for more than the end time, so the end time goes first when both do not fit. */
+  const cap=Math.floor((wpx-16)/6.3),tp=time+(price?', '+price:''),sp=fmtT(e.s)+(price?', '+price:''),
+    line=!where?tp:cap-tp.length>=9?tp+' '+pl:cap-sp.length>=7?sp+' '+pl:fmtT(e.s)+' '+pl;
+  const used=base+(ownLine?16:0),dl=!(e.bl||e.d)?0:Math.min(big?2:3,Math.floor((h-used)/16));
+  return `<button class="ev${t1?' sm':''}${th?' wt':''}${cv?' cv':''}${isPast(e)?' past':''}${WANT[wk(e)]?' wl':''}" data-o="${e.oid}" data-a="${e.a}" style="--c:${TYPES[e.type].c};${th?'--th:'+th+'px;':''}${st}"><b>${esc(e.t)}</b>`+
+    (one?`<i>${time}${price?', '+price:''}${ownLine?'':' '+pl}</i>`:pp?`<i>${time}</i><i${price?'':' class="pl"'}>${price}${where?(price?' ':'')+pl:''}</i>`:`<i>${line}</i>`)+
     (ownLine?`<i class="pl">${pl}</i>`:'')+
     (dl>0?`<span class="ds" style="-webkit-line-clamp:${dl}">${esc(e.bl||e.d)}</span>`:'')+
     (th?`<img class="th" src="${e.img}" alt="" loading="lazy">`:big?`<img src="${e.img}" alt="" loading="lazy">`:'')+'</button>';
 }
-/* Events that overlap share the column in lanes. When too many overlap for the width, they stack as rows instead, each near its start time. */
+/* Every event sits at its own time, and its height is its length. Events that run at the same time share the width in columns.
+   When more events overlap than there are columns, a later event lies over an earlier one in the same column. It starts lower,
+   so the earlier one's title and time stay in view, and a small step to the right keeps the earlier one's edge in view. */
 function dayHtml(l){
-  const MINH=46,minMin=Math.ceil(MINH/PX*60);
-  l.forEach(e=>{e.a=toMin(e.s);e.b=toMin(e.e);e.vb=Math.max(e.b,e.a+minMin)});
-  l.sort((x,y)=>x.a-y.a||y.b-x.b);
-  const maxL=lanesFor(),groups=[];let cur=null,floor=0,out='';
+  const ph=innerWidth<=600,MINH=ph?40:46,HDR=ph?34:40,TTL=ph?20:24,minMin=Math.ceil(MINH/PX*60);
+  l.forEach(e=>{e.a=toMin(e.s);e.b=toMin(e.e);e.vb=Math.max(e.ne?e.a+60:e.b,e.a+minMin);delete e.cov});
+  l.sort((x,y)=>x.a-y.a||y.vb-x.vb);
+  const soft=lanesFor(),hard=soft+1,groups=[];let cur=null,out='';
   l.forEach(e=>{if(cur&&e.a<cur.end){cur.ev.push(e);cur.end=Math.max(cur.end,e.vb)}else groups.push(cur={ev:[e],end:e.vb})});
   groups.forEach(g=>{
-    const lanes=[];
-    g.ev.forEach(e=>{let i=0;while(lanes[i]!==undefined&&lanes[i]>e.a)i++;lanes[i]=e.vb;e.ln=i});
-    if(lanes.length<=maxL){
-      const w=100/lanes.length;let bot=floor;
-      g.ev.forEach(e=>{const top=Math.max(pos(e.a)+1,floor),h=Math.max(MINH-2,pos(e.b)-top-1);bot=Math.max(bot,top+h+2);out+=bub(e,`top:${top}px;height:${h}px;left:calc(${w*e.ln}% + 2px);width:calc(${w}% - 4px)`,h,lanes.length)});
-      floor=bot;
-    }else{const rh=PX<60?44:62;g.ev.forEach(e=>{const top=Math.max(pos(e.a)+1,floor);floor=top+rh+2;out+=bub(e,`top:${top}px;height:${rh}px;left:2px;right:2px`,rh,9,1)})}
+    const cols=[],gap=(c,e)=>(e.a-c[c.length-1].a)/60*PX,
+      pick=(e,need)=>{let b=-1;cols.forEach((c,k)=>{if(gap(c,e)>=need&&(b<0||gap(c,e)>gap(cols[b],e)))b=k});return b};
+    g.ev.forEach(e=>{
+      let i=cols.findIndex(c=>c.every(x=>x.vb<=e.a));
+      if(i<0&&cols.length<soft)i=cols.push([])-1;
+      if(i<0)i=pick(e,HDR);
+      if(i<0&&cols.length<hard)i=cols.push([])-1;
+      if(i<0)i=pick(e,TTL);
+      if(i<0)i=pick(e,-1);
+      const under=cols[i].filter(x=>x.vb>e.a);
+      e.ln=i;e.dp=under.length?Math.max(...under.map(x=>x.dp))+1:0;
+      under.forEach(x=>{if(x.cov===undefined)x.cov=e.a});
+      cols[i].push(e)});
+    const n=cols.length,w=100/n;
+    g.ev.forEach(e=>{
+      let sp=1;while(e.ln+sp<n&&!cols[e.ln+sp].some(x=>x.a<e.vb&&x.vb>e.a))sp++;
+      const top=pos(e.a)+1,h=Math.max(MINH-2,pos(e.vb)-top-1),ind=Math.min(e.dp,3)*7,cv=e.cov!==undefined,
+        vh=cv?Math.max(TTL,Math.min(h,pos(e.cov)-top-1)):h;
+      out+=bub(e,`top:${top}px;height:${h}px;left:calc(${w*e.ln}% + ${2+ind}px);width:calc(${w*sp}% - ${4+ind}px)`,vh,n===1,cw*sp/n-4-ind,cv)});
   });
   return out;
 }
@@ -495,7 +525,11 @@ const adblk=e=>`<button class="ev${isPast(e)?' past':''}${WANT[wk(e)]?' wl':''}"
 const EMPTY={loading:'Loading events…',error:'Events did not load. Check your connection and open the page again.',ok:'Nothing posted for this day yet.'};
 
 function renderCal(){
-  const st=cal.scrollTop;OCC={};
+  /* Hour height. With classes in view a day holds far more, so an hour gets more room: 72px,
+     enough for a title, a time and a place in a one-hour class. The same hour stays at the top of the screen. */
+  const want=F.types.length||F.all||F.fav?72:BASE,hrsTop=cal.scrollTop/PX;
+  if(want!==PX){PX=want;document.documentElement.style.setProperty('--px',PX+'px')}
+  const st=hrsTop*PX;OCC={};
   let hrs='';for(let h=H0+1;h<24;h++)hrs+=`<span style="top:${(h-H0)*PX}px">${h%12||12}${h<12?'am':'pm'}</span>`;
   const nt=(NOWM-H0*60)/60*PX,cols=[];ADS=[];
   DAYS.forEach((d,i)=>{
@@ -522,11 +556,10 @@ function size(){
   cw=Math.max(200,cal.clientWidth-GUT);cal.style.setProperty('--cw',cw+'px');
   /* Hour height: 72px on wide screens; on a phone, whatever makes about ten hours fit under the day header.
      It is set when the width changes (first load, rotation), never while a browser toolbar slides during a scroll. */
-  let rescale=false;const hrsTop=cal.scrollTop/PX;
   if(innerWidth!==lastW){lastW=innerWidth;const want=innerWidth<=600?Math.round(Math.min(72,Math.max(38,(cal.clientHeight-32)/10))):72;
-    if(want!==PX){PX=want;document.documentElement.style.setProperty('--px',PX+'px');rescale=true;bucket=-1}}
-  if(lanesFor()!==bucket){bucket=lanesFor();renderCal()}
-  if(rescale)cal.scrollTop=hrsTop*PX;shown=-1;mark()
+    if(want!==BASE){BASE=want;bucket=-1}}
+  if(cw!==bucket){bucket=cw;renderCal()}
+  shown=-1;mark()
 }
 const goDay=i=>{CUR=Math.max(0,Math.min(i,DAYS.length-1));cal.style.setProperty('--i',CUR);if(cal.scrollLeft)cal.scrollLeft=0;const g=cal.firstElementChild;if(g)g.classList.toggle('noad',!ADS[CUR]);mark()};
 /* Open on what is on now: an hour back, or just above today's next event if that is later. */
@@ -561,6 +594,40 @@ cal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();g
 cal.addEventListener('click',e=>{const b=e.target.closest('.ev');if(b)openSheet(b.dataset.o)});
 
 /* Event details */
+/* Add to calendar. Guatemala keeps the same clock all year (6 hours behind UTC), so the file states times in UTC.
+   An event with no posted end time is entered as one hour; one with no posted time as a whole day. */
+const CALI='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>';
+function calInfo(e){
+  const d=e.day,day=ymd(d).replace(/-/g,''),next=ymd(addD(d,1)).replace(/-/g,''),a=e.ad?0:toMin(e.s),b=e.ad?0:e.ne?Math.min(a+60,1439):toMin(e.e),
+    hm=m=>pad(Math.floor(m/60))+pad(m%60)+'00',utc=m=>new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate(),0,m+360)).toISOString().replace(/[-:]|\.\d+/g,'');
+  return {title:e.t,loc:[e.v,e.town==='San Marcos'?'San Marcos La Laguna':e.town,'Sololá, Guatemala'].filter(Boolean).join(', '),
+    text:[e.d,e.pl?'Price: '+e.pl:'',e.hn?'Host: '+e.hn:'',/^https:\/\//.test(e.url)?e.url:'','From Qué Pasa, quepasaatitlan.com'].filter(Boolean).join('\n'),
+    g:e.ad?day+'/'+next:day+'T'+hm(a)+'/'+day+'T'+hm(b),
+    ics:e.ad?['DTSTART;VALUE=DATE:'+day,'DTEND;VALUE=DATE:'+next]:['DTSTART:'+utc(a),'DTEND:'+utc(b)]};
+}
+const gcal=e=>{const c=calInfo(e);return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(c.title)+'&dates='+c.g+'&ctz=America%2FGuatemala&location='+encodeURIComponent(c.loc)+'&details='+encodeURIComponent(c.text)};
+function icsFile(list){
+  const x=t=>String(t).replace(/\\/g,'\\\\').replace(/([;,])/g,'\\$1').replace(/\r?\n/g,'\\n'),fold=l=>l.replace(/(.{70})(?=.)/g,'$1\r\n '),
+    stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,''),out=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Que Pasa//quepasaatitlan.com//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH'];
+  list.forEach(e=>{const c=calInfo(e);out.push('BEGIN:VEVENT','UID:'+String(e.oid).replace(/[^A-Za-z0-9_-]/g,'')+'@quepasaatitlan.com','DTSTAMP:'+stamp,
+    ...c.ics,'SUMMARY:'+x(c.title),'LOCATION:'+x(c.loc),'DESCRIPTION:'+x(c.text),'END:VEVENT')});
+  return out.concat('END:VCALENDAR').map(fold).join('\r\n')+'\r\n';
+}
+/* On an iPhone or iPad, Safari opens a calendar file with its own "Add to Calendar" screen (for several events: "Add All"). Elsewhere the file is saved, and opening it adds the events. */
+function addIcs(list,name){
+  const txt=icsFile(list),ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  if(ios){location.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(txt);return}
+  const u=URL.createObjectURL(new Blob([txt],{type:'text/calendar;charset=utf-8'})),a=document.createElement('a');
+  a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+}
+/* Google Calendar takes one event per link, so a whole list becomes a short screen with one Add button per event. */
+function googleList(list){
+  SHE=null;delete sheet.dataset.img;
+  sheet.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="sht" style="--c:var(--lake)"><button class="x" id="shx" aria-label="Close">×</button><div class="shb">
+    <h2 id="sht">Add to Google Calendar</h2><p class="note" style="margin:0 0 6px">Google Calendar takes one event at a time. Tap Add for each event, then save it in Google Calendar.</p>
+    <ul class="glist">${list.map(e=>`<li><div>${esc(e.t)}<span>${fmtD(e.day)}${e.ad?'':', '+fmtT(e.s)}</span></div><a href="${esc(gcal(e))}" target="_blank" rel="noopener">Add</a></li>`).join('')}</ul></div></div>`;
+  sheet.hidden=false;sheet.querySelector('#shx').focus();
+}
 function openSheet(oid){
   const e=OCC[oid]||HOCC[oid]||MOCC[oid];if(!e)return;SHE=e;const on=!!WANT[wk(e)];
   const t=TYPES[e.type],when=e.ad?'Time not posted':e.ne?'From '+fmtT(e.s):fmtT(e.s)+' – '+fmtT(e.e);
@@ -583,6 +650,7 @@ function openSheet(oid){
         <div><dt>${ICON.host}<span class="vh">Host</span></dt><dd>${esc(e.hn||'Host not posted')}</dd></div>
       </dl>
       <button class="want" id="want" aria-pressed="${on}">${HEART}<span>${on?'On my list':'Add to my list'}</span></button>
+      <div class="addcal"><p>Add to your calendar</p><a href="${esc(gcal(e))}" target="_blank" rel="noopener">${CALI}Google Calendar</a><button id="ics">${CALI}Apple Calendar</button></div>
       ${e.d?`<p class="d">${esc(e.d)}</p>`:''}
       ${link}
       ${e.old?'<p class="note" style="margin:12px 0 0">This time comes from an earlier week. This host changes its classes each week, so ask the host first.</p>':''}
@@ -596,6 +664,8 @@ const closeZoom=()=>{zoom.hidden=true;zoom.innerHTML=''};
 sheet.addEventListener('click',ev=>{
   if(ev.target===sheet||ev.target.id==='shx'){closeSheet();return}
   const w=ev.target.closest('#want');if(w&&SHE){const on=toggleWant(SHE);w.setAttribute('aria-pressed',on);w.querySelector('span').textContent=on?'On my list':'Add to my list';return}
+  if(ev.target.closest('#ics')&&SHE){addIcs([SHE],'que-pasa-event.ics');return}
+  const ga=ev.target.closest('.glist a');if(ga){ga.textContent='Opened';ga.classList.add('ok');return}
   if(ev.target.closest('#pz')&&sheet.dataset.img){zoom.innerHTML=`<img src="${sheet.dataset.img}" alt="Event poster, full size">`;zoom.hidden=false}
 });
 zoom.addEventListener('click',closeZoom);
@@ -675,7 +745,8 @@ function renderMine(){
   const items=Object.keys(WANT).filter(k=>WANT[k].date>=today).map(k=>({k:k,e:live.get(k)||null,x:live.get(k)||WANT[k]})).sort((a,b)=>(a.x.date+(a.x.s||'')).localeCompare(b.x.date+(b.x.s||'')));
   const tab=document.querySelector('nav.tabs a[data-v=mine]');if(tab)tab.classList.toggle('has',items.length>0);
   if(!items.length){$('#mlist').innerHTML='<p class="note" style="margin-top:14px">Nothing on your list yet.</p><a class="go" href="#calendar">See the calendar</a>';return}
-  let out='',last='';
+  const liveN=items.filter(i=>i.e).length;
+  let out=liveN?`<div class="addcal"><p>Add my whole list to your calendar</p><button id="mgc">${CALI}Google Calendar</button><button id="mics">${CALI}Apple Calendar</button></div>`:'',last='';
   items.forEach(({k,e,x})=>{
     const d=new Date(+x.date.slice(0,4),+x.date.slice(5,7)-1,+x.date.slice(8,10)),oid=e?e.id+'_'+e.date:'';
     if(x.date!==last){out+=(last?'</ul>':'')+`<h3>${x.date===today?'Today, ':x.date===tom?'Tomorrow, ':''}${fmtD(d)}</h3><ul>`;last=x.date}
@@ -685,6 +756,9 @@ function renderMine(){
 }
 $('#mlist').addEventListener('click',e=>{
   const u=e.target.closest('[data-un]');if(u){delete WANT[u.dataset.un];store.set('qp-want',WANT);renderMine();renderCal();return}
+  const all=Object.values(MOCC);
+  if(e.target.closest('#mics')&&all.length){addIcs(all,'que-pasa-my-list.ics');return}
+  if(e.target.closest('#mgc')&&all.length){if(all.length===1)window.open(gcal(all[0]),'_blank','noopener');else googleList(all);return}
   const m=e.target.closest('[data-m]');if(m)openSheet(m.dataset.m);
 });
 
