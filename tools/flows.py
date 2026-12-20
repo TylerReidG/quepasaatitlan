@@ -1,0 +1,167 @@
+"""Qué Pasa user-flow audit. Walks the app the way a visitor does, at phone size with touch input.
+
+    python3 flows.py URL            e.g. http://127.0.0.1:8931/  or  https://quepasaatitlan.com/
+
+Prints one line per check (PASS / FAIL) and exits 1 if any check fails.
+"""
+import sys, datetime, zoneinfo
+from playwright.sync_api import sync_playwright
+
+URL = sys.argv[1]
+import glob
+_found = sorted(glob.glob('/opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell'))
+CHROME = _found[-1] if _found else None   # None: let Playwright use its own installed Chromium
+UA = ('Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) '
+      'Version/17.0 Mobile/15E148 Safari/604.1')
+results = []
+
+
+def check(name, ok, detail=''):
+    results.append(ok)
+    print(('PASS  ' if ok else 'FAIL  ') + name + (('  [' + str(detail) + ']') if detail and not ok else ''))
+
+
+with sync_playwright() as pw:
+    local = URL.startswith('http://127.0.0.1')
+    import os
+    px = os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy')
+    b = pw.chromium.launch(executable_path=CHROME, args=['--no-proxy-server'] if local else [], proxy=None if local or not px else {'server': px})
+    c = b.new_context(viewport={'width': 390, 'height': 664}, device_scale_factor=2, is_mobile=True, has_touch=True,
+                      user_agent=UA, timezone_id='America/Guatemala', ignore_https_errors=not local)
+    p = c.new_page()
+    errors, failed = [], []
+    p.on('pageerror', lambda e: errors.append(str(e)[:200]))
+    p.on('response', lambda r: r.status >= 400 and failed.append(str(r.status) + ' ' + r.url[-60:]))
+    cdp = c.new_cdp_session(p)
+
+    def drag(x0, y0, x1, y1, steps=12):
+        cdp.send('Input.dispatchTouchEvent', {'type': 'touchStart', 'touchPoints': [{'x': x0, 'y': y0}]})
+        for i in range(1, steps + 1):
+            cdp.send('Input.dispatchTouchEvent', {'type': 'touchMove', 'touchPoints': [
+                {'x': x0 + (x1 - x0) * i / steps, 'y': y0 + (y1 - y0) * i / steps}]})
+            p.wait_for_timeout(16)
+        cdp.send('Input.dispatchTouchEvent', {'type': 'touchEnd', 'touchPoints': []})
+        p.wait_for_timeout(900)
+
+    def state():
+        return p.evaluate("""(()=>{const c=document.querySelector('#cal'),pill=document.querySelector('#strip .dp.first'),
+          i=[...document.querySelectorAll('#strip .dp')].indexOf(pill),d=document.querySelectorAll('.day')[i],r=d&&d.getBoundingClientRect(),cr=c.getBoundingClientRect();
+          return {pill:pill?pill.textContent:'',i:i,left:Math.round(c.scrollLeft),top:Math.round(c.scrollTop),inView:!!r&&Math.abs(r.left-cr.left-40)<3,
+                  head:d?d.querySelector('.hd').textContent:''}})()""")
+
+    today = datetime.datetime.now(zoneinfo.ZoneInfo('America/Guatemala'))
+    p.goto(URL, wait_until='networkidle')
+    p.wait_for_timeout(1200)
+
+    # 0. First visit: the interests screen
+    first = p.evaluate("!document.querySelector('#onb').hidden")
+    check('first visit asks what you are interested in', first)
+    if first:
+        p.locator('#onb .obc', has_text='Yoga').click(); p.locator('#onb .obc', has_text='Dance').click(); p.wait_for_timeout(150)
+        check('the button reads "Show my events" once something is picked', p.locator('#obgo').inner_text() == 'Show my events')
+        p.locator('#obgo').click(); p.wait_for_timeout(600)
+        pressed = p.evaluate("[...document.querySelectorAll('#chips .chip[aria-pressed=true]')].map(c=>c.textContent.trim())")
+        check('the calendar opens filtered to the picks', sorted(pressed) == ['Dance', 'Yoga'], pressed)
+        kinds = p.evaluate("[...new Set([...document.querySelectorAll('.day .body .ev')].map(e=>e.style.getPropertyValue('--c')))]")
+        check('only the picked kinds of event show', 0 < len(kinds) <= 2, kinds)
+        p.locator('#chips .chip.all').click(); p.wait_for_timeout(400)
+        check('the filter can be changed back to All', p.evaluate("document.querySelector('#chips .chip.all').getAttribute('aria-pressed')") == 'true')
+
+    # 1. Opens on today
+    s0 = state()
+    check('opens on today (' + s0['pill'] + ')', s0['pill'].endswith(str(today.day)) and s0['inView'] and 'Today' in s0['head'], s0)
+    check('events load', p.locator('.day .ev').count() > 0)
+
+    # 2. Up-and-down scrolling keeps the day
+    for name, d in [('scroll up, slanted', (200, 560, 300, 330)), ('scroll down, slanted', (260, 330, 120, 560)),
+                    ('scroll straight', (200, 520, 205, 340)), ('second scroll', (210, 540, 190, 300))]:
+        drag(*d)
+        s = state()
+        check(name + ' keeps the day', s['pill'] == s0['pill'] and s['inView'] and s['left'] == 0, s)
+
+    # 3. A browser toolbar sliding away (viewport gets taller) must not move the day
+    p.set_viewport_size({'width': 390, 'height': 744}); p.wait_for_timeout(400)
+    drag(200, 600, 200, 380)
+    s = state(); check('day kept when the screen height changes', s['pill'] == s0['pill'] and s['inView'], s)
+    p.set_viewport_size({'width': 390, 'height': 664}); p.wait_for_timeout(400)
+    s = state(); check('day kept when the height changes back', s['pill'] == s0['pill'] and s['inView'], s)
+
+    # 4. A clear swipe changes the day, both ways
+    drag(320, 450, 90, 460); s1 = state()
+    check('swipe left goes to the next day', s1['i'] == s0['i'] + 1 and s1['inView'], s1)
+    drag(90, 450, 320, 455); s2 = state()
+    check('swipe right goes back', s2['i'] == s0['i'] and s2['inView'], s2)
+
+    # 5. Date row and Today button
+    p.locator('#strip .dp').nth(s0['i'] + 2).click(); p.wait_for_timeout(700); s = state()
+    check('tapping a date opens that day', s['i'] == s0['i'] + 2 and s['inView'], s)
+    p.locator('#today').click(); p.wait_for_timeout(700); s = state()
+    check('Today button returns to today', s['i'] == s0['i'] and s['inView'], s)
+
+    # 6. Event details
+    target = None
+    for off in range(0, 10):
+        p.locator('#strip .dp').nth(s0['i'] + off).click(); p.wait_for_timeout(500)
+        n = p.evaluate("(i)=>document.querySelectorAll('.day')[i].querySelectorAll('.body .ev').length", s0['i'] + off)
+        if n:
+            target = s0['i'] + off; break
+    check('a day with events is found within 10 days', target is not None)
+    if target is not None:
+        p.evaluate("(i)=>{const e=document.querySelectorAll('.day')[i].querySelector('.body .ev');document.querySelector('#cal').scrollTop=Math.max(0,e.offsetTop-40)}", target)
+        p.wait_for_timeout(200)
+        p.evaluate("(i)=>document.querySelectorAll('.day')[i].querySelector('.body .ev').click()", target); p.wait_for_timeout(400)
+        open_ = p.evaluate("!document.querySelector('#sheet').hidden")
+        text = p.locator('#sheet').inner_text() if open_ else ''
+        check('tapping an event opens its details', open_ and len(text) > 20)
+        check('details show a way to act (book, message, or a clear note)',
+              p.locator('#sheet a.go').count() > 0 or 'No contact was posted' in text, text[:80])
+        p.locator('#shx').click(); p.wait_for_timeout(300)
+        check('details close', p.evaluate("document.querySelector('#sheet').hidden"))
+    p.locator('#today').click(); p.wait_for_timeout(500)
+
+    # 7. Filter
+    yoga = p.locator('#chips .chip', has_text='Yoga')
+    if yoga.count():
+        yoga.first.click(); p.wait_for_timeout(400)
+        total = p.evaluate("document.querySelectorAll('.day .body .ev').length")
+        check('Yoga filter shows yoga', total > 0, total)
+        p.locator('#chips .chip.all').click(); p.wait_for_timeout(300)
+    else:
+        check('Yoga filter exists', False)
+
+    # 8. Hosts
+    p.locator('nav.tabs a[data-v=hosts]').click(); p.wait_for_timeout(500)
+    n = p.locator('#hlist details').count()
+    check('hosts are listed', n > 0, n)
+    check('hosts start closed', p.locator('#hlist details[open]').count() == 0)
+    if n:
+        d = p.locator('#hlist details').first; d.locator('summary').click(); p.wait_for_timeout(300)
+        check('a host opens and shows content', p.locator('#hlist details[open] .hb').first.inner_text().strip() != '')
+        btn = p.locator('#hlist details[open] li button')
+        if btn.count():
+            btn.first.click(); p.wait_for_timeout(700)
+            check('tapping a host event opens its details', p.evaluate("!document.querySelector('#sheet').hidden"))
+            p.locator('#shx').click(); p.wait_for_timeout(300)
+
+    # 9. Add event
+    p.locator('nav.tabs a[data-v=submit]').click(); p.wait_for_timeout(400)
+    check('Add event form shows', p.locator('#f-date').is_visible())
+    p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(400)
+    s = state(); check('back on the calendar, still on today', s['i'] == s0['i'] and s['inView'], s)
+
+    # 10. Add-to-home-screen invitation after two minutes of use
+    p.evaluate("localStorage.setItem('qp-use','200');localStorage.removeItem('qp-a2')")
+    p.reload(wait_until='networkidle'); p.wait_for_timeout(3500)
+    shown = p.evaluate("!document.querySelector('#a2hs').hidden")
+    check('home-screen invitation appears after two minutes of use', shown)
+    if shown:
+        p.locator('#a2no').click(); p.wait_for_timeout(300)
+        check('invitation closes on "Not now"', p.evaluate("document.querySelector('#a2hs').hidden"))
+
+    check('no script errors', not errors, errors[:3])
+    check('no missing files', not failed, failed[:5])
+    p.screenshot(path='/tmp/flows-last.png')
+    b.close()
+
+print(f'{sum(results)} of {len(results)} checks passed')
+sys.exit(0 if all(results) else 1)
