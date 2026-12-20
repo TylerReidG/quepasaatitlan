@@ -324,6 +324,8 @@ nav.tabs svg{width:20px;height:20px}
 .facts dt svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .facts dd{margin:0;font-size:16px;font-weight:500}
 .facts dd small{display:block;font-size:13px;font-weight:400;color:var(--mute)}
+.facts a.map{display:block;color:inherit;text-decoration:none}
+.facts a.map small{color:var(--acc);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .sh p.d{margin:0 0 18px;max-width:60ch}
 /* Add your venue */
 #hadd{margin-top:26px;padding:18px;border-radius:18px;background:var(--soft)}
@@ -563,7 +565,7 @@ function openSheet(oid){
       <h2 id="sht">${esc(e.t)}</h2>
       <dl class="facts">
         <div><dt>${ICON.when}<span class="vh">When</span></dt><dd>${fmtD(e.day)}<small>${when}</small></dd></div>
-        <div><dt>${ICON.where}<span class="vh">Where</span></dt><dd>${esc(where)}</dd></div>
+        <div><dt>${ICON.where}<span class="vh">Where</span></dt><dd>${e.v?`<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent([e.v,e.town==='San Marcos'?'San Marcos La Laguna':e.town,'Sololá, Guatemala'].filter(Boolean).join(', '))}" target="_blank" rel="noopener">${esc(where)}<small>Open in Google Maps</small></a>`:esc(where)}</dd></div>
         <div><dt>${ICON.price}<span class="vh">Price</span></dt><dd>${e.p<0?'Price not posted':money(e.p)}</dd></div>
         <div><dt>${ICON.host}<span class="vh">Host</span></dt><dd>${esc(e.hn||'Host not posted')}</dd></div>
       </dl>

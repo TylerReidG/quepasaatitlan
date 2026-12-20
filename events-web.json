@@ -162,24 +162,6 @@
   "contact": "https://fungiacademy.com"
  },
  {
-  "event_id": "2026-12-24-1330-weekly-cacao-ceremony",
-  "date": "2026-12-24",
-  "start": "13:30",
-  "end": "16:30",
-  "title": "Weekly Cacao Ceremony",
-  "type": "healing",
-  "place": "Vórtice Raíz",
-  "town": "San Marcos",
-  "price_q": "",
-  "host": "Vórtice Raíz",
-  "link": "https://www.vorticeraiz.com/cacaoceremonysanmarcos",
-  "description": "Weekly Thursday cacao ceremony in four stages, in the Maya K'iche' tradition.",
-  "status": "new",
-  "source": "vorticeraiz.com",
-  "blurb": "Guided cacao ceremony",
-  "contact": "https://www.vorticeraiz.com/cacaoceremonysanmarcos"
- },
- {
   "event_id": "2026-12-24-1500-contact-improv",
   "date": "2026-12-24",
   "start": "15:00",
@@ -466,24 +448,6 @@
   "source": "a flyer in town",
   "blurb": "Lecture and tour on growing mushrooms",
   "contact": "https://fungiacademy.com"
- },
- {
-  "event_id": "2026-12-31-1330-weekly-cacao-ceremony",
-  "date": "2026-12-31",
-  "start": "13:30",
-  "end": "16:30",
-  "title": "Weekly Cacao Ceremony",
-  "type": "healing",
-  "place": "Vórtice Raíz",
-  "town": "San Marcos",
-  "price_q": "",
-  "host": "Vórtice Raíz",
-  "link": "https://www.vorticeraiz.com/cacaoceremonysanmarcos",
-  "description": "Weekly Thursday cacao ceremony in four stages, in the Maya K'iche' tradition.",
-  "status": "new",
-  "source": "vorticeraiz.com",
-  "blurb": "Guided cacao ceremony",
-  "contact": "https://www.vorticeraiz.com/cacaoceremonysanmarcos"
  },
  {
   "event_id": "2027-01-01-1300-the-art-of-self-love",

@@ -11,8 +11,8 @@
    "contact": "+502 3301 1835"
   },
   "Doron Yoga & Zen Center": {
-   "about": "Daily morning yoga, meditation and pranayama. Not held when a private event is on.",
-   "schedule": "https://doronyoga.secure.retreat.guru/program/drop-ins-buddha-cafe/"
+   "about": "Yoga and Zen centre in Tzununá. Its page for drop-in classes is no longer online, so ask them before you go.",
+   "schedule": "https://www.doronyoga.com/contact"
   },
   "Las Pirámides del Ka": {
    "about": "Meditation centre. Moon Course sessions Monday to Saturday at 7 am, 10 am and 5 pm; you can join for single days. Ask there for the price."
@@ -123,29 +123,6 @@
    "blurb": "Daily slow afternoon class",
    "description": "Daily afternoon restorative yoga at Kawoq Forest (The Yoga Forest), drop-ins welcome. About 20 minutes on foot above San Marcos.",
    "source": "kawoqforest.com"
-  },
-  {
-   "host": "Doron Yoga & Zen Center",
-   "place": "Doron Yoga & Zen Center",
-   "town": "Tzununá",
-   "title": "Morning Yoga, Meditation and Pranayama",
-   "type": "yoga",
-   "days": [
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri",
-    "sat",
-    "sun"
-   ],
-   "start": "07:00",
-   "end": "08:55",
-   "price_q": 100,
-   "link": "https://doronyoga.secure.retreat.guru/program/drop-ins-buddha-cafe/",
-   "blurb": "Daily drop-in practice",
-   "description": "Daily drop-in yoga, meditation and pranayama with the Doron Yoga staff. Not held when a private event is on. Breakfast afterwards if you ask ahead.",
-   "source": "doronyoga.com"
   },
   {
    "host": "KEFI Collective",

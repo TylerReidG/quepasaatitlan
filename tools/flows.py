@@ -115,6 +115,8 @@ with sync_playwright() as pw:
         check('tapping an event opens its details', open_ and len(text) > 20)
         check('details show a way to act (book, message, or a clear note)',
               p.locator('#sheet a.go').count() > 0 or 'No contact was posted' in text, text[:80])
+        m = p.locator('#sheet a.map')
+        check('the place opens Google Maps (when a place is posted)', m.count() == 0 or (m.get_attribute('href') or '').startswith('https://www.google.com/maps/search/?api=1&query='))
         p.locator('#shx').click(); p.wait_for_timeout(300)
         check('details close', p.evaluate("document.querySelector('#sheet').hidden"))
     p.locator('#today').click(); p.wait_for_timeout(500)
