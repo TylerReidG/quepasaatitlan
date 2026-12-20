@@ -428,6 +428,8 @@ function norm(r){
   if(!r||typeof r!=='object')return null;
   const s=String(r.start||'').trim(),en=String(r.end||'').trim();
   if(!/^\d{4}-\d{2}-\d{2}$/.test(String(r.date||''))||(s&&!T24.test(s))||/^(cancelled|rejected)$/.test(String(r.status||'')))return null;
+  /* Only San Marcos La Laguna and Tzununá. An event that names another town is left out; one with no town stays. */
+  const tw=String(r.town||'').trim();if(tw&&!/^(san marcos|tzunun)/i.test(tw.normalize('NFD').replace(/[\u0300-\u036f]/g,'')))return null;
   const ad=!s;let e=en,ne=0;
   if(!ad&&(!T24.test(en)||toMin(en)<=toMin(s))){ne=1;const m=Math.min(toMin(s)+90,1439);e=pad(Math.floor(m/60))+':'+pad(m%60)}
   const ty=r.type==='performance'?'show':Object.hasOwn(TYPES,String(r.type))?String(r.type):'other';
