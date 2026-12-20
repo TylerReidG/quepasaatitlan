@@ -361,9 +361,9 @@ nav.tabs a.has svg{fill:var(--acc);stroke:var(--acc)}
 #today{height:38px;padding:0 12px;font-size:13px}
 #sbtn{width:38px;height:38px}
 #lang{top:max(5px,calc(env(safe-area-inset-top) * 1.5 - 1px));height:28px;right:8px}
-html.edge .brand{height:78px;padding-top:44px}
-html.edge .brand svg{height:52px}
-html.edge #lang{top:42px}
+html.edge .brand{height:calc(max(58px,env(safe-area-inset-top) * 1.5) + 38px);padding-top:max(58px,calc(env(safe-area-inset-top) * 1.5))}
+html.edge .brand svg{height:64px}
+html.edge #lang{top:max(56px,calc(env(safe-area-inset-top) * 1.5 - 2px))}
 .dp{width:40px;height:44px;border-radius:12px}
 .dp span{font-size:10.5px}
 .dp b{font-size:18px}
@@ -798,7 +798,11 @@ function reportSent(e,kind){
 }
 {const lb=document.getElementById('lang');lb.textContent=LANG==='es'?'EN':'ES';lb.title=LANG==='es'?'English':'Español';lb.addEventListener('click',()=>setLang(LANG==='es'?'en':'es'))}
 /* Safari on iOS 26 and later lays a soft blur over the top strip of a page when its toolbar is at the bottom. The title bar gets a taller sky there, so the title and the language button sit below the blur. */
-if((/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1))&&/Version\/(2[6-9]|[3-9]\d)[.\d]* /.test(navigator.userAgent)&&!(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true))document.documentElement.classList.add('edge');
+/* This holds for Safari, for the home-screen app and for pages opened inside other apps. The home-screen app does not name its version, so the
+   check also asks the browser engine for a feature that arrived with version 26. */
+{const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ let v26=/Version\/(2[6-9]|[3-9]\d)[.\d]* /.test(ua);try{v26=v26||CSS.supports('anchor-name','--a')||CSS.supports('position-area','top')}catch(e){}
+ if(ios&&v26)document.documentElement.classList.add('edge')}
 /* Event details */
 /* Add to calendar. Guatemala keeps the same clock all year (6 hours behind UTC), so the file states times in UTC.
    An event with no posted end time is entered as one hour; one with no posted time as a whole day. */
