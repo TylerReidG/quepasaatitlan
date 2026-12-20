@@ -343,7 +343,7 @@ with sync_playwright() as pw:
             q.goto(BASE, wait_until='networkidle'); q.wait_for_function("document.querySelectorAll('.day .ev').length>0", timeout=15000)
             oids = q.evaluate("[...new Set([...document.querySelectorAll('.day .ev[data-o]:not(.cx):not(.past)')].map(b=>b.dataset.o))].slice(0,2)")
             for o in oids:
-                q.evaluate("o=>{const b=[...document.querySelectorAll('.day .ev[data-o]')].find(x=>x.dataset.o===o);b.click();if(document.querySelector('#sheet').hidden)b.click()}", o)
+                q.evaluate("o=>{const hit=()=>[...document.querySelectorAll('.day .ev[data-o]')].find(x=>x.dataset.o===o).click();hit();if(document.querySelector('#sheet').hidden)hit()}", o)   # a covered card comes to the front on the first tap and is drawn again
                 q.wait_for_timeout(300); q.locator('#want').click(); q.wait_for_timeout(200); q.locator('#shx').click(); q.wait_for_timeout(200)
             q.locator('nav.tabs a[data-v=mine]').click(); q.wait_for_timeout(500)
             return len(oids)
