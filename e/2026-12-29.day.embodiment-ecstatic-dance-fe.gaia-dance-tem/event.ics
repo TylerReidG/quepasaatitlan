@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-29.day.embodiment-ecstatic-dance-fe.gaia-dance-tem@quepasa
+ atitlan.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Embodiment Ecstatic Dance Festival
+LOCATION:Gaia Dance Temple\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Festival from Dec 29\, 2026 to Jan 1\, 2027. Full festival
+  US$162\; day passes US$53-$83 via bio link. Source: Instagram @gaiada
+ ncetemple.\nHost: Gaia Dance Temple\nhttps://www.instagram.com/gaiadan
+ cetemple/p/Dg3DwRFG_7Y/\nhttps://quepasaatitlan.com/e/2026-12-29.day.e
+ mbodiment-ecstatic-dance-fe.gaia-dance-tem/\nFrom Qué Pasa\, quepasaat
+ itlan.com
+END:VEVENT
+END:VCALENDAR

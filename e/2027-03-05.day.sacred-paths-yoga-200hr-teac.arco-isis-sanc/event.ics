@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-05.day.sacred-paths-yoga-200hr-teac.arco-isis-sanc@quepasa
+ atitlan.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Sacred Paths Yoga 200hr Teacher Training
+LOCATION:Arco Isis Sanctuary\, San Marcos La Laguna\, Sololá\, Guatema
+ la
+DESCRIPTION:21-day 200hr yoga teacher training\, Mar 5-25\, 2027\, at 
+ Arco Isis Sanctuary. Source: arcoisisatitlan.com.\nHost: Sacred Paths 
+ Yoga\nhttps://arcoisisatitlan.com/upcoming/sacred-paths-yoga-200hr-ytt
+ -march-2027\nhttps://quepasaatitlan.com/e/2027-03-05.day.sacred-paths-
+ yoga-200hr-teac.arco-isis-sanc/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

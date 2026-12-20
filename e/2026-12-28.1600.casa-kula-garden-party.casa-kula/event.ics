@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28.1600.casa-kula-garden-party.casa-kula@quepasaatitlan.co
+ m
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T220000Z
+DTEND:20261228T230000Z
+SUMMARY:Casa Kula Garden Party
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Live music (@danieljblooms\, @emmaugusta.healingarts\, @sh
+ ea_gordon)\, Air Altar fire\, cacao\, song circle\, Hapé Hour\, Kula C
+ afea. Welcome from 16:00. Q100 pre-register by DM\, Q150 at door.\nPri
+ ce: Q150\nHost: Casa Kula\nhttps://www.instagram.com/casa_kula/p/DhECb
+ _hgevX/\nhttps://quepasaatitlan.com/e/2026-12-28.1600.casa-kula-garden
+ -party.casa-kula/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01.day.grief-retreat-a-rite-of-pass.arco-isis-sanc@quepasa
+ atitlan.com
+DTSTAMP:20270501T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Grief Retreat: A Rite of Passage
+LOCATION:Arco Isis Sanctuary\, San Marcos La Laguna\, Sololá\, Guatema
+ la
+DESCRIPTION:Somatic healing retreat\, May 1-7\, 2027\, led by Arco Isi
+ s in-house facilitators. Source: arcoisisatitlan.com/upcoming.\nHost: 
+ Arco Isis Sanctuary\nhttps://arcoisisatitlan.com/upcoming\nhttps://que
+ pasaatitlan.com/e/2027-05-01.day.grief-retreat-a-rite-of-pass.arco-isi
+ s-sanc/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-06.day.shamana-cacao-kirtan.shamana-yoga-r@quepasaatitlan.
+ com
+DTSTAMP:20270306T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Shamana Cacao Kirtan
+LOCATION:Shamana Yoga Retreat Center\, San Marcos La Laguna\, Sololá\,
+  Guatemala
+DESCRIPTION:Cacao kirtan at Shamana: sacred music\, mantra and communi
+ ty. In person or live on Instagram. No time posted. Source: shamana-at
+ itlan.com.\nHost: Shamana\nhttps://www.shamana-atitlan.com/shamana-kir
+ tan\nhttps://quepasaatitlan.com/e/2027-03-06.day.shamana-cacao-kirtan.
+ shamana-yoga-r/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

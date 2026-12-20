@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-08.day.cymatic-harmony-sound-healin.maestro-valley@quepasa
+ atitlan.com
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Cymatic Harmony Sound Healing Certification Retreat
+LOCATION:Maestro Valley\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Six-day sound healing certification retreat\, Mar 8-13\, 2
+ 027\, led by Dan Byrne at Maestro Valley. Source: maestrovalley.com.\n
+ Host: Cymatic Harmony & Holistic University\nhttps://www.maestrovalley
+ .com/cymaticharmony\nhttps://quepasaatitlan.com/e/2027-03-08.day.cymat
+ ic-harmony-sound-healin.maestro-valley/\nFrom Qué Pasa\, quepasaatitla
+ n.com
+END:VEVENT
+END:VCALENDAR

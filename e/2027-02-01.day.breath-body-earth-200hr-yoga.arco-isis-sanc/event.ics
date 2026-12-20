@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-01.day.breath-body-earth-200hr-yoga.arco-isis-sanc@quepasa
+ atitlan.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Breath Body Earth 200hr Yoga Teacher Training
+LOCATION:Arco Isis Sanctuary\, San Marcos La Laguna\, Sololá\, Guatema
+ la
+DESCRIPTION:3-week 200hr yoga teacher training\, Feb 1-23\, 2027\, at 
+ Arco Isis Sanctuary. From US$3\,300 with room and meals. Source: arcoi
+ sisatitlan.com.\nHost: Breath Body Earth\nhttps://arcoisisatitlan.com/
+ upcoming/breath-body-earth-200hr-ytt-february-2027\nhttps://quepasaati
+ tlan.com/e/2027-02-01.day.breath-body-earth-200hr-yoga.arco-isis-sanc/
+ \nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-02.day.the-art-of-rejuvenation-fast.sacha-center@quepasaat
+ itlan.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:The Art of Rejuvenation Fasting Retreat
+LOCATION:Sacha Center\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Cleansing and juice fasting retreat\, Feb 2-9\, 2027\, at 
+ Sacha Center. Small group of max 10. US$1\,200. Source: onelighttribe.
+ com.\nHost: One Light Tribe\nhttps://onelighttribe.com/event/fasting-r
+ etreat/\nhttps://quepasaatitlan.com/e/2027-02-02.day.the-art-of-rejuve
+ nation-fast.sacha-center/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

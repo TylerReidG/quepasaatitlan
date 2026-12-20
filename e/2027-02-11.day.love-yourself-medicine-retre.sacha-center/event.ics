@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-11.day.love-yourself-medicine-retre.sacha-center@quepasaat
+ itlan.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Love Yourself Medicine Retreat Week
+LOCATION:Sacha Center\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:All-inclusive retreat week\, Feb 11-18\, 2027\, at Sacha C
+ enter with ceremonies\, yoga\, temezcal and sharing circles. US$2\,222
+ . Source: onelighttribe.com.\nHost: One Light Tribe\nhttps://onelightt
+ ribe.com/event/love-yourself-medicine-retreat-week-with-one-light-trib
+ e/\nhttps://quepasaatitlan.com/e/2027-02-11.day.love-yourself-medicine
+ -retre.sacha-center/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

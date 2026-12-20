@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-18.day.visionary-quest-retreat.arco-isis-sanc@quepasaatitl
+ an.com
+DTSTAMP:20270418T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Visionary Quest Retreat
+LOCATION:Arco Isis Sanctuary\, San Marcos La Laguna\, Sololá\, Guatema
+ la
+DESCRIPTION:6-night retreat\, Apr 18-24\, 2027\, with practice\, cerem
+ ony and solo time on the land. From US$1\,900 with room and meals. Sou
+ rce: arcoisisatitlan.com.\nHost: Arco Isis Sanctuary\nhttps://arcoisis
+ atitlan.com/upcoming/visionary-quest-april-2027\nhttps://quepasaatitla
+ n.com/e/2027-04-18.day.visionary-quest-retreat.arco-isis-sanc/\nFrom Q
+ ué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

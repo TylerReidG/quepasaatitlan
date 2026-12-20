@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-06.1500.cacao-dance-with-mose.eagle-s-nest-a@quepasaatitla
+ n.com
+DTSTAMP:20270306T000000Z
+DTSTART:20270306T210000Z
+DTEND:20270307T040000Z
+SUMMARY:Cacao Dance with Mose
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:Cacao dance featuring Matia Kalli. Early bird US$39 via bi
+ o link. Source: Instagram @eaglesnestatitlan.\nHost: Mose\nhttps://www
+ .instagram.com/eaglesnestatitlan/reel/DgLIjTQxh3p/\nhttps://quepasaati
+ tlan.com/e/2027-03-06.1500.cacao-dance-with-mose.eagle-s-nest-a/\nFrom
+  Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

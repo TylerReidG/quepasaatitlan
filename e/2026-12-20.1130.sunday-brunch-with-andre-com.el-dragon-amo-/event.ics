@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20.1130.sunday-brunch-with-andre-com.el-dragon-amo-@quepas
+ aatitlan.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T173000Z
+DTEND:20261220T210000Z
+SUMMARY:Sunday Brunch with Andre & Compañía
+LOCATION:El Dragón / Amo Atitlán\, San Marcos La Laguna\, Sololá\, Gua
+ temala
+DESCRIPTION:Sunday brunch with live music by Andre & Compañía\, food\,
+  golden-hour drinks\, and lake views at Amo Atitlán (El Dragón Hotel).
+ \nHost: El Dragón / Amo Atitlán\nhttps://www.instagram.com/amoatitlan/
+ \nhttps://quepasaatitlan.com/e/2026-12-20.1130.sunday-brunch-with-andr
+ e-com.el-dragon-amo-/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

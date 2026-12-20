@@ -1,9 +1,9 @@
 {
  "runs": {
   "Claude in chat": {
-   "at": "2026-12-20T21:29:48Z",
-   "changed": 4,
-   "note": "Apple Calendar opens a real calendar file per event, which an iPhone can add"
+   "at": "2026-12-20T22:21:39Z",
+   "changed": 13,
+   "note": "Events sync by hand: 72 events from the sheet, 45 new, 7 new posters; story details for Gaia, Trece Cielos, Amo Atitlan"
   }
  }
 }

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-19.day.shamana-200-hour-yoga-teache.shamana-yoga-r@quepasa
+ atitlan.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Shamana 200-Hour Yoga Teacher Training
+LOCATION:Shamana Yoga Retreat Center\, San Marcos La Laguna\, Sololá\,
+  Guatemala
+DESCRIPTION:200-hour yoga teacher training\, Feb 19-Mar 13\, 2027\, at
+  Shamana\, San Marcos La Laguna. Source: shamana-atitlan.com.\nHost: S
+ hamana\nhttps://www.shamana-atitlan.com/yoga-teacher-trainings\nhttps:
+ //quepasaatitlan.com/e/2027-02-19.day.shamana-200-hour-yoga-teache.sha
+ mana-yoga-r/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

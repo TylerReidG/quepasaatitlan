@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14.day.the-jaguar-the-hummingbird-a.sacha-center@quepasaat
+ itlan.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:The Jaguar & the Hummingbird Ancestral Medicine Retreat
+LOCATION:Sacha Center\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Ancestral medicine retreat\, Jan 14-18\, 2027\, at Sacha R
+ etreat Center\, San Marcos La Laguna. US$1\,800. Source: onelighttribe
+ .com.\nHost: One Light Tribe\nhttps://onelighttribe.com/event/jaguar-h
+ ummingbird/\nhttps://quepasaatitlan.com/e/2027-01-14.day.the-jaguar-th
+ e-hummingbird-a.sacha-center/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

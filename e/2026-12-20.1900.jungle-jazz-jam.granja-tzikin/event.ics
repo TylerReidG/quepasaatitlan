@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20.1900.jungle-jazz-jam.granja-tzikin@quepasaatitlan.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261221T010000Z
+DTEND:20261221T030000Z
+SUMMARY:Jungle Jazz Jam
+LOCATION:Granja Tzikin\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Sunday Jungle Jazz Jam open mic\, featured artist Roberto 
+ Melgar. Pizza night with Juliani\; free sauna 4-9 PM\, towels Q25.\nht
+ tps://quepasaatitlan.com/e/2026-12-20.1900.jungle-jazz-jam.granja-tzik
+ in/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13.day.foundations-of-herbal-medici.casa-curativa@quepasaa
+ titlan.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Foundations of Herbal Medicine Training
+LOCATION:Casa Curativa\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:7-day herbal medicine training\, Mar 13-19\, 2027\, at Cas
+ a Curativa\, Tzununá. Source: casacurativa.com.\nHost: Casa Curativa\n
+ https://www.casacurativa.com/upcoming-retreats\nhttps://quepasaatitlan
+ .com/e/2027-03-13.day.foundations-of-herbal-medici.casa-curativa/\nFro
+ m Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

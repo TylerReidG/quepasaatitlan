@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27.day.wise-womb-way-herbalism-for-.casa-curativa@quepasaa
+ titlan.com
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Wise Womb Way: Herbalism for Women
+LOCATION:Casa Curativa\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:5-day herbalism course for women\, Feb 27-Mar 3\, 2027\, a
+ t Casa Curativa\, Tzununá. Source: casacurativa.com.\nHost: Casa Curat
+ iva\nhttps://www.casacurativa.com/upcoming-retreats\nhttps://quepasaat
+ itlan.com/e/2027-02-27.day.wise-womb-way-herbalism-for-.casa-curativa/
+ \nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-21.1500.mantra-and-music-mondays-kir.karuna@quepasaatitlan
+ .com
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T210000Z
+DTEND:20261221T220000Z
+SUMMARY:Mantra and Music Mondays Kirtan Class
+LOCATION:Karuna\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Weekly Monday kirtan class at 15:00 with mantras and music
+ \, followed by soup and sauna at 17:00. No experience needed\; recomme
+ nded donation Q100.\nhttps://quepasaatitlan.com/e/2026-12-21.1500.mant
+ ra-and-music-mondays-kir.karuna/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23.0700.curso-de-la-luna.las-piramides-@quepasaatitlan.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T130000Z
+DTEND:20261223T140000Z
+SUMMARY:Curso de la Luna
+LOCATION:Las Pirámides del Ka\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:Moon course starting Dec 23\; full lunar month or by week\
+ , day\, or class. Yoga 07:00-08:15\, metaphysics 10:00-12:00\, meditat
+ ion 17:00-18:15. Source: Instagram @laspiramidesdelka.\nHost: Las Pirá
+ mides del Ka\nhttps://www.instagram.com/laspiramidesdelka/p/DhF5lBooHk
+ 4/\nhttps://quepasaatitlan.com/e/2026-12-23.0700.curso-de-la-luna.las-
+ piramides-/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

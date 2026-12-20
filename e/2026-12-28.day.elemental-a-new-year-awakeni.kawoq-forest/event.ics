@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28.day.elemental-a-new-year-awakeni.kawoq-forest@quepasaat
+ itlan.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Elemental: A New Year Awakening
+LOCATION:Kawoq Forest\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Five-night retreat\, Dec 28\, 2026 to Jan 2\, 2027: yoga\,
+  meditation\, forest bathing\, breathwork\, Maya ceremonies\, NYE fire
+ . From US$1\,057.50. Source: Instagram @kawoqforest.\nHost: Kawoq Fore
+ st\nhttps://www.instagram.com/kawoqforest/p/DgF6IQ8B3Oz/\nhttps://quep
+ asaatitlan.com/e/2026-12-28.day.elemental-a-new-year-awakeni.kawoq-for
+ est/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
