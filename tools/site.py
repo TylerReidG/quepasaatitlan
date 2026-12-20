@@ -15,7 +15,7 @@ a = '<link rel="preconnect" href="https://fonts.googleapis.com">'
 assert s.count(a) == 1
 s = s.replace(a, head + a + '\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>')
 open(site + '/index.html', 'w', encoding='utf-8').write(s)
-for f in ['events.json', 'events-web.json', 'blurbs.json', 'contacts.json', 'contacts-venues.json', 'posters.json', 'schedules.json', 'hostform.json', 'analytics.json', 'offerings.json']:
+for f in ['events.json', 'events-web.json', 'blurbs.json', 'contacts.json', 'contacts-venues.json', 'posters.json', 'schedules.json', 'hostform.json', 'analytics.json', 'offerings.json', 'venues.json', 'venues.html']:
     if os.path.exists(app + '/' + f): shutil.copyfile(app + '/' + f, site + '/' + f)
 for f in os.listdir(app + '/posters'):
     if re.fullmatch(r'[A-Za-z0-9-]+\.(jpg|png|webp)', f):

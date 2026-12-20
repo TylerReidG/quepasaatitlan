@@ -10,10 +10,6 @@
    "schedule": "https://kawoqforest.com",
    "contact": "+502 3301 1835"
   },
-  "Doron Yoga & Zen Center": {
-   "about": "Yoga and Zen centre in Tzununá. Its page for drop-in classes is no longer online, so ask them before you go.",
-   "schedule": "https://www.doronyoga.com/contact"
-  },
   "Las Pirámides del Ka": {
    "about": "Meditation centre. Moon Course sessions Monday to Saturday at 7 am, 10 am and 5 pm; you can join for single days. Ask there for the price."
   },
@@ -48,6 +44,15 @@
     "Sarnai Rooftop Yoga",
     "Sarnai Rooftop Yoga Shala",
     "Samai Rooftop Yoga"
+   ]
+  },
+  "Atitlan Eco Retreat": {
+   "about": "Retreat centre in Tzununá, home of Doron Yoga and the Buddha Cafe. Daily yoga. Their class times are not online, so message them first.",
+   "contact": "+502 4101 6627",
+   "places": [
+    "Doron Yoga & Zen Center",
+    "Doron Yoga",
+    "Buddha Cafe"
    ]
   }
  },

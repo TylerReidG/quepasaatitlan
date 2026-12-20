@@ -24,7 +24,12 @@ for o in load('offerings.json', []):
 for f in ('contacts.json', 'contacts-venues.json'):
     c = load(f, {})
     for k, v in (c.items() if isinstance(c, dict) else []): add(v, f + ': ' + k)
-SKIP = ('wa.me/', 'instagram.com/', 'facebook.com/', 'chat.whatsapp.com/', 'api.whatsapp.com/', 'event.whatsapp.com/')
+vv = load('venues.json', {})
+for x in (vv.get('venues', []) if isinstance(vv, dict) else []):
+    if isinstance(x, dict):
+        add(x.get('website'), 'venue website: ' + str(x.get('name')))
+        if x.get('schedule') != x.get('website'): add(x.get('schedule'), 'venue schedule: ' + str(x.get('name')))
+SKIP = ('google.com/maps', 'wa.me/', 'instagram.com/', 'facebook.com/', 'chat.whatsapp.com/', 'api.whatsapp.com/', 'event.whatsapp.com/')
 def check(u):
     if any(x in u for x in SKIP): return u, 'skipped'
     try:
