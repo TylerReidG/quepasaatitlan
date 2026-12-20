@@ -127,7 +127,8 @@ def main():
     if r.returncode != 0:
         stop(1, 'the share pages could not be built: ' + (r.stderr or r.stdout).strip()[-300:])
     paths = changed_paths()
-    wrong = [p for p in paths if not (DATA_OK.search(p) or (code and CODE_OK.search(p)))]
+    # tasks/ holds Tyler's saved instructions for the scheduled tasks: only the chat with Tyler may change them, never a scheduled run
+    wrong = [p for p in paths if not (DATA_OK.search(p) or (code and CODE_OK.search(p)) or (code and task == 'Claude in chat' and re.search(r'^tasks/[a-z-]+\.md$', p)))]
     if wrong:
         stop(4, 'this run may not change: ' + ', '.join(wrong[:8]) + '. Put those files back (git checkout -- <file>, or delete a new file) and run again.')
     real = [p for p in paths if p != 'status.json' and not p.startswith('e/') and p != '404.html']
