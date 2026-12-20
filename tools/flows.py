@@ -250,14 +250,19 @@ with sync_playwright() as pw:
         title = p.locator('#sheet h2').inner_text()
         wa = p.locator('#sheet #swa').get_attribute('href') or ''
         from urllib.parse import unquote
-        key = unquote(wa).split('#e=')[-1] if '#e=' in unquote(wa) else ''
+        import re as _re
+        mk = _re.search(r'quepasaatitlan\.com/e/([a-z0-9.-]+)/', unquote(wa))
+        key = mk.group(1) if mk else ''
         check('an event has a WhatsApp share link that names the event', wa.startswith('https://wa.me/?text=') and len(key) > 12, wa[:80])
+        if key:
+            sp = p.request.get(BASE + 'e/' + key + '/')
+            check('the shared link has its own page with the event title for the WhatsApp preview', sp.status == 200 and 'og:title' in sp.text() and title.replace('&', '&amp;').replace("'", '&#x27;') in sp.text(), sp.status)
         check('an event has a "Something wrong?" button', p.locator('#sheet #rep').count() == 1)
         p.locator('#sheet #rep').click(); p.wait_for_timeout(300)
         check('the report screen offers four choices (none is sent by this audit)', p.locator('#sheet [data-r]').count() == 4)
         p.locator('#shx').click(); p.wait_for_timeout(300)
         if key:
-            p.goto('about:blank'); p.goto(BASE + '#e=' + key, wait_until='networkidle'); p.wait_for_timeout(1200)
+            p.goto('about:blank'); p.goto(BASE + 'e/' + key + '/', wait_until='networkidle'); p.wait_for_timeout(1800)
             got = p.evaluate("document.querySelector('#sheet').hidden?'':document.querySelector('#sheet h2').textContent")
             check('a shared link opens the site on that event', got == title, (got, title))
             p.locator('#shx').click(); p.wait_for_timeout(300)
