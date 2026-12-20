@@ -24,6 +24,21 @@
    "places": [
     "Gathering Garden"
    ]
+  },
+  "Hostal Del Lago": {
+   "about": "Lakeside hostel with a yoga deck over the water. Drop-in yoga most days, plus evening events. This week's times are posted at their door.",
+   "places": [
+    "Del Lago",
+    "Hostel Del Lago",
+    "Del Lago Atitlan"
+   ]
+  },
+  "La Cambalacha": {
+   "about": "Community arts centre in Barrio 3: dance, circus arts, music and theatre, mostly with local children and youth. Ask there for class times.",
+   "places": [
+    "Cambalacha",
+    "Centro Cambalacha"
+   ]
   }
  },
  "classes": [

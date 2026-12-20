@@ -156,15 +156,43 @@ main{flex:1;position:relative;overflow:hidden}
 .host li button{width:100%;min-height:44px;border:0;background:none;padding:6px 0;text-align:left;display:grid;grid-template-columns:10px minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
 .host li i{width:10px;height:10px;border-radius:50%;background:var(--c)}
 .host li span{display:block;font-size:13px;color:var(--mute)}
+.addv{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;margin:0 0 14px;padding:8px 14px;border:1px solid var(--line);border-radius:14px;background:var(--soft);color:var(--ink);text-align:left;font-size:15.5px;font-weight:600;line-height:1.25}
+.addv[hidden]{display:none}
+.addv svg{flex:none;width:26px;height:26px;fill:none;stroke:var(--acc);stroke-width:1.8;stroke-linecap:round}
+.addv small{display:block;font-size:13px;font-weight:400;color:var(--mute)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 0 12px;padding:4px;border-radius:14px;background:var(--soft)}
+.seg button{min-height:40px;border:0;border-radius:10px;background:none;font-size:14.5px;font-weight:600;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 3px rgb(6 22 28/.14)}
+#mlist h3{margin:20px 0 2px;font-size:13px;font-weight:600;color:var(--mute)}
+#mlist ul{list-style:none;margin:0;padding:0}
+#mlist li{display:flex;align-items:center;gap:4px;border-bottom:1px solid var(--line)}
+.mi{flex:1;min-width:0;min-height:56px;border:0;background:none;padding:8px 0;text-align:left;display:grid;grid-template-columns:10px minmax(0,1fr);gap:10px;align-items:center;font-size:16px;font-weight:600;line-height:1.25;color:var(--ink)}
+.mi i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.mi span{display:block;font-size:13.5px;font-weight:400;color:var(--mute)}
+#mlist .fv{margin:0 -10px 0 0}
+#mlist .go{display:inline-flex;margin-top:14px}
+.want{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;margin:0 0 16px;border-radius:22px;border:1px solid var(--line);background:none;font-size:15px;font-weight:600;color:var(--ink)}
+.want svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.want[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+.want[aria-pressed=true] svg{fill:var(--acc)}
+.ev.wl::after{content:"\2665\FE0E";position:absolute;right:7px;bottom:4px;font-size:13px;line-height:1;color:#fff}
 </style>
+  <div class="view" id="mine" hidden>
+    <div class="pane">
+      <h2>My list</h2>
+      <p class="lead">Events you want to go to. Open an event and tap the heart to add it. The list stays on this phone.</p>
+      <div id="mlist"></div>
+    </div>
+  </div>
   <div class="view" id="hosts" hidden>
     <div class="pane">
       <h2>Hosts</h2>
-      <p class="lead">Venues, teachers and practitioners. Tap one to see what they offer. Tap the star to follow, then choose Following on the calendar.</p>
-      <input id="q" type="search" placeholder="Search a host or place" aria-label="Search hosts">
+      <p class="lead">Tap one to see what they offer. Tap the star to follow, then choose Following on the calendar.</p>
+      <button id="haddb" class="addv" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v9M7.5 12h9"/></svg><span>Add your venue or practice<small>Free. Send your page and we list it.</small></span></button>
+      <div class="seg" id="hseg" role="group" aria-label="Show"><button data-s="venue" aria-pressed="true">Venues and hosts</button><button data-s="pract" aria-pressed="false">Practitioners</button></div>
+      <input id="q" type="search" placeholder="Search a name or place" aria-label="Search venues, hosts and practitioners">
       <div class="chips" id="hchips" style="padding:6px 0 4px;margin:0 -16px;padding-inline:16px" aria-label="Kind of host"></div>
       <div id="hlist"></div>
-      <div id="hadd" hidden><h3>Run a venue or a regular class?</h3><p>Add your schedule page. We check it and list your events and classes.</p><button class="go" id="haddb">Add your venue</button></div>
     </div>
   </div>
 
@@ -230,10 +258,11 @@ form textarea{height:auto;min-height:88px;padding:10px 12px;resize:vertical}
 </main>
 
 <style>
-nav.tabs{flex:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);background:var(--bg);padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs{flex:none;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);background:var(--bg);padding-bottom:env(safe-area-inset-bottom)}
 nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 10px;min-height:58px;font-size:12px;font-weight:500;color:var(--mute);text-decoration:none}
 nav.tabs svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 nav.tabs a[aria-current=page]{color:var(--lake);font-weight:700}
+nav.tabs a.has svg{fill:var(--acc);stroke:var(--acc)}
 :root[data-theme=dark] nav.tabs a[aria-current=page]{color:var(--ink)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) nav.tabs a[aria-current=page]{color:var(--ink)}}
 </style>
@@ -268,6 +297,7 @@ nav.tabs svg{width:20px;height:20px}
 </style>
 <nav class="tabs">
   <a href="#calendar" data-v="cal"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 10v11"/></svg>Calendar</a>
+  <a href="#my-list" data-v="mine"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>My list</a>
   <a href="#hosts" data-v="hosts"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.3c2.6.2 4.3 1.9 5 4.7"/></svg>Hosts</a>
   <a href="#add-event" data-v="submit"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v9M7.5 12h9"/></svg>Add event</a>
 </nav>
@@ -377,7 +407,11 @@ let SCHED={hosts:{},classes:[]},HO=[],HOCC={};
 const HT=new Set();/* kinds picked on the Hosts page */
 /* Practitioners and services with no fixed dates (a massage offering, private sessions). They are listed under Hosts so people can find and message them. */
 let OFFERS=[];
-const FAV=new Set(store.get('qp-fav',[]).filter(x=>typeof x==='string')),ALIAS={},hk=e=>{const k=e.hn||e.v;return Object.hasOwn(ALIAS,k)?ALIAS[k]:k},STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>';const OPEN=new Set(),DOW=['sun','mon','tue','wed','thu','fri','sat'];
+const FAV=new Set(store.get('qp-fav',[]).filter(x=>typeof x==='string')),ALIAS={},hk=e=>{const k=e.hn||e.v;return Object.hasOwn(ALIAS,k)?ALIAS[k]:k},STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>';/* My list: events a visitor wants to go to, kept in this browser only. Each entry keeps a small copy of the event, so the list still reads if the event is later taken down. */
+const HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>',wk=e=>(e.ho?'c:'+e.hn+':'+e.t+':'+e.s:e.id)+'_'+e.date;
+let WANT={},MOCC={},SHE=null;
+(()=>{const raw=store.get('qp-want',{}),today=ymd(T0);if(raw&&typeof raw==='object'&&!Array.isArray(raw))Object.keys(raw).slice(0,300).forEach(k=>{const w=raw[k];if(!w||typeof w!=='object'||!/^\d{4}-\d{2}-\d{2}$/.test(String(w.date))||w.date<today)return;const tm=x=>/^([01]?\d|2[0-3]):[0-5]\d$/.test(String(x))?String(x):'';WANT[k]={t:String(w.t||'Event').slice(0,120),date:w.date,s:tm(w.s),e:tm(w.e),ad:tm(w.s)?0:1,ne:tm(w.e)?0:1,v:String(w.v||'').slice(0,80),type:Object.hasOwn(TYPES,String(w.type))?String(w.type):'other'}})})();
+let HS='venue';const OPEN=new Set(),DOW=['sun','mon','tue','wed','thu','fri','sat'];
 let F=store.get('qp-f',{types:[],town:'all'}),SUBS=store.get('qp-subs',[]);
 if(!F||!Array.isArray(F.types))F={types:[],town:'all'};
 if(F.fav&&!FAV.size)F.fav=false;
@@ -415,7 +449,7 @@ function bub(e,st,h,lanes,row){
     base=12+(t1?17:34)+16+(pp?16:0),ownLine=one&&where&&!row&&h>=base+16,
     pl=where?`<svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg>${esc(where)}`:'';
   const used=base+(ownLine?16:0),dl=!(e.bl||e.d)?0:row?(h>=60?1:0):Math.min(big?2:3,Math.floor((h-used)/16));
-  return `<button class="ev${row?' row':''}${t1&&!row?' sm':''}${th?' wt':''}${isPast(e)?' past':''}" data-o="${e.oid}" style="--c:${TYPES[e.type].c};${th?'--th:'+th+'px;':''}${st}"><b>${esc(e.t)}</b>`+
+  return `<button class="ev${row?' row':''}${t1&&!row?' sm':''}${th?' wt':''}${isPast(e)?' past':''}${WANT[wk(e)]?' wl':''}" data-o="${e.oid}" style="--c:${TYPES[e.type].c};${th?'--th:'+th+'px;':''}${st}"><b>${esc(e.t)}</b>`+
     (one?`<i>${time}${price?', '+price:''}${ownLine?'':' '+pl}</i>`:`<i>${time}</i>${pp?'<i>'+price+(where?' '+pl:'')+'</i>':''}`)+
     (ownLine?`<i class="pl">${pl}</i>`:'')+
     (dl>0?`<span class="ds" style="-webkit-line-clamp:${dl}">${esc(e.bl||e.d)}</span>`:'')+
@@ -439,7 +473,7 @@ function dayHtml(l){
   });
   return out;
 }
-const adblk=e=>`<button class="ev${isPast(e)?' past':''}" data-o="${e.oid}" style="--c:${TYPES[e.type].c}"><b>${esc(e.t)}</b></button>`;
+const adblk=e=>`<button class="ev${isPast(e)?' past':''}${WANT[wk(e)]?' wl':''}" data-o="${e.oid}" style="--c:${TYPES[e.type].c}"><b>${esc(e.t)}</b></button>`;
 const EMPTY={loading:'Loading events…',error:'Events did not load. Check your connection and open the page again.',ok:'Nothing posted for this day yet.'};
 
 function renderCal(){
@@ -484,7 +518,7 @@ function renderFilters(){
   const have=new Set(REAL.concat(HO).map(e=>e.type));F.types.forEach(t=>have.add(t));
   const towns=['all','San Marcos','Tzununá'];
   $('#chips').innerHTML=`<select class="chip" id="town" aria-label="Town">${towns.map(t=>`<option value="${t}"${F.town===t?' selected':''}>${t==='all'?'All towns':t}</option>`).join('')}</select>`+
-    `<button class="chip all" style="--c:var(--ink)" data-k="" aria-pressed="${!F.types.length&&!F.fav}">All</button>`+
+    `<button class="chip all" style="--c:var(--ink)" data-k="" aria-pressed="${!F.types.length&&!F.fav}">Events</button>`+
     (FAV.size?`<button class="chip fav" style="--c:var(--lake)" data-k="*" aria-pressed="${!!F.fav}">${STAR}Following</button>`:'')+
     Object.entries(TYPES).filter(([k])=>have.has(k)).map(([k,t])=>`<button class="chip" style="--c:${t.c}" data-k="${k}" aria-pressed="${F.types.includes(k)}"><i></i>${t.n}</button>`).join('');
 }
@@ -509,7 +543,7 @@ cal.addEventListener('click',e=>{const b=e.target.closest('.ev');if(b)openSheet(
 
 /* Event details */
 function openSheet(oid){
-  const e=OCC[oid]||HOCC[oid];if(!e)return;
+  const e=OCC[oid]||HOCC[oid]||MOCC[oid];if(!e)return;SHE=e;const on=!!WANT[wk(e)];
   const t=TYPES[e.type],when=e.ad?'Time not posted':e.ne?'From '+fmtT(e.s):fmtT(e.s)+' – '+fmtT(e.e);
   const where=[e.v,e.town].filter(Boolean).join(', ')||'Place not posted';
   const how=/wa\.me\//.test(e.ct)?'Message the host on WhatsApp':/instagram\.com\//.test(e.ct)?'Message the host on Instagram':'Contact the host';
@@ -529,6 +563,7 @@ function openSheet(oid){
         <div><dt>${ICON.price}<span class="vh">Price</span></dt><dd>${e.p<0?'Price not posted':money(e.p)}</dd></div>
         <div><dt>${ICON.host}<span class="vh">Host</span></dt><dd>${esc(e.hn||'Host not posted')}</dd></div>
       </dl>
+      <button class="want" id="want" aria-pressed="${on}">${HEART}<span>${on?'On my list':'Add to my list'}</span></button>
       ${e.d?`<p class="d">${esc(e.d)}</p>`:''}
       ${link}
       ${e.old?'<p class="note" style="margin:12px 0 0">This time comes from an earlier week. This host changes its classes each week, so ask the host first.</p>':''}
@@ -541,6 +576,7 @@ const closeSheet=()=>{sheet.hidden=true;sheet.innerHTML=''};
 const closeZoom=()=>{zoom.hidden=true;zoom.innerHTML=''};
 sheet.addEventListener('click',ev=>{
   if(ev.target===sheet||ev.target.id==='shx'){closeSheet();return}
+  const w=ev.target.closest('#want');if(w&&SHE){const on=toggleWant(SHE);w.setAttribute('aria-pressed',on);w.querySelector('span').textContent=on?'On my list':'Add to my list';return}
   if(ev.target.closest('#pz')&&sheet.dataset.img){zoom.innerHTML=`<img src="${sheet.dataset.img}" alt="Event poster, full size">`;zoom.hidden=false}
 });
 zoom.addEventListener('click',closeZoom);
@@ -558,6 +594,10 @@ function renderHosts(){
   OFFERS.forEach(o=>{get(o.name).of=o});
   const day=e=>new Date(+e.date.slice(0,4),+e.date.slice(5,7)-1,+e.date.slice(8,10));
   const row=(e,ho)=>{const oid=e.id+'_'+e.date;if(ho)HOCC[oid]={...e,oid:oid,day:day(e)};return `<li><button ${ho?'data-ho':'data-up'}="${oid}" style="--c:${TYPES[e.type].c}"><i></i><div>${esc(e.t)}<span>${fmtD(day(e))}${e.ad?'':', '+fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e))}${e.v&&e.v!==(e.hn||e.v)&&ALIAS[e.v]!==hk(e)?' at '+esc(e.v):''}${e.old&&ho===1?', not confirmed':''}</span></div></button></li>`};
+  /* A practitioner is listed for a service to book, and runs no events or classes here. Everyone else is a venue or host. A search looks in both. */
+  const isP=(n,g)=>!!g.of&&!g.ev.length&&!g.cl.length&&!Object.hasOwn(info,n);
+  [...by].forEach(([n,g])=>{if(!q&&isP(n,g)!==(HS==='pract'))by.delete(n)});
+  document.querySelectorAll('#hseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===HS));
   const kinds=new Set();by.forEach(g=>{g.ev.concat(g.cl).forEach(e=>kinds.add(e.type));if(g.of)kinds.add(g.of.type)});[...HT].forEach(k=>kinds.has(k)||HT.delete(k));
   $('#hchips').innerHTML=kinds.size>1?`<button class="chip all" style="--c:var(--ink)" data-k="" aria-pressed="${!HT.size}">All</button>`+Object.entries(TYPES).filter(([k])=>kinds.has(k)).map(([k,t])=>`<button class="chip" style="--c:${t.c}" data-k="${k}" aria-pressed="${HT.has(k)}"><i></i>${t.n}</button>`).join(''):'';
   const has=g=>g.ev.length+g.cl.length||g.of?1:0;
@@ -573,8 +613,9 @@ function renderHosts(){
       (!g.ev.length&&!next.length&&!o?'<p>Nothing posted for the coming days.</p>':'')+
       (sch||ct||(o&&o.url)?`<div class="hl">${sch?`<a href="${esc(sch)}" target="_blank" rel="noopener">Full schedule on the host's page</a>`:''}${o&&o.url&&o.url!==ct?`<a href="${esc(o.url)}" target="_blank" rel="noopener">${/instagram\.com\//.test(o.url)?'Instagram':'Their page'}</a>`:''}${ct?`<a href="${esc(ct)}" target="_blank" rel="noopener">${/wa\.me\//.test(ct)?'Message on WhatsApp':'Contact the host'}</a>`:''}</div>`:'')+
       '</div></details>'}).join('')
-    :`<p class="note" style="margin-top:14px">${STATE==='loading'?'Loading hosts…':q||HT.size?'No host matches that.':'No upcoming events have a host listed yet.'}</p>`;
+    :`<p class="note" style="margin-top:14px">${STATE==='loading'?'Loading…':q||HT.size?'Nothing matches that.':HS==='pract'?'No practitioners are listed yet.':'No upcoming events have a host listed yet.'}</p>`;
 }
+$('#hseg').addEventListener('click',e=>{const b=e.target.closest('button[data-s]');if(!b)return;HS=b.dataset.s;HT.clear();renderHosts()});
 $('#hlist').addEventListener('toggle',e=>{const n=e.target.dataset&&e.target.dataset.h;if(n)e.target.open?OPEN.add(n):OPEN.delete(n)},true);
 $('#q').addEventListener('input',renderHosts);
 $('#hchips').addEventListener('click',e=>{const b=e.target.closest('button.chip');if(!b)return;const k=b.dataset.k;if(!k)HT.clear();else HT.has(k)?HT.delete(k):HT.add(k);renderHosts()});
@@ -608,10 +649,31 @@ $('#form').addEventListener('submit',e=>{
   $('#subs').scrollIntoView({behavior:'smooth',block:'start'});
 });
 
+/* My list */
+function toggleWant(e){const k=wk(e);if(WANT[k])delete WANT[k];else WANT[k]={t:e.t,date:e.date,s:e.s,e:e.ne?'':e.e,ad:e.ad,ne:e.ne,v:e.v,type:e.type};store.set('qp-want',WANT);renderMine();renderCal();return !!WANT[k]}
+function renderMine(){
+  const today=ymd(T0),tom=ymd(addD(T0,1)),live=new Map();REAL.concat(HO).forEach(e=>live.set(wk(e),e));MOCC={};
+  const items=Object.keys(WANT).filter(k=>WANT[k].date>=today).map(k=>({k:k,e:live.get(k)||null,x:live.get(k)||WANT[k]})).sort((a,b)=>(a.x.date+(a.x.s||'')).localeCompare(b.x.date+(b.x.s||'')));
+  const tab=document.querySelector('nav.tabs a[data-v=mine]');if(tab)tab.classList.toggle('has',items.length>0);
+  if(!items.length){$('#mlist').innerHTML='<p class="note" style="margin-top:14px">Nothing on your list yet.</p><a class="go" href="#calendar">See the calendar</a>';return}
+  let out='',last='';
+  items.forEach(({k,e,x})=>{
+    const d=new Date(+x.date.slice(0,4),+x.date.slice(5,7)-1,+x.date.slice(8,10)),oid=e?e.id+'_'+e.date:'';
+    if(x.date!==last){out+=(last?'</ul>':'')+`<h3>${x.date===today?'Today, ':x.date===tom?'Tomorrow, ':''}${fmtD(d)}</h3><ul>`;last=x.date}
+    if(e)MOCC[oid]={...e,oid:oid,day:d};
+    out+=`<li style="--c:${TYPES[x.type].c}"><button class="mi"${e?` data-m="${oid}"`:' disabled'}><i></i><div>${esc(x.t)}<span>${x.ad?'Time not posted':fmtT(x.s)+(x.ne?'':' – '+fmtT(x.e))}${x.v?', '+esc(x.v):''}${e?'':'. No longer listed'}</span></div></button><button class="fv" data-un="${esc(k)}" aria-pressed="true" aria-label="Remove ${esc(x.t)} from my list">${HEART}</button></li>`});
+  $('#mlist').innerHTML=out+'</ul>';
+}
+$('#mlist').addEventListener('click',e=>{
+  const u=e.target.closest('[data-un]');if(u){delete WANT[u.dataset.un];store.set('qp-want',WANT);renderMine();renderCal();return}
+  const m=e.target.closest('[data-m]');if(m)openSheet(m.dataset.m);
+});
+
 /* Views */
-const VIEWS={calendar:'cal',hosts:'hosts',practitioners:'hosts','add-event':'submit'};
+const VIEWS={calendar:'cal','my-list':'mine',hosts:'hosts',practitioners:'hosts','add-event':'submit'};
 function showView(v){
-  ['cal','hosts','submit'].forEach(x=>$('#'+x).hidden=x!==v);
+  ['cal','mine','hosts','submit'].forEach(x=>$('#'+x).hidden=x!==v);
+  if(v==='mine')renderMine();
   $('#bar').hidden=v!=='cal';
   document.querySelectorAll('nav.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   if(v==='cal')requestAnimationFrame(size);
@@ -676,20 +738,20 @@ addEventListener('hashchange',route);
 /* Add your venue. A host leaves a name, town, schedule link and contact; the answers are filed in a Google Form (set in hostform.json),
    and the web scan checks the link before anything is listed. Without hostform.json the section stays hidden. */
 (()=>{
-  const box=$('#hadd'),hf=$('#hf');let cfg=null;
+  const box=$('#haddb'),hf=$('#hf');let cfg=null;
   fetch('hostform.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{
     if(c&&/^https:\/\/docs\.google\.com\/forms\/.+\/formResponse$/.test(String(c.action||''))&&c.fields&&['name','town','link','contact'].every(k=>/^entry\.\d+$/.test(String(c.fields[k]||'')))){cfg=c;box.hidden=false}
   }).catch(()=>{});
   const close=()=>{hf.hidden=true;hf.innerHTML=''};
   $('#haddb').addEventListener('click',()=>{
-    hf.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="hft"><button class="x" id="hfx" aria-label="Close">×</button><div class="shb"><h2 id="hft">Add your venue</h2>
-      <form id="hff" novalidate><label>Venue or host name<input id="hf-name" required maxlength="80" autocomplete="organization"></label>
+    hf.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="hft"><button class="x" id="hfx" aria-label="Close">×</button><div class="shb"><h2 id="hft">Add your venue or practice</h2>
+      <form id="hff" novalidate><label>Name of the venue, host or practitioner<input id="hf-name" required maxlength="80" autocomplete="organization"></label>
       <label>Town<select id="hf-town"><option>San Marcos</option><option>Tzununá</option></select></label>
-      <label>Link to your schedule<input id="hf-link" required maxlength="300" inputmode="url" placeholder="Your website, Instagram or booking page"></label>
+      <label>Link to your schedule or page<input id="hf-link" required maxlength="300" inputmode="url" placeholder="Your website, Instagram or booking page"></label>
       <label>Contact for visitors (optional)<input id="hf-contact" maxlength="120" placeholder="WhatsApp number or link"></label>
       <input class="hp" id="hf-web" tabindex="-1" autocomplete="off" aria-hidden="true">
       <p class="err" id="hf-err" hidden></p><button class="go" type="submit">Send</button>
-      <p class="note" style="margin:0">We open your link, check that it is a venue in San Marcos or Tzununá, and add what it lists. This can take a day or two.</p></form></div></div>`;
+      <p class="note" style="margin:0">We open your link, check that it is in San Marcos or Tzununá, and add what it lists. This can take a day or two.</p></form></div></div>`;
     hf.hidden=false;$('#hf-name').focus();
   });
   hf.addEventListener('click',e=>{if(e.target===hf||e.target.id==='hfx'||e.target.id==='hfok')close()});
@@ -722,7 +784,7 @@ function showOnb(){
   };
 }
 if(!store.get('qp-on',0))showOnb();
-renderStrip();renderFilters();renderCal();renderHosts();renderSubs();route();
+renderStrip();renderFilters();renderCal();renderHosts();renderMine();renderSubs();route();
 new ResizeObserver(()=>{if(!cal.hidden)size()}).observe(cal);
 requestAnimationFrame(()=>{size();toNow()});
 Promise.all([fetch('events.json',{cache:'no-store'}).then(r=>r.json()),fetch('posters.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('events-web.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[]),fetch('blurbs.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('contacts.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('contacts-venues.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('schedules.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),fetch('offerings.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[])]).then(([a,pm,wb,bm,cm,vm,sc,of])=>{
@@ -737,7 +799,7 @@ Promise.all([fetch('events.json',{cache:'no-store'}).then(r=>r.json()),fetch('po
   (Array.isArray(wb)?wb:[]).map(norm).filter(Boolean).forEach(e=>{if(!seen.has(e.id)&&!seen.has(key(e))){seen.add(e.id);seen.add(key(e));REAL.push(e)}});
   if(sc&&typeof sc==='object'){SCHED=sc;setAlias();HO=classOcc()}
   OFFERS=(Array.isArray(of)?of:[]).filter(o=>o&&typeof o==='object'&&String(o.name||'').trim()).slice(0,200).map(o=>({name:String(o.name).trim().slice(0,60),type:Object.hasOwn(TYPES,String(o.type))?String(o.type):'other',town:['San Marcos','Tzununá'].includes(o.town)?o.town:'',title:String(o.title||'Offering').slice(0,30),about:String(o.about||'').slice(0,200),ct:contactUrl(o.contact),url:/^https:\/\/[^\s"<>]+$/.test(String(o.link||''))?String(o.link):''}));
-  STATE='ok';renderFilters();renderCal();renderHosts();if(idx()===-N0)toNow();
+  STATE='ok';renderFilters();renderCal();renderHosts();renderMine();if(idx()===-N0)toNow();
 }).catch(()=>{STATE='error';renderCal();renderHosts()});
 }
 </script>

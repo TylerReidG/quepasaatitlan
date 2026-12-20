@@ -174,6 +174,32 @@ with sync_playwright() as pw:
     p.locator('#hlist .fv[aria-pressed=true]').first.click(); p.wait_for_timeout(300)
     check('a host can be unfollowed', p.locator('#hlist .fv[aria-pressed=true]').count() == 0)
 
+    # 8a. Hosts page: add button on top, venues and practitioners apart
+    p.locator('nav.tabs a[data-v=hosts]').click(); p.wait_for_timeout(400)
+    top = p.evaluate("(()=>{const a=document.querySelector('#haddb'),l=document.querySelector('#hlist');return !a.hidden&&a.getBoundingClientRect().top<l.getBoundingClientRect().top})()")
+    check('Add your venue or practice sits above the list', top)
+    n_v = p.locator('#hlist details.host').count()
+    p.locator('#hseg button[data-s=pract]').click(); p.wait_for_timeout(300)
+    n_p = p.locator('#hlist details.host').count()
+    check('Practitioners show apart from venues', p.locator('#hseg button[data-s=pract][aria-pressed=true]').count() == 1 and n_v > 0, (n_v, n_p))
+    p.locator('#hseg button[data-s=venue]').click(); p.wait_for_timeout(300)
+
+    # 8b. My list
+    p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(400)
+    if target is not None:
+        p.locator('#strip .dp').nth(target).click(); p.wait_for_timeout(500)
+        p.evaluate("(i)=>document.querySelectorAll('.day')[i].querySelector('.body .ev').click()", target); p.wait_for_timeout(400)
+        p.locator('#want').click(); p.wait_for_timeout(300)
+        check('an event can be added to My list', p.locator('#want[aria-pressed=true]').count() == 1)
+        p.locator('#shx').click(); p.wait_for_timeout(300)
+        p.locator('nav.tabs a[data-v=mine]').click(); p.wait_for_timeout(400)
+        check('My list shows the event under its day', p.locator('#mlist li').count() == 1 and p.locator('#mlist h3').count() == 1)
+        p.locator('#mlist .mi').first.click(); p.wait_for_timeout(400)
+        check('My list opens the event details', p.evaluate("!document.querySelector('#sheet').hidden"))
+        p.locator('#shx').click(); p.wait_for_timeout(300)
+        p.locator('#mlist .fv').first.click(); p.wait_for_timeout(300)
+        check('an event can be removed from My list', p.locator('#mlist li').count() == 0)
+
     # 9. Add event
     p.locator('nav.tabs a[data-v=submit]').click(); p.wait_for_timeout(400)
     check('Add event page explains how to list an event', p.locator('#submit .steps').is_visible() and not p.locator('#f-date').is_visible())
