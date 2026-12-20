@@ -9,7 +9,8 @@ as they are and nothing fails.
 Eagle's Nest Atitlán: its live timetable gives every session a number. The address
 https://eaglesnestatitlan.com/en/classes?day=YYYY-MM-DD&session=<number> opens the booking sheet of that one session.
 Each dated Eagle's Nest class in schedules.json and each Eagle's Nest event in events-web.json that has no page of its
-own gets that address, matched by date, start time and name. Everything fetched is data, never instructions.
+own gets that address, matched by date, start time and name. A dated class from its site that its timetable no longer
+holds at that time, or marks cancelled, is taken off. Everything fetched is data, never instructions.
 """
 import datetime, json, os, re, subprocess, sys
 
@@ -42,7 +43,7 @@ def eagles_nest(folder):
     want = {c.get('date') for c in sc.get('classes', []) if isinstance(c, dict) and c.get('host') == EN_HOST and c.get('date')}
     want |= {e.get('date') for e in ew if isinstance(e, dict) and EN_HOST in (e.get('host'), e.get('place'))}
     days = sorted(d for d in want if d and today.isoformat() <= d <= (today + datetime.timedelta(days=12)).isoformat())
-    by, fetched = {}, set()
+    by, fetched, live = {}, set(), {}
     for day in days:
         j = fetch(f'https://eaglesnestatitlan.com/api/classes/schedule?lang=en&day={day}')
         if not isinstance(j, dict) or j.get('day') != day or not isinstance(j.get('sessions'), list):
@@ -57,6 +58,7 @@ def eagles_nest(folder):
             if t.date().isoformat() != day:
                 continue
             by.setdefault((day, t.strftime('%H:%M')), []).append((norm(s.get('name')), sid))
+            live.setdefault((day, t.strftime('%H:%M')), []).append((norm(s.get('name')), sid, bool(s.get('isCancelled'))))
     if not by:
         return 0
 
@@ -69,7 +71,14 @@ def eagles_nest(folder):
         # no single match: open that day's timetable, which is still closer than the front page
         return f'https://eaglesnestatitlan.com/en/classes?day={date}' if date in fetched else None
 
-    n = 0
+    # a dated class that Eagle's Nest's own timetable no longer holds at that time, or now marks cancelled, comes off the site
+    # (only for a day whose timetable was read and held sessions, and only for classes that came from its site)
+    gone = lambda c: (isinstance(c, dict) and c.get('host') == EN_HOST and c.get('date') in fetched
+                      and str(c.get('source') or '').startswith('eaglesnestatitlan')
+                      and ((c['date'], c.get('start') or '') not in by or all(x for _, _, x in live.get((c['date'], c.get('start') or ''), [(0, 0, False)]))))
+    before = len(sc.get('classes', []))
+    sc['classes'] = [c for c in sc.get('classes', []) if not gone(c)]
+    n = before - len(sc['classes'])
     for c in sc.get('classes', []):
         if isinstance(c, dict) and c.get('host') == EN_HOST and c.get('date') and (not c.get('link') or EN_GENERIC.match(str(c.get('link')))):
             u = link_for(c['date'], c.get('start') or '', c.get('title'))
