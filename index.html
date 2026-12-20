@@ -88,18 +88,19 @@ select.chip{appearance:none;-webkit-appearance:none;padding-right:30px;font-size
 main{flex:1;position:relative;overflow:hidden}
 .view{position:absolute;inset:0;overflow:auto}
 .view[hidden]{display:none}
-#cal{max-width:860px;margin-inline:auto;scrollbar-width:none;scroll-snap-type:x mandatory;scroll-padding-inline-start:40px;overscroll-behavior-x:contain;touch-action:pan-y}
-/* With a finger the calendar cannot be dragged sideways at all; the script changes the day on a clear swipe. */
-@media (pointer:coarse),(max-width:600px){#cal{overflow-x:hidden}}
-.grid{display:grid;grid-template-columns:40px repeat(var(--n),var(--cw,160px));width:max-content}
-.gut{position:sticky;left:0;z-index:3;background:var(--bg)}
+/* The calendar scrolls up and down only. The day in view is a number (--i); the row of days slides to it with a transform, so no scroll position can drift or reset. */
+#cal{max-width:860px;margin-inline:auto;scrollbar-width:none;overflow-x:hidden;overscroll-behavior-x:contain;touch-action:pan-y}
+.grid{display:flex}
+.win{flex:1;min-width:0;overflow-x:clip}
+.track{display:flex;width:max-content;transform:translateX(calc(var(--i,0) * var(--cw,160px) * -1));transition:transform .26s ease}
+.gut{flex:none;width:40px;position:relative;z-index:3;background:var(--bg)}
 .hd{position:sticky;top:0;height:var(--hd,60px);background:var(--bg);border-bottom:1px solid var(--line)}
 .ad{position:sticky;top:var(--hd,60px);z-index:2;height:34px;display:flex;gap:3px;padding:3px;background:var(--bg);border-bottom:1px solid var(--line)}
 .gut .hd,.gut .ad{z-index:4}
 .noad .ad{display:none}
 .hrs{position:relative;height:calc(18 * var(--px,72px))}
 .hrs span{position:absolute;right:6px;font-size:11px;color:var(--mute);transform:translateY(-8px)}
-.day{scroll-snap-align:start;border-left:1px solid var(--line)}
+.day{flex:none;width:var(--cw,160px);border-left:1px solid var(--line)}
 .day .hd{z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:0 10px}
 .hd small{display:block;font-size:12px;line-height:1.25;color:var(--mute)}
 .hd strong{display:block;font:400 25px/1.05 var(--disp);white-space:nowrap}
@@ -396,7 +397,7 @@ const adblk=e=>`<button class="ev${isPast(e)?' past':''}" data-o="${e.oid}" styl
 const EMPTY={loading:'Loading events…',error:'Events did not load. Check your connection and open the page again.',ok:'Nothing posted for this day yet.'};
 
 function renderCal(){
-  const sl=cal.scrollLeft,st=cal.scrollTop;OCC={};
+  const st=cal.scrollTop;OCC={};
   let hrs='';for(let h=H0+1;h<24;h++)hrs+=`<span style="top:${(h-H0)*PX}px">${h%12||12}${h<12?'am':'pm'}</span>`;
   const nt=(NOWM-H0*60)/60*PX,cols=[];let anyAd=false;
   DAYS.forEach((d,i)=>{
@@ -406,28 +407,30 @@ function renderCal(){
     cols.push(`<section class="day${off===0?' today':''}"><div class="hd"><div><small>${lab}</small><strong>${d.getDate()}<span>${MO[d.getMonth()]}</span></strong></div><div class="nw">Nawal<br>${mnum(nawal(d).n)}${nawal(d).n} ${esc(nawal(d).name)}</div></div><div class="ad">${ad.map(adblk).join('')}</div><div class="body">${dayHtml(l)}${off===0&&nt>0?`<div class="now" style="top:${nt}px"></div>`:''}${all.length?'':`<p class="none">${EMPTY[STATE]}</p>`}</div></section>`);
     const pill=strip.children[i];if(pill)pill.classList.toggle('has',all.length>0);
   });
-  cal.innerHTML=`<div class="grid${anyAd?'':' noad'}" style="--n:${DAYS.length}"><div class="gut"><div class="hd"></div><div class="ad"></div><div class="hrs">${hrs}</div></div>${cols.join('')}</div>`;
-  cal.scrollLeft=sl;cal.scrollTop=st;
+  cal.innerHTML=`<div class="grid${anyAd?'':' noad'}" style="--n:${DAYS.length}"><div class="gut"><div class="hd"></div><div class="ad"></div><div class="hrs">${hrs}</div></div><div class="win"><div class="track">${cols.join('')}</div></div></div>`;
+  cal.scrollTop=st;
 }
 function renderStrip(){
   strip.innerHTML=DAYS.map((d,i)=>`<button class="dp${i+N0===0?' tdy':''}" data-i="${i}" aria-label="${fmtD(d)}"><span>${d.getDate()===1?MO[d.getMonth()]:WD[d.getDay()]}</span><b>${d.getDate()}</b><i></i></button>`).join('');
 }
-const idx=()=>Math.min(Math.max(Math.round(cal.scrollLeft/cw),0),DAYS.length-1);
+let CUR=-N0,lastW=0;cal.style.setProperty('--i',CUR);
+const idx=()=>CUR;
 function mark(){
   const i=idx();if(i===shown)return;shown=i;
   [...strip.children].forEach((p,n)=>p.classList.toggle('first',n===i));
   const p=strip.children[i];if(p)strip.scrollTo({left:Math.max(0,p.offsetLeft-strip.offsetLeft-8)});
 }
 function size(){
-  const i=shown<0?-N0:shown;cw=Math.max(200,cal.clientWidth-GUT);cal.style.setProperty('--cw',cw+'px');
-  /* Hour height: 72px on wide screens; on a phone, whatever makes about ten hours fit under the day header. */
-  const want=innerWidth<=600?Math.round(Math.min(72,Math.max(38,(cal.clientHeight-32)/10))):72,hrsTop=cal.scrollTop/PX;
-  const rescale=Math.abs(want-PX)>=3;
-  if(rescale){PX=want;document.documentElement.style.setProperty('--px',PX+'px');bucket=-1}
+  cw=Math.max(200,cal.clientWidth-GUT);cal.style.setProperty('--cw',cw+'px');
+  /* Hour height: 72px on wide screens; on a phone, whatever makes about ten hours fit under the day header.
+     It is set when the width changes (first load, rotation), never while a browser toolbar slides during a scroll. */
+  let rescale=false;const hrsTop=cal.scrollTop/PX;
+  if(innerWidth!==lastW){lastW=innerWidth;const want=innerWidth<=600?Math.round(Math.min(72,Math.max(38,(cal.clientHeight-32)/10))):72;
+    if(want!==PX){PX=want;document.documentElement.style.setProperty('--px',PX+'px');rescale=true;bucket=-1}}
   if(lanesFor()!==bucket){bucket=lanesFor();renderCal()}
-  cal.scrollLeft=i*cw;if(rescale)cal.scrollTop=hrsTop*PX;shown=-1;mark()
+  if(rescale)cal.scrollTop=hrsTop*PX;shown=-1;mark()
 }
-const goDay=i=>cal.scrollTo({left:Math.max(0,Math.min(i,DAYS.length-1))*cw,behavior:'smooth'});
+const goDay=i=>{CUR=Math.max(0,Math.min(i,DAYS.length-1));cal.style.setProperty('--i',CUR);if(cal.scrollLeft)cal.scrollLeft=0;mark()};
 /* Open on what is on now: an hour back, or just above today's next event if that is later. */
 const toNow=()=>{const k=ymd(T0),up=REAL.filter(o=>o.date===k&&!o.ad&&toMin(o.e)>NOWM).map(o=>toMin(o.s)),top=up.length?Math.max(NOWM-60,Math.min(...up)-30):NOWM-60;cal.scrollTop=Math.max(0,(top/60-H0)*PX)};
 
@@ -446,7 +449,9 @@ $('#chips').addEventListener('click',e=>{
 $('#chips').addEventListener('change',e=>{if(e.target.id==='town'){F.town=e.target.value;store.set('qp-f',F);renderCal()}});
 strip.addEventListener('click',e=>{const b=e.target.closest('.dp');if(b)goDay(+b.dataset.i)});
 $('#today').addEventListener('click',()=>{goDay(-N0);toNow()});
-let tick=0;cal.addEventListener('scroll',()=>{if(!tick){tick=1;requestAnimationFrame(()=>{tick=0;mark()})}},{passive:true});
+/* A sideways two-finger scroll on a trackpad also changes the day. */
+let wx=0,wt=0;cal.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)<=Math.abs(e.deltaY))return;const t=Date.now();if(t-wt>400)wx=0;wx+=e.deltaX;if(Math.abs(wx)>60&&t-wt>400){wt=t;goDay(idx()+(wx>0?1:-1));wx=0}},{passive:true});
+cal.addEventListener('scroll',()=>{if(cal.scrollLeft)cal.scrollLeft=0},{passive:true});
 /* On a phone a finger only scrolls the day up and down. A clear sideways swipe changes the day; a slanted scroll does not. */
 let sw=null;
 cal.addEventListener('touchstart',e=>{const t=e.touches[0];sw=e.touches.length===1?{x:t.clientX,y:t.clientY,top:cal.scrollTop,at:Date.now()}:null},{passive:true});
