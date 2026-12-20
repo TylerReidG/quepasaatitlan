@@ -155,7 +155,7 @@ CSS = """
 body{width:816px;height:1056px;font-family:Figtree,system-ui,sans-serif;color:#2a2520;background:#f6f1e7;position:relative;overflow:hidden}
 .top{position:relative;height:var(--th);background:var(--deep);color:#fff;overflow:hidden}
 .top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.top:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,26,22,.10) 0,rgba(30,26,22,.03) 32%,color-mix(in srgb,var(--deep) 90%,transparent) 100%)}
+.top:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,33,26,0) 0,rgba(43,33,26,0) 22%,rgba(43,33,26,.55) 62%,rgba(43,33,26,.92) 100%)}
 .top.short:after{background:linear-gradient(180deg,rgba(30,26,22,.45) 0,rgba(30,26,22,.85) 100%)}
 .top.plain:after{background:none}
 .arc{position:absolute;right:-120px;top:-150px;width:520px;height:520px;border-radius:50%;border:60px solid color-mix(in srgb,var(--acc) 70%,transparent);opacity:.55}
