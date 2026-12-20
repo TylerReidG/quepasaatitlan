@@ -126,6 +126,12 @@ with sync_playwright() as pw:
         total = p.evaluate("document.querySelectorAll('.day .body .ev').length")
         check('Yoga filter shows yoga', total > 0, total)
         p.locator('#chips .chip.all').click(); p.wait_for_timeout(300)
+        n_ev = p.evaluate("document.querySelectorAll('.day .body .ev, .day .ad .ev').length")
+        p.locator('#chips .chip.every').click(); p.wait_for_timeout(400)
+        n_every = p.evaluate("document.querySelectorAll('.day .body .ev, .day .ad .ev').length")
+        check('All adds the regular classes to the events', n_every > n_ev, (n_ev, n_every))
+        p.locator('#chips .chip.all').click(); p.wait_for_timeout(300)
+        check('Events returns to events only', p.evaluate("document.querySelectorAll('.day .body .ev, .day .ad .ev').length") == n_ev)
     else:
         check('Yoga filter exists', False)
 

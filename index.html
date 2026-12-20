@@ -432,7 +432,7 @@ function norm(r){
     from:String(r.source||'').slice(0,40),bl:String(r.blurb||'').slice(0,90),ct:contactUrl(r.contact),t:String(r.title||'Event'),type:ty,s:s,e:e,p:p,v:String(r.place||''),town:String(r.town||''),hn:String(r.host||''),url:String(r.link||''),d:String(r.description||'')};
 }
 const pass=e=>(!F.types.length||F.types.includes(e.type))&&(F.town==='all'||e.town===F.town)&&(!F.fav||FAV.has(hk(e)));
-function evsFor(d){const k=ymd(d);return (F.types.length||F.fav?REAL.concat(HO):REAL).filter(o=>o.date===k&&pass(o)).map(t=>({...t,oid:t.id+'_'+k,day:d}))}
+function evsFor(d){const k=ymd(d);return (F.types.length||F.fav||F.all?REAL.concat(HO):REAL).filter(o=>o.date===k&&pass(o)).map(t=>({...t,oid:t.id+'_'+k,day:d}))}
 /* A class can carry valid_from and valid_to (a host that changes its timetable each week). It shows from valid_from; for 7 days after valid_to it still shows, marked as not confirmed; then it is hidden. */
 function classOcc(){const out=[],iso=x=>/^\d{4}-\d{2}-\d{2}$/.test(String(x||''))?String(x):'';(Array.isArray(SCHED.classes)?SCHED.classes:[]).forEach((c,ci)=>{if(!c||!Array.isArray(c.days))return;const vf=iso(c.valid_from),vt=iso(c.valid_to),lim=vt?ymd(addD(new Date(+vt.slice(0,4),+vt.slice(5,7)-1,+vt.slice(8,10)),7)):'';for(let n=N0;n<=N1;n++){const d=addD(T0,n),k=ymd(d);if(!c.days.includes(DOW[d.getDay()])||(vf&&k<vf)||(lim&&k>lim))continue;const e=norm({...c,event_id:'class-'+ci,date:k,source:c.source||'the host\'s schedule'});if(e){e.ho=1;if(vt&&k>vt)e.old=1;out.push(e)}}});return out}
 function setAlias(){for(const k of Object.keys(ALIAS))delete ALIAS[k];const h=SCHED.hosts&&typeof SCHED.hosts==='object'?SCHED.hosts:{};Object.keys(h).forEach(n=>{const pl=h[n]&&h[n].places;if(Array.isArray(pl))pl.forEach(x=>{if(typeof x==='string'&&x&&x!==n&&!Object.hasOwn(h,x))ALIAS[x]=n})})}
@@ -518,13 +518,14 @@ function renderFilters(){
   const have=new Set(REAL.concat(HO).map(e=>e.type));F.types.forEach(t=>have.add(t));
   const towns=['all','San Marcos','Tzununá'];
   $('#chips').innerHTML=`<select class="chip" id="town" aria-label="Town">${towns.map(t=>`<option value="${t}"${F.town===t?' selected':''}>${t==='all'?'All towns':t}</option>`).join('')}</select>`+
-    `<button class="chip all" style="--c:var(--ink)" data-k="" aria-pressed="${!F.types.length&&!F.fav}">Events</button>`+
+    `<button class="chip all" style="--c:var(--ink)" data-k="" aria-pressed="${!F.types.length&&!F.fav&&!F.all}">Events</button>`+
+    `<button class="chip every" style="--c:var(--ink)" data-k="+" aria-pressed="${!!F.all}">All</button>`+
     (FAV.size?`<button class="chip fav" style="--c:var(--lake)" data-k="*" aria-pressed="${!!F.fav}">${STAR}Following</button>`:'')+
     Object.entries(TYPES).filter(([k])=>have.has(k)).map(([k,t])=>`<button class="chip" style="--c:${t.c}" data-k="${k}" aria-pressed="${F.types.includes(k)}"><i></i>${t.n}</button>`).join('');
 }
 $('#chips').addEventListener('click',e=>{
   const b=e.target.closest('button.chip');if(!b)return;const k=b.dataset.k;
-  if(k==='*')F.fav=!F.fav;else if(!k){F.types=[];F.fav=false}else F.types=F.types.includes(k)?F.types.filter(x=>x!==k):F.types.concat(k);
+  if(k==='+'){F.all=!F.all;F.types=[];F.fav=false}else if(k==='*'){F.fav=!F.fav;F.all=false}else if(!k){F.types=[];F.fav=false;F.all=false}else{F.all=false;F.types=F.types.includes(k)?F.types.filter(x=>x!==k):F.types.concat(k)}
   store.set('qp-f',F);renderFilters();renderCal();
 });
 $('#chips').addEventListener('change',e=>{if(e.target.id==='town'){F.town=e.target.value;store.set('qp-f',F);renderCal()}});
