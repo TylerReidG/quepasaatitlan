@@ -7,7 +7,7 @@ Run it in a clone of TylerReidG/quepasaatitlan after editing the data files in t
   1. checks that every data file is valid and has not shrunk by accident;
   2. checks that only files this kind of run may touch were changed (data, posters, photos, share pages, print files;
      with --code also index.html, sw.js, venues.html, tools/ and ideas.md);
-  3. fills the saved Spanish texts (tools/translate.py). If a text still has no Spanish it stops with exit code 2 and
+  3. sets deep links (tools/deeplinks.py: a class's button opens that exact class on the host's site) and fills the saved Spanish texts (tools/translate.py). If a text still has no Spanish it stops with exit code 2 and
      lists the texts: add each one to es.json (or, for a text that is itself Spanish, its English to en.json), then run again;
   4. rebuilds the share pages (tools/sharepages.py);
   5. records the run in status.json, commits, and pushes the same commit to main and gh-pages (GitHub Pages serves gh-pages).
@@ -108,6 +108,12 @@ def main():
     task, note = args[0][:60], ' '.join(args[1].split())[:300]
     code, dry = '--code' in sys.argv, '--dry' in sys.argv
     check_data()
+    # buttons open the exact class on the host's site where the host offers that (best effort, never stops a save)
+    try:
+        d = subprocess.run([sys.executable, '-I', os.path.join(TOOLS, 'deeplinks.py'), ROOT], capture_output=True, text=True, timeout=240)
+        print((d.stdout or '').strip().splitlines()[-1] if d.stdout.strip() else 'deep links: no answer')
+    except Exception:
+        print('deep links: skipped')
     r = subprocess.run([sys.executable, '-I', os.path.join(TOOLS, 'translate.py'), ROOT], capture_output=True, text=True)
     missing = [l[len('MISSING es|'):] for l in r.stdout.splitlines() if l.startswith('MISSING es|')]
     if missing:
