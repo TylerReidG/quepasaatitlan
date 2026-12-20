@@ -7,7 +7,7 @@
   },
   "Kawoq Forest": {
    "about": "The Yoga Forest. Daily meditation and yoga in the hills, about 20 minutes on foot above town. Drop-ins welcome.",
-   "schedule": "https://kawoqforest.com",
+   "schedule": "https://kawoqforest.com/yoga-classes",
    "contact": "+502 3301 1835"
   },
   "Las Pirámides del Ka": {
@@ -76,7 +76,7 @@
    "start": "07:30",
    "end": "08:00",
    "price_q": "",
-   "link": "https://kawoqforest.com",
+   "link": "https://kawoqforest.com/yoga-classes",
    "contact": "+502 3301 1835",
    "blurb": "Daily sit before yoga",
    "description": "Daily morning meditation at Kawoq Forest (The Yoga Forest). The forest is about 20 minutes on foot above San Marcos.",
@@ -100,7 +100,7 @@
    "start": "08:00",
    "end": "09:30",
    "price_q": 190,
-   "link": "https://kawoqforest.com",
+   "link": "https://kawoqforest.com/yoga-classes",
    "contact": "+502 3301 1835",
    "blurb": "Daily morning class, all levels",
    "description": "Daily morning yoga at Kawoq Forest (The Yoga Forest), all levels, drop-ins welcome. About 20 minutes on foot above San Marcos.",
@@ -124,7 +124,7 @@
    "start": "15:00",
    "end": "16:30",
    "price_q": 190,
-   "link": "https://kawoqforest.com",
+   "link": "https://kawoqforest.com/yoga-classes",
    "contact": "+502 3301 1835",
    "blurb": "Daily slow afternoon class",
    "description": "Daily afternoon restorative yoga at Kawoq Forest (The Yoga Forest), drop-ins welcome. About 20 minutes on foot above San Marcos.",

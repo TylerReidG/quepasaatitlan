@@ -1,10 +1,10 @@
 /* Qué Pasa: keeps the last schedule on the phone, so the calendar opens with a weak signal or none.
    When there is a signal, the page and the schedule always come fresh from the site. The saved copy is used
    only when the site does not answer within a few seconds. Pictures and fonts are used from the saved copy first. */
-const V = 'qp-1';
+const V = 'qp-2';
 const FONTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(V).then(c => Promise.all(['./', 'manifest.webmanifest', 'icon-192.png', 'events.json', 'events-web.json', 'blurbs.json', 'contacts.json', 'contacts-venues.json', 'posters.json', 'schedules.json', 'offerings.json', 'hostform.json', 'analytics.json'].map(f => c.add(f).catch(() => {})))).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(V).then(c => Promise.all(['./', 'manifest.webmanifest', 'icon-192.png', 'events.json', 'events-web.json', 'blurbs.json', 'contacts.json', 'contacts-venues.json', 'posters.json', 'schedules.json', 'offerings.json', 'hostform.json', 'analytics.json', 'es.json', 'photos.json', 'pins.json'].map(f => c.add(f).catch(() => {})))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));
