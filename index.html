@@ -158,6 +158,7 @@ main{flex:1;position:relative;overflow:hidden}
       <p class="lead">Tap a host to see what is coming up and their regular classes.</p>
       <input id="q" type="search" placeholder="Search a host or place" aria-label="Search hosts">
       <div id="hlist"></div>
+      <div id="hadd" hidden><h3>Run a venue or a regular class?</h3><p>Add your schedule page. We check it and list your events and classes.</p><button class="go" id="haddb">Add your venue</button></div>
     </div>
   </div>
 
@@ -283,6 +284,16 @@ nav.tabs svg{width:20px;height:20px}
 .facts dd{margin:0;font-size:16px;font-weight:500}
 .facts dd small{display:block;font-size:13px;font-weight:400;color:var(--mute)}
 .sh p.d{margin:0 0 18px;max-width:60ch}
+/* Add your venue */
+#hadd{margin-top:26px;padding:18px;border-radius:18px;background:var(--soft)}
+#hadd[hidden],#hf[hidden]{display:none}
+#hadd h3{margin:0 0 4px;font:400 22px/1.15 var(--disp)}
+#hadd p{margin:0 0 14px;font-size:14.5px;color:var(--mute)}
+#hf{position:fixed;inset:0;z-index:26;display:flex;align-items:flex-end;justify-content:center;background:rgb(6 22 28/.55)}
+#hf form{display:grid;gap:14px}
+#hf input,#hf select{width:100%;height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:inherit;font-size:16px;font-weight:400}
+#hf .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+#hf .err{margin:0;color:var(--acc);font-size:14px;font-weight:600}
 /* First visit: pick what you are interested in */
 #onb{position:fixed;inset:0;z-index:40;background:var(--bg);display:flex;overflow:auto}
 #onb[hidden]{display:none}
@@ -319,6 +330,7 @@ nav.tabs svg{width:20px;height:20px}
 <button id="zoom" hidden aria-label="Close poster"></button>
 <div id="a2hs" hidden></div>
 <div id="onb" hidden></div>
+<div id="hf" hidden></div>
 
 <script>
 {
@@ -616,6 +628,42 @@ addEventListener('hashchange',route);
     const t=Date.now();if(document.visibilityState==='visible'&&t-last<5000)used+=(t-last)/1000;last=t;store.set('qp-use',Math.round(used));
     if(used>=120&&sheet.hidden&&zoom.hidden&&onb.hidden){clearInterval(tick);show()}
   },2000);
+})();
+/* Add your venue. A host leaves a name, town, schedule link and contact; the answers are filed in a Google Form (set in hostform.json),
+   and the web scan checks the link before anything is listed. Without hostform.json the section stays hidden. */
+(()=>{
+  const box=$('#hadd'),hf=$('#hf');let cfg=null;
+  fetch('hostform.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{
+    if(c&&/^https:\/\/docs\.google\.com\/forms\/.+\/formResponse$/.test(String(c.action||''))&&c.fields&&['name','town','link','contact'].every(k=>/^entry\.\d+$/.test(String(c.fields[k]||'')))){cfg=c;box.hidden=false}
+  }).catch(()=>{});
+  const close=()=>{hf.hidden=true;hf.innerHTML=''};
+  $('#haddb').addEventListener('click',()=>{
+    hf.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="hft"><button class="x" id="hfx" aria-label="Close">×</button><div class="shb"><h2 id="hft">Add your venue</h2>
+      <form id="hff" novalidate><label>Venue or host name<input id="hf-name" required maxlength="80" autocomplete="organization"></label>
+      <label>Town<select id="hf-town"><option>San Marcos</option><option>Tzununá</option></select></label>
+      <label>Link to your schedule<input id="hf-link" required maxlength="300" inputmode="url" placeholder="Your website, Instagram or booking page"></label>
+      <label>Contact for visitors (optional)<input id="hf-contact" maxlength="120" placeholder="WhatsApp number or link"></label>
+      <input class="hp" id="hf-web" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="err" id="hf-err" hidden></p><button class="go" type="submit">Send</button>
+      <p class="note" style="margin:0">We open your link, check that it is a venue in San Marcos or Tzununá, and add what it lists. This can take a day or two.</p></form></div></div>`;
+    hf.hidden=false;$('#hf-name').focus();
+  });
+  hf.addEventListener('click',e=>{if(e.target===hf||e.target.id==='hfx'||e.target.id==='hfok')close()});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&!hf.hidden)close()});
+  hf.addEventListener('submit',e=>{
+    e.preventDefault();if(!cfg)return;
+    const name=$('#hf-name').value.trim(),town=$('#hf-town').value,contact=$('#hf-contact').value.trim(),err=$('#hf-err');let link=$('#hf-link').value.trim();
+    if(link&&!/^https?:\/\//i.test(link))link='https://'+link;
+    const bad=!name?'Add the venue or host name.':!/^https?:\/\/[^\s.]+\.[^\s]{2,}$/i.test(link)?'Add a link to your schedule, such as your website or Instagram page.':'';
+    if(bad){err.textContent=bad;err.hidden=false;return}
+    if($('#hf-web').value){close();return}
+    const fd=new URLSearchParams();fd.set(cfg.fields.name,name);fd.set(cfg.fields.town,town);fd.set(cfg.fields.link,link);fd.set(cfg.fields.contact,contact);
+    const done=ok=>{hf.querySelector('.shb').innerHTML=ok?`<h2 id="hft">Thank you</h2><p class="d">We got ${esc(name)}. We check the link and add your events and classes within a day or two.</p><button class="go" id="hfok">Done</button>`
+      :`<h2 id="hft">That did not send</h2><p class="d">Check your connection and try again.</p><button class="go" id="hfok">Close</button>`};
+    e.target.querySelector('button[type=submit]').disabled=true;
+    /* Google Forms gives no readable answer to another site, so a finished request counts as sent. */
+    fetch(cfg.action,{method:'POST',mode:'no-cors',body:fd}).then(()=>done(true)).catch(()=>done(false));
+  });
 })();
 /* First visit: one screen asking what the visitor is interested in. The answer becomes the calendar filter, which the chips above the calendar can change at any time. */
 const onb=$('#onb');
