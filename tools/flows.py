@@ -143,6 +143,18 @@ with sync_playwright() as pw:
             check('tapping a host event opens its details', p.evaluate("!document.querySelector('#sheet').hidden"))
             p.locator('#shx').click(); p.wait_for_timeout(300)
 
+    # 8a. Hosts can be narrowed to one kind
+    p.locator('nav.tabs a[data-v=hosts]').click(); p.wait_for_timeout(400)
+    all_n = p.locator('#hlist details').count()
+    yc = p.locator('#hchips .chip', has_text='Yoga')
+    check('the Hosts page offers kinds to pick', yc.count() == 1)
+    if yc.count():
+        yc.click(); p.wait_for_timeout(300)
+        y_n = p.locator('#hlist details').count()
+        check('picking Yoga narrows the host list', 0 < y_n < all_n, (y_n, all_n))
+        p.locator('#hchips .chip.all').click(); p.wait_for_timeout(300)
+        check('All shows every host again', p.locator('#hlist details').count() == all_n)
+
     # 8b. Follow a host, then see only that host on the calendar
     p.locator('nav.tabs a[data-v=hosts]').click(); p.wait_for_timeout(400)
     star = p.locator('#hlist .fv').first

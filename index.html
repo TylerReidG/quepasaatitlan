@@ -162,6 +162,7 @@ main{flex:1;position:relative;overflow:hidden}
       <h2>Hosts</h2>
       <p class="lead">Tap a host to see what is coming up. Tap the star to follow a host, then choose Following on the calendar to see only their events.</p>
       <input id="q" type="search" placeholder="Search a host or place" aria-label="Search hosts">
+      <div class="chips" id="hchips" style="padding:6px 0 4px;margin:0 -16px;padding-inline:16px" aria-label="Kind of host"></div>
       <div id="hlist"></div>
       <div id="hadd" hidden><h3>Run a venue or a regular class?</h3><p>Add your schedule page. We check it and list your events and classes.</p><button class="go" id="haddb">Add your venue</button></div>
     </div>
@@ -373,6 +374,7 @@ let REAL=[],STATE='loading',OCC={},cw=320,shown=-1,bucket=3;
 /* Regular classes (a host's weekly schedule). They fill the Hosts page, and join the calendar only when a type filter is on, so the open calendar stays for events. */
 let SCHED={hosts:{},classes:[]},HO=[],HOCC={};
 /* Hosts a visitor follows, kept on their phone. "Following" on the calendar shows only their events and classes. */
+const HT=new Set();/* kinds picked on the Hosts page */
 const FAV=new Set(store.get('qp-fav',[]).filter(x=>typeof x==='string')),hk=e=>e.hn||e.v,STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>';const OPEN=new Set(),DOW=['sun','mon','tue','wed','thu','fri','sat'];
 let F=store.get('qp-f',{types:[],town:'all'}),SUBS=store.get('qp-subs',[]);
 if(!F||!Array.isArray(F.types))F={types:[],town:'all'};
@@ -550,7 +552,9 @@ function renderHosts(){
   Object.keys(info).forEach(n=>get(n));
   const day=e=>new Date(+e.date.slice(0,4),+e.date.slice(5,7)-1,+e.date.slice(8,10));
   const row=(e,ho)=>{const oid=e.id+'_'+e.date;if(ho)HOCC[oid]={...e,oid:oid,day:day(e)};return `<li><button ${ho?'data-ho':'data-up'}="${oid}" style="--c:${TYPES[e.type].c}"><i></i><div>${esc(e.t)}<span>${fmtD(day(e))}${e.ad?'':', '+fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e))}${e.v&&e.v!==(e.hn||e.v)?' at '+esc(e.v):''}</span></div></button></li>`};
-  const list=[...by].filter(([n,g])=>!q||(n+' '+g.ev.concat(g.cl).map(e=>e.v+' '+e.t).join(' ')).toLowerCase().includes(q)).sort((a,b)=>(FAV.has(b[0])?1:0)-(FAV.has(a[0])?1:0)||(b[1].ev.length+b[1].cl.length?1:0)-(a[1].ev.length+a[1].cl.length?1:0)||a[0].localeCompare(b[0]));
+  const kinds=new Set();by.forEach(g=>g.ev.concat(g.cl).forEach(e=>kinds.add(e.type)));[...HT].forEach(k=>kinds.has(k)||HT.delete(k));
+  $('#hchips').innerHTML=kinds.size>1?`<button class="chip all" style="--c:var(--ink)" data-k="" aria-pressed="${!HT.size}">All</button>`+Object.entries(TYPES).filter(([k])=>kinds.has(k)).map(([k,t])=>`<button class="chip" style="--c:${t.c}" data-k="${k}" aria-pressed="${HT.has(k)}"><i></i>${t.n}</button>`).join(''):'';
+  const list=[...by].filter(([n,g])=>!HT.size||g.ev.concat(g.cl).some(e=>HT.has(e.type))).filter(([n,g])=>!q||(n+' '+g.ev.concat(g.cl).map(e=>e.v+' '+e.t).join(' ')).toLowerCase().includes(q)).sort((a,b)=>(FAV.has(b[0])?1:0)-(FAV.has(a[0])?1:0)||(b[1].ev.length+b[1].cl.length?1:0)-(a[1].ev.length+a[1].cl.length?1:0)||a[0].localeCompare(b[0]));
   $('#hlist').innerHTML=list.length?list.map(([n,g])=>{
     const h=info[n]&&typeof info[n]==='object'?info[n]:{},sch=/^https:\/\//.test(String(h.schedule||''))?String(h.schedule):'',ct=contactUrl(h.contact),next=g.cl.filter(e=>e.date<=ymd(addD(T0,6)));
     const count=g.ev.length?g.ev.length+' event'+(g.ev.length>1?'s':''):next.length?'Classes':'';
@@ -561,10 +565,11 @@ function renderHosts(){
       (!g.ev.length&&!next.length?'<p>Nothing posted for the coming days.</p>':'')+
       (sch||ct?`<div class="hl">${sch?`<a href="${esc(sch)}" target="_blank" rel="noopener">Full schedule on the host's page</a>`:''}${ct?`<a href="${esc(ct)}" target="_blank" rel="noopener">${/wa\.me\//.test(ct)?'Message on WhatsApp':'Contact the host'}</a>`:''}</div>`:'')+
       '</div></details>'}).join('')
-    :`<p class="note" style="margin-top:14px">${STATE==='loading'?'Loading hosts…':q?'No host matches that search.':'No upcoming events have a host listed yet.'}</p>`;
+    :`<p class="note" style="margin-top:14px">${STATE==='loading'?'Loading hosts…':q||HT.size?'No host matches that.':'No upcoming events have a host listed yet.'}</p>`;
 }
 $('#hlist').addEventListener('toggle',e=>{const n=e.target.dataset&&e.target.dataset.h;if(n)e.target.open?OPEN.add(n):OPEN.delete(n)},true);
 $('#q').addEventListener('input',renderHosts);
+$('#hchips').addEventListener('click',e=>{const b=e.target.closest('button.chip');if(!b)return;const k=b.dataset.k;if(!k)HT.clear();else HT.has(k)?HT.delete(k):HT.add(k);renderHosts()});
 $('#hlist').addEventListener('click',e=>{
   const f=e.target.closest('[data-fav]');
   if(f){e.preventDefault();const n=f.dataset.fav;FAV.has(n)?FAV.delete(n):FAV.add(n);store.set('qp-fav',[...FAV]);if(!FAV.size)F.fav=false;store.set('qp-f',F);renderHosts();renderFilters();renderCal();return}
