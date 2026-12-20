@@ -22,7 +22,8 @@
    ]
   },
   "Hostal Del Lago": {
-   "about": "Lakeside hostel with a yoga deck over the water. Drop-in yoga most days, plus evening events. This week's times are posted at their door.",
+   "about": "Lakeside hostel with a yoga platform over the water. Yoga every day at 8:30 am and 10:15 am, Q80, cash only. Also aerial silks and workshops.",
+   "schedule": "https://www.instagram.com/dellagoatitlan/",
    "places": [
     "Del Lago",
     "Hostel Del Lago",
@@ -2243,6 +2244,312 @@
    "price_q": 100,
    "blurb": "Rooftop class with Nati",
    "description": "With Nati. Rooftop shala. Drop in, no reservation needed."
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Vinyasa Yoga",
+   "type": "yoga",
+   "days": [
+    "mon"
+   ],
+   "start": "08:30",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Victoria on the lake platform",
+   "description": "With Victoria. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Hatha Vinyasa Yoga",
+   "type": "yoga",
+   "days": [
+    "mon"
+   ],
+   "start": "10:15",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Kate on the lake platform",
+   "description": "With Kate. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Skywalker Yoga Flow",
+   "type": "yoga",
+   "days": [
+    "tue"
+   ],
+   "start": "08:30",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "On the lakefront platform",
+   "description": "On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Vinyasa Yoga",
+   "type": "yoga",
+   "days": [
+    "tue"
+   ],
+   "start": "10:15",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Victoria on the lake platform",
+   "description": "With Victoria. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Athletic Vinyasa Yoga",
+   "type": "yoga",
+   "days": [
+    "wed"
+   ],
+   "start": "08:30",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Kate on the lake platform",
+   "description": "With Kate. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Slow Yoga Flow",
+   "type": "yoga",
+   "days": [
+    "wed"
+   ],
+   "start": "10:15",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Satya on the lake platform",
+   "description": "With Satya. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Aerial Silks Class",
+   "type": "other",
+   "days": [
+    "wed"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "price_q": 200,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "On the lakefront platform",
+   "description": "On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Ashtanga Primary Series",
+   "type": "yoga",
+   "days": [
+    "thu"
+   ],
+   "start": "08:30",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Elena on the lake platform",
+   "description": "With Elena. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Hatha Vinyasa Yoga",
+   "type": "yoga",
+   "days": [
+    "thu"
+   ],
+   "start": "10:15",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Kate on the lake platform",
+   "description": "With Kate. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Travel Astrology Workshop",
+   "type": "workshop",
+   "days": [
+    "thu"
+   ],
+   "start": "14:00",
+   "end": "",
+   "price_q": 200,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Victoria on the lake platform",
+   "description": "With Victoria. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Athletic Vinyasa Yoga",
+   "type": "yoga",
+   "days": [
+    "fri"
+   ],
+   "start": "08:30",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Kate on the lake platform",
+   "description": "With Kate. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Vinyasa Yoga",
+   "type": "yoga",
+   "days": [
+    "fri"
+   ],
+   "start": "10:15",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Victoria on the lake platform",
+   "description": "With Victoria. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Athletic Vinyasa Yoga",
+   "type": "yoga",
+   "days": [
+    "sat"
+   ],
+   "start": "08:30",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Kate on the lake platform",
+   "description": "With Kate. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Sivananda Yoga (Rishikesh Sequence)",
+   "type": "yoga",
+   "days": [
+    "sat"
+   ],
+   "start": "10:15",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Romano on the lake platform",
+   "description": "With Romano. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Jivamukti: Spiritual Warrior Yoga",
+   "type": "yoga",
+   "days": [
+    "sun"
+   ],
+   "start": "08:30",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Lu on the lake platform",
+   "description": "With Lu. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Slow Flow Yoga",
+   "type": "yoga",
+   "days": [
+    "sun"
+   ],
+   "start": "10:15",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "contact": "",
+   "blurb": "With Sanne on the lake platform",
+   "description": "With Sanne. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Handstand Workshop",
+   "type": "workshop",
+   "days": [
+    "sun"
+   ],
+   "start": "14:00",
+   "end": "15:00",
+   "price_q": 150,
+   "link": "https://www.instagram.com/dellagoatitlan/p/Dgn8JX6t1mY/",
+   "contact": "",
+   "blurb": "With Louis on the lake platform",
+   "description": "With Louis. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
   }
  ]
 }
