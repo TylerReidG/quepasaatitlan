@@ -377,7 +377,7 @@ let SCHED={hosts:{},classes:[]},HO=[],HOCC={};
 const HT=new Set();/* kinds picked on the Hosts page */
 /* Practitioners and services with no fixed dates (a massage offering, private sessions). They are listed under Hosts so people can find and message them. */
 let OFFERS=[];
-const FAV=new Set(store.get('qp-fav',[]).filter(x=>typeof x==='string')),hk=e=>e.hn||e.v,STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>';const OPEN=new Set(),DOW=['sun','mon','tue','wed','thu','fri','sat'];
+const FAV=new Set(store.get('qp-fav',[]).filter(x=>typeof x==='string')),ALIAS={},hk=e=>{const k=e.hn||e.v;return Object.hasOwn(ALIAS,k)?ALIAS[k]:k},STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>';const OPEN=new Set(),DOW=['sun','mon','tue','wed','thu','fri','sat'];
 let F=store.get('qp-f',{types:[],town:'all'}),SUBS=store.get('qp-subs',[]);
 if(!F||!Array.isArray(F.types))F={types:[],town:'all'};
 if(F.fav&&!FAV.size)F.fav=false;
@@ -399,7 +399,9 @@ function norm(r){
 }
 const pass=e=>(!F.types.length||F.types.includes(e.type))&&(F.town==='all'||e.town===F.town)&&(!F.fav||FAV.has(hk(e)));
 function evsFor(d){const k=ymd(d);return (F.types.length||F.fav?REAL.concat(HO):REAL).filter(o=>o.date===k&&pass(o)).map(t=>({...t,oid:t.id+'_'+k,day:d}))}
-function classOcc(){const out=[];(Array.isArray(SCHED.classes)?SCHED.classes:[]).forEach((c,ci)=>{if(!c||!Array.isArray(c.days))return;for(let n=N0;n<=N1;n++){const d=addD(T0,n);if(!c.days.includes(DOW[d.getDay()]))continue;const e=norm({...c,event_id:'class-'+ci,date:ymd(d),source:c.source||'the host\'s schedule'});if(e){e.ho=1;out.push(e)}}});return out}
+/* A class can carry valid_from and valid_to (a host that changes its timetable each week). It shows from valid_from; for 7 days after valid_to it still shows, marked as not confirmed; then it is hidden. */
+function classOcc(){const out=[],iso=x=>/^\d{4}-\d{2}-\d{2}$/.test(String(x||''))?String(x):'';(Array.isArray(SCHED.classes)?SCHED.classes:[]).forEach((c,ci)=>{if(!c||!Array.isArray(c.days))return;const vf=iso(c.valid_from),vt=iso(c.valid_to),lim=vt?ymd(addD(new Date(+vt.slice(0,4),+vt.slice(5,7)-1,+vt.slice(8,10)),7)):'';for(let n=N0;n<=N1;n++){const d=addD(T0,n),k=ymd(d);if(!c.days.includes(DOW[d.getDay()])||(vf&&k<vf)||(lim&&k>lim))continue;const e=norm({...c,event_id:'class-'+ci,date:k,source:c.source||'the host\'s schedule'});if(e){e.ho=1;if(vt&&k>vt)e.old=1;out.push(e)}}});return out}
+function setAlias(){for(const k of Object.keys(ALIAS))delete ALIAS[k];const h=SCHED.hosts&&typeof SCHED.hosts==='object'?SCHED.hosts:{};Object.keys(h).forEach(n=>{const pl=h[n]&&h[n].places;if(Array.isArray(pl))pl.forEach(x=>{if(typeof x==='string'&&x&&x!==n&&!Object.hasOwn(h,x))ALIAS[x]=n})})}
 const pos=m=>(Math.max(m,H0*60)-H0*60)/60*PX;
 const isPast=e=>e.day<T0||(+e.day===+T0&&!e.ad&&e.b<=NOWM);
 const lanesFor=()=>cw<430?2:cw<640?4:5;
@@ -529,6 +531,7 @@ function openSheet(oid){
       </dl>
       ${e.d?`<p class="d">${esc(e.d)}</p>`:''}
       ${link}
+      ${e.old?'<p class="note" style="margin:12px 0 0">This time comes from an earlier week. This host changes its classes each week, so ask the host first.</p>':''}
       ${e.from?`<p class="note" style="margin:12px 0 0">${/^a /.test(e.from)?'Seen on':'Found on'} ${esc(e.from)}. Check the details with the host.</p>`:''}
     </div>
   </div>`;
@@ -548,13 +551,13 @@ function renderHosts(){
   const q=$('#q').value.trim().toLowerCase(),today=ymd(T0),by=new Map(),info=SCHED.hosts&&typeof SCHED.hosts==='object'?SCHED.hosts:{};
   const live=e=>e.date>today||(e.date===today&&(e.ad||toMin(e.e)>NOWM)),get=n=>{if(!by.has(n))by.set(n,{ev:[],cl:[]});return by.get(n)};
   HOCC={};
-  REAL.filter(e=>(e.hn||e.v)&&live(e)).sort((a,b)=>(a.date+a.s).localeCompare(b.date+b.s)).forEach(e=>get(e.hn||e.v).ev.push(e));
+  REAL.filter(e=>(e.hn||e.v)&&live(e)).sort((a,b)=>(a.date+a.s).localeCompare(b.date+b.s)).forEach(e=>get(hk(e)).ev.push(e));
   /* A class shows once per weekday and time, with its next date. */
-  HO.filter(live).sort((a,b)=>(a.date+a.s).localeCompare(b.date+b.s)).forEach(e=>{const g=get(e.hn||e.v);if(g.cl.length<60)g.cl.push(e)});
+  HO.filter(live).sort((a,b)=>(a.date+a.s).localeCompare(b.date+b.s)).forEach(e=>{const g=get(hk(e));if(g.cl.length<60)g.cl.push(e)});
   Object.keys(info).forEach(n=>get(n));
   OFFERS.forEach(o=>{get(o.name).of=o});
   const day=e=>new Date(+e.date.slice(0,4),+e.date.slice(5,7)-1,+e.date.slice(8,10));
-  const row=(e,ho)=>{const oid=e.id+'_'+e.date;if(ho)HOCC[oid]={...e,oid:oid,day:day(e)};return `<li><button ${ho?'data-ho':'data-up'}="${oid}" style="--c:${TYPES[e.type].c}"><i></i><div>${esc(e.t)}<span>${fmtD(day(e))}${e.ad?'':', '+fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e))}${e.v&&e.v!==(e.hn||e.v)?' at '+esc(e.v):''}</span></div></button></li>`};
+  const row=(e,ho)=>{const oid=e.id+'_'+e.date;if(ho)HOCC[oid]={...e,oid:oid,day:day(e)};return `<li><button ${ho?'data-ho':'data-up'}="${oid}" style="--c:${TYPES[e.type].c}"><i></i><div>${esc(e.t)}<span>${fmtD(day(e))}${e.ad?'':', '+fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e))}${e.v&&e.v!==(e.hn||e.v)&&ALIAS[e.v]!==hk(e)?' at '+esc(e.v):''}${e.old&&ho===1?', not confirmed':''}</span></div></button></li>`};
   const kinds=new Set();by.forEach(g=>{g.ev.concat(g.cl).forEach(e=>kinds.add(e.type));if(g.of)kinds.add(g.of.type)});[...HT].forEach(k=>kinds.has(k)||HT.delete(k));
   $('#hchips').innerHTML=kinds.size>1?`<button class="chip all" style="--c:var(--ink)" data-k="" aria-pressed="${!HT.size}">All</button>`+Object.entries(TYPES).filter(([k])=>kinds.has(k)).map(([k,t])=>`<button class="chip" style="--c:${t.c}" data-k="${k}" aria-pressed="${HT.has(k)}"><i></i>${t.n}</button>`).join(''):'';
   const has=g=>g.ev.length+g.cl.length||g.of?1:0;
@@ -566,7 +569,7 @@ function renderHosts(){
       (h.about?`<p>${esc(String(h.about).slice(0,160))}</p>`:'')+
       (o?`<p>${esc(o.about)}${o.town?' '+esc(o.town)+'.':''}</p>`:'')+
       (g.ev.length?`<h4>Coming up</h4><ul>${g.ev.map(e=>row(e,0)).join('')}</ul>`:'')+
-      (next.length?`<h4>Regular classes, next 7 days</h4><ul>${next.map(e=>row(e,1)).join('')}</ul>`:'')+
+      (next.length?`<h4>${next.every(e=>e.old)?'Classes from last week. New times are not posted yet':'Regular classes, next 7 days'}</h4><ul>${next.map(e=>row(e,next.every(x=>x.old)?2:1)).join('')}</ul>`:'')+
       (!g.ev.length&&!next.length&&!o?'<p>Nothing posted for the coming days.</p>':'')+
       (sch||ct||(o&&o.url)?`<div class="hl">${sch?`<a href="${esc(sch)}" target="_blank" rel="noopener">Full schedule on the host's page</a>`:''}${o&&o.url&&o.url!==ct?`<a href="${esc(o.url)}" target="_blank" rel="noopener">${/instagram\.com\//.test(o.url)?'Instagram':'Their page'}</a>`:''}${ct?`<a href="${esc(ct)}" target="_blank" rel="noopener">${/wa\.me\//.test(ct)?'Message on WhatsApp':'Contact the host'}</a>`:''}</div>`:'')+
       '</div></details>'}).join('')
@@ -732,7 +735,7 @@ Promise.all([fetch('events.json',{cache:'no-store'}).then(r=>r.json()),fetch('po
   /* Events found on the web join the list unless the WhatsApp feed already has them. */
   const key=e=>e.date+'|'+e.t.toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,12),seen=new Set(REAL.flatMap(e=>[e.id,key(e)]));
   (Array.isArray(wb)?wb:[]).map(norm).filter(Boolean).forEach(e=>{if(!seen.has(e.id)&&!seen.has(key(e))){seen.add(e.id);seen.add(key(e));REAL.push(e)}});
-  if(sc&&typeof sc==='object'){SCHED=sc;HO=classOcc()}
+  if(sc&&typeof sc==='object'){SCHED=sc;setAlias();HO=classOcc()}
   OFFERS=(Array.isArray(of)?of:[]).filter(o=>o&&typeof o==='object'&&String(o.name||'').trim()).slice(0,200).map(o=>({name:String(o.name).trim().slice(0,60),type:Object.hasOwn(TYPES,String(o.type))?String(o.type):'other',town:['San Marcos','Tzununá'].includes(o.town)?o.town:'',title:String(o.title||'Offering').slice(0,30),about:String(o.about||'').slice(0,200),ct:contactUrl(o.contact),url:/^https:\/\/[^\s"<>]+$/.test(String(o.link||''))?String(o.link):''}));
   STATE='ok';renderFilters();renderCal();renderHosts();if(idx()===-N0)toNow();
 }).catch(()=>{STATE='error';renderCal();renderHosts()});

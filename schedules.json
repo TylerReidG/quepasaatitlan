@@ -16,6 +16,14 @@
   },
   "Las Pirámides del Ka": {
    "about": "Meditation centre. Yoga and meditation classes at Q100 each. Ask there for the times."
+  },
+  "KEFI Collective": {
+   "about": "Movement classes at the Gathering Garden: yoga, acro, aerials, martial arts and ice baths. Open gym from Q50. The classes change each week.",
+   "schedule": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "places": [
+    "Gathering Garden"
+   ]
   }
  },
  "classes": [
@@ -113,6 +121,406 @@
    "blurb": "Daily drop-in practice",
    "description": "Daily drop-in yoga, meditation and pranayama with the Doron Yoga staff. Not held when a private event is on. Breakfast afterwards if you ask ahead.",
    "source": "doronyoga.com"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Yin Yoga: Slow & Gentle",
+   "type": "yoga",
+   "days": [
+    "mon"
+   ],
+   "start": "08:15",
+   "end": "09:30",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Slow, gentle yin with Giovanni",
+   "description": "With Giovanni. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Fit Circuit & Calisthenics",
+   "type": "other",
+   "days": [
+    "mon"
+   ],
+   "start": "12:15",
+   "end": "13:30",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Circuit training with Jonathan",
+   "description": "With Jonathan. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Aerial Dance",
+   "type": "dance",
+   "days": [
+    "mon"
+   ],
+   "start": "14:00",
+   "end": "15:30",
+   "price_q": 200,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Dance in the air with Kaleesa",
+   "description": "With Kaleesa. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Aerial Acrobatics",
+   "type": "other",
+   "days": [
+    "mon"
+   ],
+   "start": "16:00",
+   "end": "17:15",
+   "price_q": 200,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Aerial acrobatics with Kaleesa",
+   "description": "With Kaleesa. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Sivananda Yoga",
+   "type": "yoga",
+   "days": [
+    "tue"
+   ],
+   "start": "08:15",
+   "end": "09:45",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Classic Sivananda class with Romano",
+   "description": "With Romano. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Jiu-Jitsu + Open Mat",
+   "type": "other",
+   "days": [
+    "tue"
+   ],
+   "start": "10:00",
+   "end": "11:45",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Jiu-jitsu class, then open mat",
+   "description": "With Tom and Jonathan. 75 minutes of class, then 30 minutes of open mat. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Ice Bath: Cold Therapy",
+   "type": "healing",
+   "days": [
+    "tue"
+   ],
+   "start": "12:15",
+   "end": "13:15",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Guided ice bath",
+   "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "days": [
+    "tue"
+   ],
+   "start": "16:30",
+   "end": "18:30",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Two hours of sauna",
+   "description": "With Unicorn Experiences. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Yin Yoga: Restore",
+   "type": "yoga",
+   "days": [
+    "wed"
+   ],
+   "start": "08:15",
+   "end": "09:30",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Restful yin with Giovanni",
+   "description": "With Giovanni. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Acro-Yoga",
+   "type": "yoga",
+   "days": [
+    "wed"
+   ],
+   "start": "10:00",
+   "end": "11:30",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Partner acro with Jonathan and Karla",
+   "description": "With Jonathan and Karla. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Acro Jam & Circus Flow",
+   "type": "other",
+   "days": [
+    "wed"
+   ],
+   "start": "11:30",
+   "end": "14:00",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Open jam for acro and circus play",
+   "description": "With KEFI and Atitlán Circus. Q20 to Q50. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Pole Fitness: Prep & Conditioning",
+   "type": "other",
+   "days": [
+    "thu"
+   ],
+   "start": "08:15",
+   "end": "09:15",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Pole strength with Karla Sofia",
+   "description": "With Karla Sofia. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Muay Thai: Self Defense + Open Mat",
+   "type": "other",
+   "days": [
+    "thu"
+   ],
+   "start": "10:00",
+   "end": "11:45",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Muay Thai class, then open mat",
+   "description": "With Timo. 75 minutes of class, then 30 minutes of open mat. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Stretch & Strength Yoga",
+   "type": "yoga",
+   "days": [
+    "fri"
+   ],
+   "start": "08:15",
+   "end": "09:30",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Stretch and strength with Romano",
+   "description": "With Romano. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Adventure Day",
+   "type": "other",
+   "days": [
+    "fri"
+   ],
+   "start": "09:15",
+   "end": "13:15",
+   "price_q": 150,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Four-hour group outing",
+   "description": "With Unicorn Experiences and iTravel. Ask KEFI where the group meets. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Handbalancing",
+   "type": "other",
+   "days": [
+    "fri"
+   ],
+   "start": "10:00",
+   "end": "11:30",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Handstand practice with Hannah",
+   "description": "With Hannah. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "BJJ Basics + MMA Intro",
+   "type": "other",
+   "days": [
+    "sat"
+   ],
+   "start": "10:00",
+   "end": "11:45",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Jiu-jitsu basics, then open mat",
+   "description": "With Tom and Jonathan. 75 minutes of class, then 30 minutes of open mat. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Ice Bath: Cold Therapy",
+   "type": "healing",
+   "days": [
+    "sat"
+   ],
+   "start": "12:15",
+   "end": "13:15",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Guided ice bath",
+   "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Anahata Breath",
+   "type": "healing",
+   "days": [
+    "sun"
+   ],
+   "start": "09:00",
+   "end": "10:15",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Breathwork with Roberto",
+   "description": "With Roberto. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Ice Bath: Cold Therapy",
+   "type": "healing",
+   "days": [
+    "sun"
+   ],
+   "start": "10:30",
+   "end": "11:30",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Guided ice bath",
+   "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20"
   }
  ]
 }
