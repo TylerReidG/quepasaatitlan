@@ -45,8 +45,14 @@ def https(u, base):
     return u if urlparse(u).scheme == 'https' else None
 
 
-def candidates(html, base):
-    """The picture the venue names as its share picture first, then the larger photos on the page, in page order."""
+KINDS = {'yoga': ['yoga', 'shala', 'asana', 'meditat', 'platform', 'plataforma'], 'dance': ['dance', 'danza', 'ecstatic'], 'music': ['music', 'kirtan', 'concert', 'jam'],
+         'healing': ['sauna', 'massage', 'masaje', 'healing', 'temazcal', 'breath', 'sound'], 'food': ['food', 'cafe', 'kitchen', 'restaurant'],
+         'workshop': ['workshop', 'taller', 'class', 'course'], 'cultural': ['ceremony', 'community', 'market'], 'performance': ['show', 'circus', 'aerial']}
+
+
+def candidates(html, base, words=()):
+    """The venue's photos in page order, with those whose file name or description names what the venue does first
+    (a yoga place shows yoga, not a bedroom). The picture the venue names as its share picture comes next."""
     out = []
     for prop in ('og:image:secure_url', 'og:image', 'twitter:image', 'twitter:image:src'):
         for m in re.finditer(r'<meta\b[^>]*>', html, re.I):
@@ -54,19 +60,32 @@ def candidates(html, base):
             if re.search(r'(property|name)\s*=\s*["\']' + re.escape(prop) + r'["\']', tag, re.I):
                 c = re.search(r'content\s*=\s*["\']([^"\']+)["\']', tag, re.I)
                 if c:
-                    out.append(c.group(1))
+                    out.append((c.group(1), ''))
     for m in re.finditer(r'<img\b[^>]*>', html, re.I):
         tag = m.group(0)
+        alt = re.search(r'\balt\s*=\s*["\']([^"\']*)["\']', tag, re.I)
         for attr in ('data-image', 'data-src', 'src'):
             c = re.search(r'\b' + attr + r'\s*=\s*["\']([^"\']+)["\']', tag, re.I)
             if c and not c.group(1).startswith('data:'):
-                out.append(c.group(1)); break
+                out.append((c.group(1), alt.group(1) if alt else '')); break
     seen, res = set(), []
-    for u in out:
+    for u, alt in out:
         u = https(u, base)
         if u and not LOGO.search(u) and u.split('?')[0] not in seen:
-            seen.add(u.split('?')[0]); res.append(u)
-    return res[:10]
+            seen.add(u.split('?')[0]); res.append((u, alt))
+    hit = lambda x: any(w in (x[0] + ' ' + x[1]).lower() for w in words)
+    return [u for u, _ in sorted(res, key=lambda x: 0 if hit(x) else 1)][:12]
+
+
+def subpages(html, base, words):
+    """Up to 2 pages of the same site whose address names what the venue does (its yoga or classes page)."""
+    host = urlparse(base).netloc.replace('www.', '')
+    out = []
+    for h in re.findall(r'href\s*=\s*["\']([^"\'#]+)["\']', html):
+        u = urljoin(base, h)
+        if urlparse(u).scheme == 'https' and urlparse(u).netloc.replace('www.', '') == host and any(w in urlparse(u).path.lower() for w in words) and u.rstrip('/') != base.rstrip('/') and u not in out:
+            out.append(u)
+    return out[:2]
 
 
 def main():
@@ -83,6 +102,15 @@ def main():
                 names |= {e.get('host') for e in json.load(f) if isinstance(e, dict) and e.get('host')}
         except Exception:
             pass
+    types = {}
+    try:
+        with open(os.path.join(folder, 'schedules.json'), encoding='utf-8') as f:
+            for c in json.load(f).get('classes', []):
+                if isinstance(c, dict) and c.get('host') and c.get('type'):
+                    types.setdefault(c['host'], {}).setdefault(c['type'], 0)
+                    types[c['host']][c['type']] += 1
+    except Exception:
+        pass
     path = os.path.join(folder, 'photos.json')
     try:
         with open(path, encoding='utf-8') as f:
@@ -110,8 +138,17 @@ def main():
         if not html:
             print('SKIP', key, '(page did not load)')
             continue
+        # what this venue does, from its classes and events: its pictures should show that
+        kinds = [k for k, _ in sorted(types.get(key, {}).items(), key=lambda x: -x[1])][:2]
+        words = [w for k in kinds for w in KINDS.get(k, [])]
+        pool = []
+        for sub in subpages(html, site, words):
+            pool += candidates(get(sub) or '', sub, words)
+        pool += [u for u in candidates(html, site, words) if u not in pool]
+        if words:  # pictures that name the venue's kind of activity first, wherever they were found
+            pool.sort(key=lambda u: 0 if any(w in u.lower() for w in words) else 1)
         got = []
-        for pic in candidates(html, site):
+        for pic in pool[:14]:
             raw = get(pic, binary=True)
             try:
                 im = Image.open(io.BytesIO(raw)); im.load()

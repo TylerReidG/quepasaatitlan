@@ -19,8 +19,8 @@ MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'No
 TYPEC = {'yoga': '#6f8f3a', 'dance': '#c2552d', 'music': '#7a4a8c', 'food': '#c98a1b', 'cultural': '#2f6f9f', 'healing': '#2a8a86',
          'workshop': '#a8642a', 'performance': '#b03a5b', 'other': '#6b6257'}
 # colours for venues that have no photo of their own in photos.json: (accent, deep)
-SET = {'Gaia Dance Temple': ('#c9962a', '#17504c'), 'KEFI Collective': ('#e07a3a', '#4a2460'), 'Karuna Atitlán': ('#e09a2b', '#6e1f2a'),
-       'Eden Holistic Retreat': ('#c98a3a', '#2f5a3a'), 'Trece Cielos': ('#d0683a', '#27406b'), 'Love Probiotics': ('#d9a233', '#3f6b3a')}
+SET = {'KEFI Collective': ('#b8643a', '#3a2e25'), 'Karuna Atitlán': ('#c0912f', '#4a2a1c'), 'Eden Holistic Retreat': ('#c0912f', '#22332a'),
+       'Trece Cielos': ('#b8643a', '#1f3236'), 'Love Probiotics': ('#c0912f', '#2e3424')}
 
 
 def slug(s):
@@ -61,19 +61,24 @@ def price(e):
     return ''
 
 
+EARTH = {  # earth tones only: (accent, deep). No pinks or purples, whatever the photo holds.
+    'terracotta': ('#b8643a', '#3b2a1f'), 'ochre': ('#c0912f', '#3a3122'), 'olive': ('#7f8a44', '#2e3424'),
+    'forest': ('#4f7a56', '#22332a'), 'lake': ('#4b7d84', '#1f3236'), 'clay': ('#a67a58', '#3a2e25')}
+
+
 def palette(path):
-    """An accent and a deep colour from the venue's own photo."""
+    """The earth tone nearest to the main colour of the venue's own photo."""
     im = Image.open(path).convert('RGB').resize((64, 64))
     px = [colorsys.rgb_to_hsv(r / 255, g / 255, b / 255) for r, g, b in list(im.get_flattened_data() if hasattr(im, 'get_flattened_data') else im.getdata())]
     strong = sorted(px, key=lambda p: p[1] * (0.35 + p[2]), reverse=True)[:400]
-    # the most common strong hue
     bins = {}
     for h, s, v in strong:
-        bins.setdefault(int(h * 12), []).append((h, s, v))
+        bins.setdefault(int(h * 12), []).append(h)
     best = max(bins.values(), key=len)
-    h = sum(p[0] for p in best) / len(best)
-    hexc = lambda h, s, v: '#%02x%02x%02x' % tuple(int(c * 255) for c in colorsys.hsv_to_rgb(h, s, v))
-    return hexc(h, 0.62, 0.78), hexc(h, 0.55, 0.30)
+    deg = 360 * sum(best) / len(best)
+    name = ('terracotta' if deg < 28 or deg >= 330 else 'ochre' if deg < 58 else 'olive' if deg < 95 else 'forest' if deg < 165
+            else 'lake' if deg < 260 else 'clay')
+    return EARTH[name]
 
 
 def gather(folder, start):
@@ -150,14 +155,14 @@ CSS = """
 body{width:816px;height:1056px;font-family:Figtree,system-ui,sans-serif;color:#2a2520;background:#f6f1e7;position:relative;overflow:hidden}
 .top{position:relative;height:var(--th);background:var(--deep);color:#fff;overflow:hidden}
 .top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.top:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.10) 0,rgba(0,0,0,.05) 30%,color-mix(in srgb,var(--deep) 96%,transparent) 96%)}
-.top.short:after{background:linear-gradient(180deg,color-mix(in srgb,var(--deep) 50%,transparent) 0,color-mix(in srgb,var(--deep) 94%,transparent) 100%)}
+.top:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,26,22,.10) 0,rgba(30,26,22,.04) 34%,rgba(30,26,22,.80) 100%)}
+.top.short:after{background:linear-gradient(180deg,rgba(30,26,22,.45) 0,rgba(30,26,22,.85) 100%)}
 .top.plain:after{background:none}
 .arc{position:absolute;right:-120px;top:-150px;width:520px;height:520px;border-radius:50%;border:60px solid color-mix(in srgb,var(--acc) 70%,transparent);opacity:.55}
 .arc.b{right:120px;top:120px;width:300px;height:300px;border-width:36px;opacity:.3}
 .name{position:absolute;left:48px;right:48px;bottom:26px;z-index:2}
 .name h1{margin:0;font-family:Marcellus,Georgia,serif;font-weight:400;font-size:var(--fs);line-height:1.02;letter-spacing:.005em;text-wrap:balance}
-.name p{margin:8px 0 0;font-size:19px;font-weight:600;color:color-mix(in srgb,var(--acc) 55%,#fff)}
+.name p{margin:8px 0 0;font-size:19px;font-weight:600;color:#f1e6d2}
 .bar{height:10px;background:var(--acc)}
 .mid{padding:20px 48px 0}
 .wk{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 12px;font-size:15px;color:#5c544a}
@@ -191,7 +196,7 @@ td small{color:#6a6156;font-size:.9em}
 td em{display:block;font-style:normal;color:#6a6156;font-size:.9em;margin:1px 0 0 15px}
 h4{margin:var(--hm) 0 5px;font-size:14px;font-weight:700;letter-spacing:.01em;color:var(--deep);border-bottom:2px solid var(--acc);padding-bottom:3px}
 h4:first-of-type{margin-top:0}
-.site{position:absolute;right:48px;top:22px;z-index:2;font-size:14px;font-weight:600;color:#fff;background:color-mix(in srgb,var(--deep) 70%,transparent);padding:5px 12px;border-radius:99px}
+.site{position:absolute;right:48px;top:22px;z-index:2;font-size:14px;font-weight:600;color:#fff;background:rgba(30,26,22,.62);padding:5px 12px;border-radius:99px}
 .foot .qp b{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:18px;color:#2a2520;margin-right:6px}
 """
 
@@ -270,6 +275,7 @@ GCSS = """
 .gf{position:absolute;left:0;right:0;bottom:0;height:74px;padding:0 48px 6px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--deep);color:#fff;font-size:16px}
 .gf b{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:24px}
 """
+CHIP = {'yoga': '#7f8a44', 'dance': '#b8643a', 'music': '#a67a58', 'food': '#c0912f', 'cultural': '#4b7d84', 'healing': '#4f7a56', 'workshop': '#8a6a3a', 'performance': '#9a5a3a'}
 KIND = {'yoga': 'Yoga', 'dance': 'Dance', 'music': 'Music', 'food': 'Food', 'cultural': 'Community', 'healing': 'Healing', 'workshop': 'Workshops', 'performance': 'Shows'}
 
 
@@ -296,7 +302,7 @@ def generic(host, h, hosts, photos, folder, qrjs, site):
 <div class="top{'' if ph else ' plain'}">{f'<img src="file://{os.path.join(folder, ph[0])}" alt="">' if ph else '<div class="arc"></div><div class="arc b"></div>'}
 {f'<div class="site">{esc(dom)}</div>' if dom else ''}<div class="name"><h1>{esc(host)}</h1>{f'<p>{esc(tag)}</p>' if tag else ''}</div></div><div class="bar"></div>
 <div class="gm"><h2>What is on today?</h2><p class="es">¿Qué hay hoy?</p><div class="gq" id="qr"></div>
-{('<div class="kinds">' + ''.join(f'<span style="--c:{TYPEC[k]}">{KIND[k]}</span>' for k in kinds) + '</div>') if kinds else ''}
+{('<div class="kinds">' + ''.join(f'<span style="--c:{CHIP[k]}">{KIND[k]}</span>' for k in kinds) + '</div>') if kinds else ''}
 <p class="how">Scan the code with your phone camera to see our classes and events, always up to date.<br><i>Escanea el código para ver nuestras clases y eventos, siempre al día.</i></p></div>
 <div class="gf"><b>Qué Pasa</b><span>All events in San Marcos and Tzununá · quepasaatitlan.com</span></div>
 <script>{qrjs}</script><script>(function(){{var q=qrcode(0,'M');q.addData({json.dumps(link)});q.make();document.getElementById('qr').innerHTML=q.createSvgTag({{cellSize:4,margin:0,scalable:true}})}})()</script>
