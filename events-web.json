@@ -87,7 +87,8 @@
   "status": "new",
   "source": "eaglesnestatitlan.com",
   "blurb": "Traditional Maya fire ceremony",
-  "contact": "https://eaglesnestatitlan.com/events"
+  "contact": "https://eaglesnestatitlan.com/events",
+  "price_usd": 39
  },
  {
   "event_id": "2026-12-23-1500-community-kirtan-sarnai",
@@ -123,7 +124,8 @@
   "status": "new",
   "source": "eaglesnestatitlan.com",
   "blurb": "Sound journey at sunset",
-  "contact": "https://eaglesnestatitlan.com/events"
+  "contact": "https://eaglesnestatitlan.com/events",
+  "price_usd": 30
  },
  {
   "event_id": "2026-12-23-1830-art-and-games-night",
@@ -267,7 +269,8 @@
   "status": "new",
   "source": "eaglesnestatitlan.com",
   "blurb": "Sound journey at sunset",
-  "contact": "https://eaglesnestatitlan.com/events"
+  "contact": "https://eaglesnestatitlan.com/events",
+  "price_usd": 30
  },
  {
   "event_id": "2026-12-27-1200-sunday-community-kirtan",
@@ -375,7 +378,8 @@
   "status": "new",
   "source": "eaglesnestatitlan.com",
   "blurb": "Traditional Maya fire ceremony",
-  "contact": "https://eaglesnestatitlan.com/events"
+  "contact": "https://eaglesnestatitlan.com/events",
+  "price_usd": 39
  },
  {
   "event_id": "2026-12-30-1500-community-kirtan-sarnai",

@@ -389,6 +389,17 @@ const fmtT=s=>{let[h,m]=s.split(':').map(Number);const ap=h>=12?'pm':'am';h=h%12
 const WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const fmtD=d=>WD[d.getDay()]+' '+d.getDate()+' '+MO[d.getMonth()];
 const money=p=>p<0?'Not posted':p?'Q'+p:'Free';
+/* The price a visitor sees: the price in quetzales when it is filed, else a US dollar price, else the price the description states. */
+function priceLabel(p,usd,d){
+  if(p>=0)return money(p);
+  if(usd>0)return 'US$'+usd;
+  d=String(d||'');let m;
+  if(m=d.match(/\bQ\s?(\d{2,5})\s?(?:-|–|to)\s?Q?\s?(\d{2,5})\b/))return 'Q'+m[1]+' to Q'+m[2];
+  if(m=d.match(/US\$\s?(\d{1,4}(?:\.\d{1,2})?)/))return 'US$'+m[1];
+  if(m=d.match(/\bQ\s?(\d{2,5})\b/))return 'Q'+m[1];
+  if(/donation/i.test(d))return 'By donation';
+  return '';
+}
 const TYPES={yoga:{n:'Yoga',c:'#5c7638'},dance:{n:'Dance',c:'#b5523a'},music:{n:'Music',c:'#7a4b6a'},food:{n:'Food',c:'#96671a'},cultural:{n:'Cultural',c:'#2f5f7a'},healing:{n:'Healing',c:'#2a7a73'},workshop:{n:'Workshop',c:'#7a5a3c'},show:{n:'Performance',c:'#a34a62'},other:{n:'Other',c:'#6b655d'}};
 const ICON={
  when:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
@@ -436,7 +447,7 @@ function norm(r){
   const p=r.price_q===''||r.price_q==null||isNaN(Number(r.price_q))?-1:Number(r.price_q);
   return {id:String(r.event_id||'').replace(/[^A-Za-z0-9-]/g,'')||'ev',date:String(r.date),ad:ad?1:0,ne:ne,
     img:/^posters\/[A-Za-z0-9-]+\.(jpg|png|webp)$/.test(String(r.poster||''))?String(r.poster):'',
-    from:String(r.source||'').slice(0,40),bl:String(r.blurb||'').slice(0,90),ct:contactUrl(r.contact),t:String(r.title||'Event'),type:ty,s:s,e:e,p:p,v:String(r.place||''),town:String(r.town||''),hn:String(r.host||''),url:String(r.link||''),d:String(r.description||'')};
+    from:String(r.source||'').slice(0,40),bl:String(r.blurb||'').slice(0,90),ct:contactUrl(r.contact),t:String(r.title||'Event'),type:ty,s:s,e:e,p:p,pl:priceLabel(p,Number(r.price_usd)||0,r.description),v:String(r.place||''),town:String(r.town||''),hn:String(r.host||''),url:String(r.link||''),d:String(r.description||'')};
 }
 const pass=e=>(!F.types.length||F.types.includes(e.type))&&(F.town==='all'||e.town===F.town)&&(!F.fav||FAV.has(hk(e)));
 function evsFor(d){const k=ymd(d);return (F.types.length||F.fav||F.all?REAL.concat(HO):REAL).filter(o=>o.date===k&&pass(o)).map(t=>({...t,oid:t.id+'_'+k,day:d}))}
@@ -447,7 +458,7 @@ const pos=m=>(Math.max(m,H0*60)-H0*60)/60*PX;
 const isPast=e=>e.day<T0||(+e.day===+T0&&!e.ad&&e.b<=NOWM);
 const lanesFor=()=>cw<430?2:cw<640?4:5;
 function bub(e,st,h,lanes,row){
-  const time=fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e)),price=e.p<0?'':money(e.p),one=row||lanes===1;
+  const time=fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e)),price=e.pl,one=row||lanes===1;
   const th=e.img&&one&&h>=38?Math.min(84,h-10):0,big=e.img&&!th&&h>=150&&lanes<3;
   /* How many lines of the description fit under the title, time and price. */
   /* What fits: a short card shows a one-line title and the time; the price and place join when there is room.
@@ -568,7 +579,7 @@ function openSheet(oid){
       <dl class="facts">
         <div><dt>${ICON.when}<span class="vh">When</span></dt><dd>${fmtD(e.day)}<small>${when}</small></dd></div>
         <div><dt>${ICON.where}<span class="vh">Where</span></dt><dd>${e.v?`<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent([e.v,e.town==='San Marcos'?'San Marcos La Laguna':e.town,'Sololá, Guatemala'].filter(Boolean).join(', '))}" target="_blank" rel="noopener">${esc(where)}<small>Open in Google Maps</small></a>`:esc(where)}</dd></div>
-        <div><dt>${ICON.price}<span class="vh">Price</span></dt><dd>${e.p<0?'Price not posted':money(e.p)}</dd></div>
+        <div><dt>${ICON.price}<span class="vh">Price</span></dt><dd>${e.pl?esc(e.pl):'Price not posted'}</dd></div>
         <div><dt>${ICON.host}<span class="vh">Host</span></dt><dd>${esc(e.hn||'Host not posted')}</dd></div>
       </dl>
       <button class="want" id="want" aria-pressed="${on}">${HEART}<span>${on?'On my list':'Add to my list'}</span></button>
