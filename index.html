@@ -283,6 +283,20 @@ nav.tabs svg{width:20px;height:20px}
 .facts dd{margin:0;font-size:16px;font-weight:500}
 .facts dd small{display:block;font-size:13px;font-weight:400;color:var(--mute)}
 .sh p.d{margin:0 0 18px;max-width:60ch}
+/* First visit: pick what you are interested in */
+#onb{position:fixed;inset:0;z-index:40;background:var(--bg);display:flex;overflow:auto}
+#onb[hidden]{display:none}
+.ob{margin:auto;width:100%;max-width:520px;padding:max(28px,env(safe-area-inset-top)) 20px max(24px,env(safe-area-inset-bottom))}
+.ob .wm{font:400 20px/1 var(--disp);color:var(--lake);margin:0 0 22px}
+:root[data-theme=dark] .ob .wm{color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ob .wm{color:var(--ink)}}
+.ob h2{font:400 34px/1.08 var(--disp);margin:0 0 8px}
+.ob p{margin:0 0 20px;color:var(--mute);font-size:15px}
+.obg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.obc{display:flex;align-items:center;gap:10px;min-height:56px;padding:0 14px;border-radius:16px;border:1.5px solid var(--line);background:var(--bg);font-size:16px;font-weight:600;text-align:left}
+.obc i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--c)}
+.obc[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.obc[aria-pressed=true] i{background:#fff}
 /* Add to home screen invitation */
 #a2hs{position:fixed;inset:0;z-index:25;display:flex;align-items:flex-end;justify-content:center;background:rgb(6 22 28/.55)}
 #a2hs[hidden]{display:none}
@@ -304,6 +318,7 @@ nav.tabs svg{width:20px;height:20px}
 <div id="sheet" hidden></div>
 <button id="zoom" hidden aria-label="Close poster"></button>
 <div id="a2hs" hidden></div>
+<div id="onb" hidden></div>
 
 <script>
 {
@@ -599,9 +614,22 @@ addEventListener('hashchange',route);
   /* Count only time with the page in view; a long gap means the phone slept. */
   const tick=setInterval(()=>{
     const t=Date.now();if(document.visibilityState==='visible'&&t-last<5000)used+=(t-last)/1000;last=t;store.set('qp-use',Math.round(used));
-    if(used>=120&&sheet.hidden&&zoom.hidden){clearInterval(tick);show()}
+    if(used>=120&&sheet.hidden&&zoom.hidden&&onb.hidden){clearInterval(tick);show()}
   },2000);
 })();
+/* First visit: one screen asking what the visitor is interested in. The answer becomes the calendar filter, which the chips above the calendar can change at any time. */
+const onb=$('#onb');
+function showOnb(){
+  const sel=new Set(F.types.filter(k=>k!=='other')),label=()=>sel.size?'Show my events':'Show all events';
+  onb.innerHTML=`<div class="ob" role="dialog" aria-modal="true" aria-labelledby="obt"><p class="wm">Qué Pasa</p><h2 id="obt">What are you interested in?</h2><p>Pick as many as you like. You can change this at any time.</p><div class="obg">${Object.entries(TYPES).filter(([k])=>k!=='other').map(([k,t])=>`<button class="obc" data-k="${k}" style="--c:${t.c}" aria-pressed="${sel.has(k)}"><i></i>${t.n}</button>`).join('')}</div><button class="go" id="obgo">${label()}</button></div>`;
+  onb.hidden=false;
+  onb.onclick=e=>{
+    const c=e.target.closest('.obc');
+    if(c){const k=c.dataset.k;sel.has(k)?sel.delete(k):sel.add(k);c.setAttribute('aria-pressed',sel.has(k));$('#obgo').textContent=label();return}
+    if(e.target.id==='obgo'){F.types=[...sel];store.set('qp-f',F);store.set('qp-on',1);onb.hidden=true;onb.innerHTML='';renderFilters();renderCal();toNow()}
+  };
+}
+if(!store.get('qp-on',0))showOnb();
 renderStrip();renderFilters();renderCal();renderHosts();renderSubs();route();
 new ResizeObserver(()=>{if(!cal.hidden)size()}).observe(cal);
 requestAnimationFrame(()=>{size();toNow()});
