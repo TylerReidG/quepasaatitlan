@@ -89,6 +89,8 @@ main{flex:1;position:relative;overflow:hidden}
 .view{position:absolute;inset:0;overflow:auto}
 .view[hidden]{display:none}
 #cal{max-width:860px;margin-inline:auto;scrollbar-width:none;scroll-snap-type:x mandatory;scroll-padding-inline-start:40px;overscroll-behavior-x:contain;touch-action:pan-y}
+/* With a finger the calendar cannot be dragged sideways at all; the script changes the day on a clear swipe. */
+@media (pointer:coarse),(max-width:600px){#cal{overflow-x:hidden}}
 .grid{display:grid;grid-template-columns:40px repeat(var(--n),var(--cw,160px));width:max-content}
 .gut{position:sticky;left:0;z-index:3;background:var(--bg)}
 .hd{position:sticky;top:0;height:var(--hd,60px);background:var(--bg);border-bottom:1px solid var(--line)}
@@ -435,8 +437,8 @@ $('#today').addEventListener('click',()=>{goDay(-N0);toNow()});
 let tick=0;cal.addEventListener('scroll',()=>{if(!tick){tick=1;requestAnimationFrame(()=>{tick=0;mark()})}},{passive:true});
 /* On a phone a finger only scrolls the day up and down. A clear sideways swipe changes the day; a slanted scroll does not. */
 let sw=null;
-cal.addEventListener('touchstart',e=>{const t=e.touches[0];sw=e.touches.length===1?{x:t.clientX,y:t.clientY}:null},{passive:true});
-cal.addEventListener('touchend',e=>{if(!sw)return;const t=e.changedTouches[0],dx=t.clientX-sw.x,dy=t.clientY-sw.y;sw=null;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))goDay(idx()+(dx<0?1:-1))},{passive:true});
+cal.addEventListener('touchstart',e=>{const t=e.touches[0];sw=e.touches.length===1?{x:t.clientX,y:t.clientY,top:cal.scrollTop,at:Date.now()}:null},{passive:true});
+cal.addEventListener('touchend',e=>{if(!sw)return;const sw0=sw,t=e.changedTouches[0],dx=t.clientX-sw.x,dy=t.clientY-sw.y;sw=null;const moved=Math.abs(cal.scrollTop-sw0.top),quick=Date.now()-sw0.at<700;if(quick&&moved<8&&Math.abs(dx)>70&&Math.abs(dx)>3*Math.abs(dy))goDay(idx()+(dx<0?1:-1))},{passive:true});
 cal.addEventListener('touchcancel',()=>{sw=null},{passive:true});
 cal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();goDay(idx()+1)}if(e.key==='ArrowLeft'){e.preventDefault();goDay(idx()-1)}});
 cal.addEventListener('click',e=>{const b=e.target.closest('.ev');if(b)openSheet(b.dataset.o)});
