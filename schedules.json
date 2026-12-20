@@ -48,13 +48,32 @@
    ]
   },
   "Atitlan Eco Retreat": {
-   "about": "Retreat centre in Tzununá, home of Doron Yoga and the Buddha Cafe. Daily yoga. Their class times are not online, so message them first.",
+   "about": "Retreat centre in Tzununá, home of Doron Yoga and the Buddha Cafe. Yoga every morning at 7:30 am, Q100, plus dance, breathwork and a Monday movie night.",
    "contact": "+502 4101 6627",
    "places": [
     "Doron Yoga & Zen Center",
     "Doron Yoga",
     "Buddha Cafe"
+   ],
+   "schedule": "https://www.instagram.com/atitlanecoretreat/"
+  },
+  "Eden Holistic Retreat": {
+   "about": "Lakeside retreat beside the main dock. Sauna night on Wednesdays (Q75), a drum circle on Tuesdays, qi gong on Fridays, and evening concerts at times.",
+   "schedule": "https://www.instagram.com/edenatitlan/",
+   "contact": "https://www.instagram.com/edenatitlan/",
+   "places": [
+    "Eden",
+    "Eden Atitlan",
+    "Eden Holistic Retreat & Event Center"
    ]
+  },
+  "Trece Cielos": {
+   "about": "Cafe and gathering place in Tzununá. Xibalba Art Studio runs printmaking, painting and zine sessions here from Wednesday to Sunday.",
+   "schedule": "https://www.instagram.com/trececielos.atitlan/"
+  },
+  "Love Probiotics": {
+   "about": "Fermentation kitchen in Tzununá. Pizza night every Friday, with a shuttle from Hostal Del Lago at 4:45 pm. Sign up by 3 pm on Friday.",
+   "schedule": "https://www.instagram.com/loveprobiotics/"
   }
  },
  "classes": [
@@ -2550,6 +2569,348 @@
    "blurb": "With Louis on the lake platform",
    "description": "With Louis. On Del Lago's lakefront yoga platform. Cash only.",
    "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Eden Holistic Retreat",
+   "place": "Eden Holistic Retreat",
+   "town": "San Marcos",
+   "title": "Sauna Night",
+   "type": "healing",
+   "days": [
+    "wed"
+   ],
+   "start": "16:00",
+   "end": "21:00",
+   "price_q": 75,
+   "link": "https://www.instagram.com/edenatitlan/p/DTvPqJ0jqVz/",
+   "contact": "https://www.instagram.com/edenatitlan/",
+   "blurb": "Sauna and cold plunge by the lake",
+   "description": "Women's hour 4 pm to 6 pm, silent hour 6 pm to 7 pm, open to all 7 pm to 9 pm. Towel rental Q15.",
+   "source": "Instagram @edenatitlan"
+  },
+  {
+   "host": "Eden Holistic Retreat",
+   "place": "Eden Holistic Retreat",
+   "town": "San Marcos",
+   "title": "Yin Yoga & Sound Healing",
+   "type": "yoga",
+   "days": [
+    "wed"
+   ],
+   "start": "16:30",
+   "end": "18:00",
+   "price_q": "",
+   "link": "https://www.instagram.com/edenatitlan/p/Dgcp294xAFQ/",
+   "contact": "https://www.instagram.com/edenatitlan/",
+   "blurb": "Yin yoga with sound healing",
+   "description": "With Sahel. Ask Eden for the price.",
+   "source": "Instagram @edenatitlan"
+  },
+  {
+   "host": "Eden Holistic Retreat",
+   "place": "Eden Holistic Retreat",
+   "town": "San Marcos",
+   "title": "Qi Gong Five Elements Practice",
+   "type": "healing",
+   "days": [
+    "fri"
+   ],
+   "start": "08:30",
+   "end": "09:30",
+   "price_q": "",
+   "link": "",
+   "contact": "https://wa.me/qr/OSA5LS5CKPBQM1?s=r",
+   "blurb": "Gentle weekly qi gong, beginners welcome",
+   "description": "With Samuel. Weekly Friday group class using the Eight Brocades; beginners welcome.",
+   "source": "WhatsApp events group"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Yoga Alignment",
+   "type": "yoga",
+   "days": [
+    "mon"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": 100,
+   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "contact": "+502 4101 6627",
+   "blurb": "With Livy",
+   "description": "With Livy. From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Hatha Vinyasa Flow",
+   "type": "yoga",
+   "days": [
+    "tue"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": 100,
+   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "contact": "+502 4101 6627",
+   "blurb": "With Paras",
+   "description": "With Paras. From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Nervous System Reset",
+   "type": "healing",
+   "days": [
+    "tue"
+   ],
+   "start": "17:00",
+   "end": "18:15",
+   "price_q": 125,
+   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "contact": "+502 4101 6627",
+   "blurb": "With Jess",
+   "description": "With Jess. From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Power Hatha",
+   "type": "yoga",
+   "days": [
+    "wed"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": 100,
+   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "contact": "+502 4101 6627",
+   "blurb": "With Luiz",
+   "description": "With Luiz. From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Move Into Being Dance Class",
+   "type": "dance",
+   "days": [
+    "wed"
+   ],
+   "start": "15:00",
+   "end": "17:00",
+   "price_q": 120,
+   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "contact": "+502 4101 6627",
+   "blurb": "With Lia",
+   "description": "With Lia. From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Yoga & Meditation",
+   "type": "yoga",
+   "days": [
+    "thu"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": 100,
+   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "contact": "+502 4101 6627",
+   "blurb": "With Erin",
+   "description": "With Erin. From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Contact Impro Class",
+   "type": "dance",
+   "days": [
+    "thu"
+   ],
+   "start": "12:30",
+   "end": "14:00",
+   "price_q": 70,
+   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "contact": "+502 4101 6627",
+   "blurb": "With Paris",
+   "description": "With Paris. From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Contact Impro Jam",
+   "type": "dance",
+   "days": [
+    "thu"
+   ],
+   "start": "14:00",
+   "end": "16:15",
+   "price_q": 30,
+   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "contact": "+502 4101 6627",
+   "blurb": "Weekly at Atitlan Eco Retreat",
+   "description": "From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Acro Yoga",
+   "type": "yoga",
+   "days": [
+    "thu"
+   ],
+   "start": "16:30",
+   "end": "18:00",
+   "price_q": "",
+   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "contact": "+502 4101 6627",
+   "blurb": "Weekly at Atitlan Eco Retreat",
+   "description": "From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Yoga for Core",
+   "type": "yoga",
+   "days": [
+    "fri"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": 100,
+   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "contact": "+502 4101 6627",
+   "blurb": "With Livvy",
+   "description": "With Livvy. From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Tribal Fusion Breathwork",
+   "type": "healing",
+   "days": [
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "16:30",
+   "price_q": 120,
+   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "contact": "+502 4101 6627",
+   "blurb": "With Laura Kalea",
+   "description": "With Laura Kalea. From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Vinyasa Yoga",
+   "type": "yoga",
+   "days": [
+    "sat"
+   ],
+   "start": "08:00",
+   "end": "09:00",
+   "price_q": 100,
+   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "contact": "+502 4101 6627",
+   "blurb": "With Erin",
+   "description": "With Erin. From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Karuna Atitlán",
+   "place": "Karuna Atitlán",
+   "town": "Tzununá",
+   "title": "The Reset",
+   "type": "healing",
+   "days": [
+    "thu"
+   ],
+   "start": "13:00",
+   "end": "14:30",
+   "price_q": 150,
+   "link": "https://www.karunaatitlan.com/offerings",
+   "contact": "+49 157 50393936",
+   "blurb": "Weekly nervous system practice",
+   "description": "A weekly practice to settle the nervous system, at Karuna Community.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Trece Cielos",
+   "place": "Trece Cielos",
+   "town": "Tzununá",
+   "title": "Lino Printmaking and Screen Printing",
+   "type": "workshop",
+   "days": [
+    "wed"
+   ],
+   "start": "11:00",
+   "end": "19:00",
+   "price_q": "",
+   "link": "https://www.instagram.com/trececielos.atitlan/p/DhHR21gBVUw/",
+   "contact": "+502 4098 8123",
+   "blurb": "Open art studio with Xibalba",
+   "description": "With Xibalba Art Studio. Come by during these hours. Ask there for the price.",
+   "source": "Instagram @trececielos.atitlan"
+  },
+  {
+   "host": "Trece Cielos",
+   "place": "Trece Cielos",
+   "town": "Tzununá",
+   "title": "Neo-expressionist Mixed Media Painting",
+   "type": "workshop",
+   "days": [
+    "sat"
+   ],
+   "start": "11:00",
+   "end": "16:00",
+   "price_q": "",
+   "link": "https://www.instagram.com/trececielos.atitlan/p/DhHR21gBVUw/",
+   "contact": "+502 4098 8123",
+   "blurb": "Open art studio with Xibalba",
+   "description": "With Xibalba Art Studio. Come by during these hours. Ask there for the price.",
+   "source": "Instagram @trececielos.atitlan"
+  },
+  {
+   "host": "Trece Cielos",
+   "place": "Trece Cielos",
+   "town": "Tzununá",
+   "title": "Zine Development and Community Comics",
+   "type": "workshop",
+   "days": [
+    "sun"
+   ],
+   "start": "11:00",
+   "end": "14:30",
+   "price_q": "",
+   "link": "https://www.instagram.com/trececielos.atitlan/p/DhHR21gBVUw/",
+   "contact": "+502 4098 8123",
+   "blurb": "Open art studio with Xibalba",
+   "description": "With Xibalba Art Studio. Come by during these hours. Ask there for the price.",
+   "source": "Instagram @trececielos.atitlan"
   }
  ]
 }
