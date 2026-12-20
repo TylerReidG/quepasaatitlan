@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.1530.community-day.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T213000Z
+DTEND:20270101T223000Z
+SUMMARY:Community Day
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:Weekly free gathering: open practice on the platform\, mar
+ ket\, and an open mic at 6:30 pm.\nPrice: Free\nHost: Eagle's Nest Ati
+ tlán\nhttps://eaglesnestatitlan.com/community-day\nhttps://quepasaatit
+ lan.com/e/2027-01-01.1530.community-day.eagle-s-nest-a/\nFrom Qué Pasa
+ \, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

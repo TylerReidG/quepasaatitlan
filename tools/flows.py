@@ -4,7 +4,7 @@
 
 Prints one line per check (PASS / FAIL) and exits 1 if any check fails.
 """
-import sys, datetime, zoneinfo
+import sys, re, datetime, zoneinfo
 from playwright.sync_api import sync_playwright
 
 URL = sys.argv[1]
@@ -359,32 +359,37 @@ with sync_playwright() as pw:
         links = q.evaluate("[...document.querySelectorAll('#sheet .glist a')].map(a=>a.href)")
         check('My list, Google Calendar: one Add link per event opens Google Calendar', len(links) == n and all(l.startswith('https://calendar.google.com/calendar/render?action=TEMPLATE&text=') and '&dates=20' in l for l in links), links[:1])
         q.locator('#shx').click(); q.wait_for_timeout(200)
-        with q.expect_download(timeout=8000) as d:   # after a file is handed over, the test browser counts the page as busy: each hand-over gets a fresh page
-            q.locator('#mlist #mics').click(no_wait_after=True)
-        f = d.value; got = events_in(f.path())
-        check('My list, Apple Calendar in Safari: the phone gets a calendar file with every event', n == 2 and got == n and f.suggested_filename.endswith('.ics'), (n, got, f.suggested_filename))
-        q = cs.new_page(); q.goto(BASE + '#my-list', wait_until='networkidle'); q.wait_for_selector('#mlist .mi:not([disabled])', timeout=15000)
+
+        def real_file(q, href):   # the calendar file is a real file on the site, of the calendar kind, with exactly one event
+            r = q.request.get(href)
+            t = r.text() if r.ok else ''
+            return r.ok and 'text/calendar' in (r.headers.get('content-type') or '') and t.startswith('BEGIN:VCALENDAR') and t.count('BEGIN:VEVENT') == 1 and 'SUMMARY:' in t and 'DTSTART' in t
+
+        q.locator('#mlist #mics').click(); q.wait_for_timeout(1200)
+        adds = q.evaluate("[...document.querySelectorAll('#sheet .glist a.gadd')].map(a=>a.href)")
+        check('My list, Apple Calendar in Safari: every event has an Add link to its own calendar file on the site', n == 2 and len(adds) == n and all(re.search(r'/e/[a-z0-9.-]+/event\.ics$', a) and real_file(q, a) for a in adds), adds[:1])
+        q.locator('#shx').click(); q.wait_for_timeout(200)
         q.locator('#mlist .mi').first.click(); q.wait_for_timeout(400)
         q.evaluate("document.querySelector('#sheet #pcal').hidden=false")
-        with q.expect_download(timeout=8000) as d:
+        with q.expect_download(timeout=12000) as d:   # the test browser saves the file; an iPhone shows its Add to Calendar screen for the same address
             q.locator('#sheet #ics').click(no_wait_after=True)
-        check('an event page, Apple Calendar in Safari: the phone gets a calendar file with that event', events_in(d.value.path()) == 1)
+        check('an event page, Apple Calendar in Safari: the tap opens that event\'s calendar file from the site', events_in(d.value.path()) == 1 and re.search(r'/e/[a-z0-9.-]+/event\.ics$', d.value.url) is not None, d.value.url[-60:])
         cs.close()
 
         ca, q = phone(UA_APP); n = fill(q)
         q.locator('#mlist #mics').click(); q.wait_for_timeout(400)
-        href = q.evaluate("(document.querySelector('#sheet #calsaf')||{}).getAttribute&&document.querySelector('#sheet #calsaf').getAttribute('href')") or ''
+        href = q.evaluate("(document.querySelector('#sheet #calsaf')||document.body).getAttribute('href')") or ''
         check('My list, Apple Calendar in the home-screen app: a button opens the list in Safari', href.startswith('x-safari-https://quepasaatitlan.com/#my=') and href.endswith('&cal=1') and q.locator('#sheet .glist li').count() == n, href[:80])
-        with q.expect_download(timeout=8000) as d:
-            q.locator('#sheet #calgo').click(no_wait_after=True)
-        check('and "Try without Safari" hands over the same calendar file', events_in(d.value.path()) == n)
+        q.locator('#shx').click(); q.wait_for_timeout(200)
+        q.locator('#mlist .mi').first.click(); q.wait_for_timeout(400)
+        q.evaluate("document.querySelector('#sheet #pcal').hidden=false"); q.locator('#sheet #ics').click(); q.wait_for_timeout(400)
+        href = q.evaluate("(document.querySelector('#sheet #calsaf')||document.body).getAttribute('href')") or ''
+        check('an event page, Apple Calendar in the home-screen app: a button opens that event\'s calendar file in Safari', re.fullmatch(r'x-safari-https://quepasaatitlan\.com/e/[a-z0-9.-]+/event\.ics', href) is not None, href[:90])
         ca.close()
 
         cs, q = phone(UA)
-        q.goto(BASE + '#my=' + pack + '&cal=1', wait_until='networkidle'); q.wait_for_selector('#sheet #calgo', timeout=15000); q.wait_for_timeout(300)
-        with q.expect_download(timeout=8000) as d:
-            q.locator('#sheet #calgo').click(no_wait_after=True)
-        check('the link opened in Safari shows the list and adds it to Apple Calendar', events_in(d.value.path()) == 2 and q.evaluate("location.hash") == '#my-list')
+        q.goto(BASE + '#my=' + pack + '&cal=1', wait_until='networkidle'); q.wait_for_selector('#sheet .glist a.gadd', timeout=15000); q.wait_for_timeout(300)
+        check('the list link opened in Safari shows an Add link for each event', q.locator('#sheet .glist a.gadd[href$="event.ics"]').count() == 2 and q.evaluate("location.hash") == '#my-list')
         cs.close()
     except Exception as e:
         check('the calendar buttons could be tested', False, str(e)[:160])

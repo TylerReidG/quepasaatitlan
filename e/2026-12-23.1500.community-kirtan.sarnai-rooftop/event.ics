@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23.1500.community-kirtan.sarnai-rooftop@quepasaatitlan.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T210000Z
+DTEND:20261223T230000Z
+SUMMARY:Community Kirtan
+LOCATION:Sarnai Rooftop Yoga Shala\, San Marcos La Laguna\, Sololá\, G
+ uatemala
+DESCRIPTION:Weekly community kirtan on the Sarnai rooftop. Drop in.\nH
+ ost: Sarnai\nhttps://sarnai.co/yoga\nhttps://quepasaatitlan.com/e/2026
+ -12-23.1500.community-kirtan.sarnai-rooftop/\nFrom Qué Pasa\, quepasaa
+ titlan.com
+END:VEVENT
+END:VCALENDAR

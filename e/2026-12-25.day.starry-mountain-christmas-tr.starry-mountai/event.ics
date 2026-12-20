@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.day.starry-mountain-christmas-tr.starry-mountai@quepasa
+ atitlan.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Starry Mountain Christmas Tribe Day
+LOCATION:Starry Mountain\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Community potluck\; everyone welcome.\nPrice: Free\nhttps:
+ //quepasaatitlan.com/e/2026-12-25.day.starry-mountain-christmas-tr.sta
+ rry-mountai/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

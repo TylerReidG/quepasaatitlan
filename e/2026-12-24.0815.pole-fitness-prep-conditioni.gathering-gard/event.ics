@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24.0815.pole-fitness-prep-conditioni.gathering-gard@quepas
+ aatitlan.com
+DTSTAMP:20261224T000000Z
+DTSTART:20261224T141500Z
+DTEND:20261224T151500Z
+SUMMARY:Pole Fitness: Prep & Conditioning
+LOCATION:Gathering Garden\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Karla Sofia. At the Gathering Garden\, inside Unicorn
+  Reborn. Message KEFI on WhatsApp to reserve.\nPrice: Q130\nHost: KEFI
+  Collective\nhttps://www.unicornreborn.com/kefi\nhttps://quepasaatitla
+ n.com/e/2026-12-24.0815.pole-fitness-prep-conditioni.gathering-gard/\n
+ From Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

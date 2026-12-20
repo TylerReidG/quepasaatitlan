@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23.1630.yin-yoga-sound-healing.eden-holistic-@quepasaatitl
+ an.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T223000Z
+DTEND:20261224T000000Z
+SUMMARY:Yin Yoga & Sound Healing
+LOCATION:Eden Holistic Retreat\, San Marcos La Laguna\, Sololá\, Guate
+ mala
+DESCRIPTION:With Sahel. Ask Eden for the price.\nHost: Eden Holistic R
+ etreat\nhttps://www.instagram.com/edenatitlan/p/Dgcp294xAFQ/\nhttps://
+ quepasaatitlan.com/e/2026-12-23.1630.yin-yoga-sound-healing.eden-holis
+ tic-/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

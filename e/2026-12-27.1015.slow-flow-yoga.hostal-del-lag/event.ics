@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-27.1015.slow-flow-yoga.hostal-del-lag@quepasaatitlan.com
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T161500Z
+DTEND:20261227T171500Z
+SUMMARY:Slow Flow Yoga
+LOCATION:Hostal Del Lago\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Sanne. On Del Lago's lakefront yoga platform. Cash on
+ ly.\nPrice: Q80\nHost: Hostal Del Lago\nhttps://www.instagram.com/dell
+ agoatitlan/p/DhDpR0wB4MP/\nhttps://quepasaatitlan.com/e/2026-12-27.101
+ 5.slow-flow-yoga.hostal-del-lag/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-04.0730.yoga-alignment.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T133000Z
+DTEND:20270104T143000Z
+SUMMARY:Yoga Alignment
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:With Livy. From their weekly schedule on Instagram.\nPrice
+ : Q100\nHost: Atitlan Eco Retreat\nhttps://www.instagram.com/atitlanec
+ oretreat/\nhttps://quepasaatitlan.com/e/2027-01-04.0730.yoga-alignment
+ .atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

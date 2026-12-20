@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20.1530.yin-yoga.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T213000Z
+DTEND:20261220T230000Z
+SUMMARY:Yin Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Mahana Cordonnier. Main Platform. US$29. Book on thei
+ r page. Guests staying there join free.\nPrice: US$29\nHost: Eagle's N
+ est Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12-20&s
+ ession=139452791\nhttps://quepasaatitlan.com/e/2026-12-20.1530.yin-yog
+ a.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.0915.adventure-day.gathering-gard@quepasaatitlan.com
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T151500Z
+DTEND:20261225T191500Z
+SUMMARY:Adventure Day
+LOCATION:Gathering Garden\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Unicorn Experiences and iTravel. Ask KEFI where the g
+ roup meets. At the Gathering Garden\, inside Unicorn Reborn. Message K
+ EFI on WhatsApp to reserve.\nPrice: Q150\nHost: KEFI Collective\nhttps
+ ://www.unicornreborn.com/kefi\nhttps://quepasaatitlan.com/e/2026-12-25
+ .0915.adventure-day.gathering-gard/\nFrom Qué Pasa\, quepasaatitlan.co
+ m
+END:VEVENT
+END:VCALENDAR

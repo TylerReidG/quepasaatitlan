@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20.0800.energizing-yoga.kawoq-forest@quepasaatitlan.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T140000Z
+DTEND:20261220T153000Z
+SUMMARY:Energizing Yoga
+LOCATION:Kawoq Forest\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Daily morning yoga at Kawoq Forest (The Yoga Forest)\, all
+  levels\, drop-ins welcome. About 20 minutes on foot above San Marcos.
+ \nPrice: Q190\nHost: Kawoq Forest\nhttps://kawoqforest.com/yoga-classe
+ s\nhttps://quepasaatitlan.com/e/2026-12-20.0800.energizing-yoga.kawoq-
+ forest/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

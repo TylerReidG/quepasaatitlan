@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09.1000.tzununa-village-makers-marke.love-probiotic@quepas
+ aatitlan.com
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T160000Z
+DTEND:20270109T200000Z
+SUMMARY:Tzununá Village Makers Market
+LOCATION:Love Probiotics Garden\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Weekly Saturday community market: handmade crafts\, food a
+ nd drinks\, music\, a raffle and a free swap table.\nHost: Love Probio
+ tics\nhttps://quepasaatitlan.com/e/2027-01-09.1000.tzununa-village-mak
+ ers-marke.love-probiotic/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07.day.moving-conversations-contact.atitlan-eco-re@quepasa
+ atitlan.com
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Moving Conversations: Contact Improv Intensive
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Three-day contact improvisation intensive\, Thursday to Sa
+ turday\, January 7 to 9. All levels welcome.\nhttps://quepasaatitlan.c
+ om/e/2027-01-07.day.moving-conversations-contact.atitlan-eco-re/\nFrom
+  Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

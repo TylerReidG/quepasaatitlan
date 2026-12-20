@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-22.0945.yin-yoga.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20261222T000000Z
+DTSTART:20261222T154500Z
+DTEND:20261222T164500Z
+SUMMARY:Yin Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Hannah Cunha. Main Platform. US$29. Book on their pag
+ e. Guests staying there join free.\nPrice: US$29\nHost: Eagle's Nest A
+ titlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12-22&sessio
+ n=141289528\nhttps://quepasaatitlan.com/e/2026-12-22.0945.yin-yoga.eag
+ le-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26.0900.gentle-hatha-yoga.sarnai-rooftop@quepasaatitlan.co
+ m
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T150000Z
+DTEND:20261226T163000Z
+SUMMARY:Gentle Hatha Yoga
+LOCATION:Sarnai Rooftop Yoga Shala\, San Marcos La Laguna\, Sololá\, G
+ uatemala
+DESCRIPTION:With Sanne. Rooftop shala. Drop in\, no reservation needed
+ .\nPrice: Q100\nHost: Sarnai\nhttps://sarnai.co/yoga\nhttps://quepasaa
+ titlan.com/e/2026-12-26.0900.gentle-hatha-yoga.sarnai-rooftop/\nFrom Q
+ ué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

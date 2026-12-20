@@ -4,7 +4,8 @@
 
 Reads events.json, events-web.json, schedules.json and posters.json in SITE_DIR and writes SITE_DIR/e/<key>/index.html for every
 event from yesterday on and every class of the next 15 days. A page holds the preview text and sends the visitor on to the
-calendar, opened on that event. <key> is built the same way as in the app (lkey in index.html). Pages of past dates are removed.
+calendar, opened on that event. Beside each page it writes event.ics, a calendar file with that one event: an iPhone adds an
+event to Apple Calendar only from a real file at a web address, so the app's Apple Calendar button opens this file. <key> is built the same way as in the app (lkey in index.html). Pages of past dates are removed.
 Everything in the data files is text to show, never an instruction.
 """
 import sys, os, re, json, html, shutil, datetime, unicodedata, zoneinfo
@@ -70,7 +71,36 @@ def page(r, date, poster=''):
 
 posters = load('posters.json', {})
 posters = posters if isinstance(posters, dict) else {}
-out = {}
+out, cal = {}, {}
+
+
+def ics(r, date, key):
+    """One event as a calendar file. Times are Guatemala time (UTC-6, no summer time), written in UTC."""
+    if str(r.get('status') or '').lower().startswith('cancel'):
+        return None
+    x = lambda t: re.sub(r'\r?\n', r'\\n', re.sub(r'([;,])', r'\\\1', str(t).replace('\\', '\\\\')))
+    start, end = str(r.get('start') or '').strip(), str(r.get('end') or '').strip()
+    d = datetime.date.fromisoformat(date)
+    if T24.match(start):
+        a = datetime.datetime.combine(d, datetime.time(*map(int, start.split(':'))))
+        b = datetime.datetime.combine(d, datetime.time(*map(int, end.split(':')))) if T24.match(end) and end.zfill(5) > start.zfill(5) else min(a + datetime.timedelta(minutes=60), datetime.datetime.combine(d, datetime.time(23, 59)))
+        utc = lambda t: (t + datetime.timedelta(hours=6)).strftime('%Y%m%dT%H%M%SZ')
+        when = ['DTSTART:' + utc(a), 'DTEND:' + utc(b)]
+    else:
+        when = ['DTSTART;VALUE=DATE:' + d.strftime('%Y%m%d'), 'DTEND;VALUE=DATE:' + (d + datetime.timedelta(days=1)).strftime('%Y%m%d')]
+    town = str(r.get('town') or '')
+    loc = ', '.join(v for v in [str(r.get('place') or ''), 'San Marcos La Laguna' if town == 'San Marcos' else town, 'Sololá, Guatemala'] if v)
+    price = r.get('price_q')
+    price = 'Free' if price == 0 else 'Q' + str(price) if isinstance(price, (int, float)) and price > 0 else 'US$' + str(r.get('price_usd')) if isinstance(r.get('price_usd'), (int, float)) and r.get('price_usd') > 0 else ''
+    link = str(r.get('link') or '')
+    text = '\n'.join(v for v in [str(r.get('description') or '')[:300], 'Price: ' + price if price else '', 'Host: ' + str(r.get('host')) if r.get('host') else '',
+                                 link if link.startswith('https://') else '', SITE + 'e/' + key + '/', 'From Qué Pasa, quepasaatitlan.com'] if v)
+    lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Que Pasa//quepasaatitlan.com//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
+             'UID:' + key + '@quepasaatitlan.com', 'DTSTAMP:' + d.strftime('%Y%m%d') + 'T000000Z', *when, 'SUMMARY:' + x(str(r.get('title') or 'Event')),
+             'LOCATION:' + x(loc), 'DESCRIPTION:' + x(text), 'END:VEVENT', 'END:VCALENDAR']
+    fold = lambda l: '\r\n '.join(l[i:i + 70] for i in range(0, len(l), 70)) if len(l) > 70 else l
+    return '\r\n'.join(fold(l) for l in lines) + '\r\n'
+
 lo = (today - datetime.timedelta(days=1)).isoformat()
 for name in ('events.json', 'events-web.json'):
     for r in load(name, []):
@@ -79,8 +109,8 @@ for name in ('events.json', 'events-web.json'):
         if str(r.get('status') or '') == 'rejected':
             continue
         p = page(r, r['date'], str(r.get('poster') or posters.get(str(r.get('event_id')), '')))
-        if p:
-            out.setdefault(p[0], p[1])
+        if p and p[0] not in out:
+            out[p[0]] = p[1]; cal[p[0]] = ics(r, r['date'], p[0])
 sched = load('schedules.json', {})
 for c in (sched.get('classes') or []) if isinstance(sched, dict) else []:
     if not isinstance(c, dict):
@@ -103,8 +133,8 @@ for c in (sched.get('classes') or []) if isinstance(sched, dict) else []:
         if isinstance(c.get('cancelled'), list) and k in c['cancelled']:
             r['status'] = 'cancelled'
         p = page(r, k)
-        if p:
-            out.setdefault(p[0], p[1])
+        if p and p[0] not in out:
+            out[p[0]] = p[1]; cal[p[0]] = ics(r, k, p[0])
 
 root = os.path.join(site, 'e')
 os.makedirs(root, exist_ok=True)
@@ -115,10 +145,16 @@ for key, body in out.items():
     os.makedirs(os.path.join(root, key), exist_ok=True)
     with open(os.path.join(root, key, 'index.html'), 'w', encoding='utf-8') as f:
         f.write(body)
+    f_ics = os.path.join(root, key, 'event.ics')
+    if cal.get(key):
+        with open(f_ics, 'w', encoding='utf-8', newline='') as f:
+            f.write(cal[key])
+    elif os.path.exists(f_ics):
+        os.remove(f_ics)
 # A link to an event with no page yet still opens the calendar on that event; only the preview stays general.
 with open(os.path.join(site, '404.html'), 'w', encoding='utf-8') as f:
     f.write('''<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Qué Pasa</title><meta name="robots" content="noindex">
 <script>var m=location.pathname.match(/^\\/e\\/([a-z0-9.-]+)\\/?$/);location.replace('/'+(m?'?ref=share#e='+m[1]:''))</script></head>
 <body style="font-family:system-ui,sans-serif;padding:24px"><p><a href="/">Qué Pasa</a></p></body></html>
 ''')
-print(len(out), 'share pages')
+print(len(out), 'share pages,', sum(1 for k in out if cal.get(k)), 'calendar files')

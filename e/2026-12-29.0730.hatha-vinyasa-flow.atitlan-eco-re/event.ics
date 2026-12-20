@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-29.0730.hatha-vinyasa-flow.atitlan-eco-re@quepasaatitlan.c
+ om
+DTSTAMP:20261229T000000Z
+DTSTART:20261229T133000Z
+DTEND:20261229T143000Z
+SUMMARY:Hatha Vinyasa Flow
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:With Paras. From their weekly schedule on Instagram.\nPric
+ e: Q100\nHost: Atitlan Eco Retreat\nhttps://www.instagram.com/atitlane
+ coretreat/\nhttps://quepasaatitlan.com/e/2026-12-29.0730.hatha-vinyasa
+ -flow.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

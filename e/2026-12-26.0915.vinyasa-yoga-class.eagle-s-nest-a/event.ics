@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26.0915.vinyasa-yoga-class.eagle-s-nest-a@quepasaatitlan.c
+ om
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T151500Z
+DTEND:20261226T161500Z
+SUMMARY:Vinyasa Yoga Class
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Sahel Naserinasab. Secret Garden - Upper. US$20. Book
+  on their page. Guests staying there join free.\nPrice: US$20\nHost: E
+ agle's Nest Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026
+ -12-26&session=148142783\nhttps://quepasaatitlan.com/e/2026-12-26.0915
+ .vinyasa-yoga-class.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.co
+ m
+END:VEVENT
+END:VCALENDAR

@@ -1,9 +1,9 @@
 {
  "runs": {
   "Claude in chat": {
-   "at": "2026-12-20T19:43:47Z",
-   "changed": 5,
-   "note": "Apple Calendar and Google Calendar buttons work from My list and from an event; the web scan's instructions are kept with the site"
+   "at": "2026-12-20T21:29:48Z",
+   "changed": 4,
+   "note": "Apple Calendar opens a real calendar file per event, which an iPhone can add"
   }
  }
 }

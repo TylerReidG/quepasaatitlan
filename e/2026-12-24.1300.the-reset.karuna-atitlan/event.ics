@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24.1300.the-reset.karuna-atitlan@quepasaatitlan.com
+DTSTAMP:20261224T000000Z
+DTSTART:20261224T190000Z
+DTEND:20261224T203000Z
+SUMMARY:The Reset
+LOCATION:Karuna Atitlán\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:A weekly practice to settle the nervous system\, at Karuna
+  Community.\nPrice: Q150\nHost: Karuna Atitlán\nhttps://www.karunaatit
+ lan.com/offerings\nhttps://quepasaatitlan.com/e/2026-12-24.1300.the-re
+ set.karuna-atitlan/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

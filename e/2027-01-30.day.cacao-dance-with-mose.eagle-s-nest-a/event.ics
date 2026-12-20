@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30.day.cacao-dance-with-mose.eagle-s-nest-a@quepasaatitlan
+ .com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Cacao Dance with Mose
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:Ticketed cacao dance. Start time not listed yet.\nHost: Ea
+ gle's Nest Atitlán\nhttps://eaglesnestatitlan.com/cacao-dance\nhttps:/
+ /quepasaatitlan.com/e/2027-01-30.day.cacao-dance-with-mose.eagle-s-nes
+ t-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

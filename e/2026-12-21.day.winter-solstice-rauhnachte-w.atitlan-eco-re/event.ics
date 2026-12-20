@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-21.day.winter-solstice-rauhnachte-w.atitlan-eco-re@quepasa
+ atitlan.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Winter Solstice + Rauhnächte (Winter Mystique)
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Winter Solstice and Rauhnächte ceremony (continues Dec 23-
+ Jan 6) in person at Atitlan Eco Retreat or online. Source: Instagram @
+ atitlanecoretreat.\nHost: Laura Kalea\nhttps://www.instagram.com/laura
+ _kalea/reel/DhJKE5_ROMo/\nhttps://quepasaatitlan.com/e/2026-12-21.day.
+ winter-solstice-rauhnachte-w.atitlan-eco-re/\nFrom Qué Pasa\, quepasaa
+ titlan.com
+END:VEVENT
+END:VCALENDAR

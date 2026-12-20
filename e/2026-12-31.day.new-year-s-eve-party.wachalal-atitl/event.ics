@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.day.new-year-s-eve-party.wachalal-atitl@quepasaatitlan.
+ com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve Party
+LOCATION:Wachalal Atitlán\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:New Year's Eve party\; pre-sale tickets available.\nHost: 
+ Wachalal Atitlán\nhttps://quepasaatitlan.com/e/2026-12-31.day.new-year
+ -s-eve-party.wachalal-atitl/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

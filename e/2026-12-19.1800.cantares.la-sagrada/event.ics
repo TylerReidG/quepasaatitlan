@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19.1800.cantares.la-sagrada@quepasaatitlan.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261220T000000Z
+DTEND:20261220T040000Z
+SUMMARY:Cantares
+LOCATION:La Sagrada\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Includes one drink. Features Psy Rendipia\, Pineagonal\, a
+ nd live VR painting\; no photos or videos.\nPrice: Q50\nhttps://quepas
+ aatitlan.com/e/2026-12-19.1800.cantares.la-sagrada/\nFrom Qué Pasa\, q
+ uepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

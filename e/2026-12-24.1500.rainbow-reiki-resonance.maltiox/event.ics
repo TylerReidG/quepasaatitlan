@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24.1500.rainbow-reiki-resonance.maltiox@quepasaatitlan.com
+DTSTAMP:20261224T000000Z
+DTSTART:20261224T210000Z
+DTEND:20261224T220000Z
+SUMMARY:Rainbow Reiki Resonance
+LOCATION:Maltiox\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Singing bowls\, cacao\, and mushroom tea\; donation-based.
+ \nHost: Amaka Zazzy\nhttps://quepasaatitlan.com/e/2026-12-24.1500.rain
+ bow-reiki-resonance.maltiox/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19.0800.vinyasa-yoga.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T140000Z
+DTEND:20261219T150000Z
+SUMMARY:Vinyasa Yoga
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:With Erin. From their weekly schedule on Instagram.\nPrice
+ : Q100\nHost: Atitlan Eco Retreat\nhttps://www.instagram.com/atitlanec
+ oretreat/\nhttps://quepasaatitlan.com/e/2026-12-19.0800.vinyasa-yoga.a
+ titlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

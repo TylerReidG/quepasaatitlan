@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.1300.the-art-of-self-love.sarnai-rooftop@quepasaatitlan
+ .com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T190000Z
+DTEND:20270101T210000Z
+SUMMARY:The Art of Self Love
+LOCATION:Sarnai Rooftop Yoga Shala\, San Marcos La Laguna\, Sololá\, G
+ uatemala
+DESCRIPTION:Weekly Friday workshop on self-acceptance and working thro
+ ugh blockages.\nPrice: Q200\nHost: Sarnai\nhttps://quepasaatitlan.com/
+ e/2027-01-01.1300.the-art-of-self-love.sarnai-rooftop/\nFrom Qué Pasa\
+ , quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

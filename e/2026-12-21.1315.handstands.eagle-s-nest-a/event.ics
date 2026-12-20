@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-21.1315.handstands.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T191500Z
+DTEND:20261221T204500Z
+SUMMARY:Handstands!
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Hannah Cunha. Secret Garden - Upper. US$29. Book on t
+ heir page. Guests staying there join free.\nPrice: US$29\nHost: Eagle'
+ s Nest Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12-2
+ 1&session=144165515\nhttps://quepasaatitlan.com/e/2026-12-21.1315.hand
+ stands.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

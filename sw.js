@@ -1,7 +1,7 @@
 /* Qué Pasa: keeps the last schedule on the phone, so the calendar opens with a weak signal or none.
    When there is a signal, the page and the schedule always come fresh from the site. The saved copy is used
    only when the site does not answer within a few seconds. Pictures and fonts are used from the saved copy first. */
-const V = 'qp-3';
+const V = 'qp-4';
 const FONTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => Promise.all(['./', 'manifest.webmanifest', 'icon-192.png', 'events.json', 'events-web.json', 'blurbs.json', 'contacts.json', 'contacts-venues.json', 'posters.json', 'schedules.json', 'offerings.json', 'hostform.json', 'analytics.json', 'es.json', 'en.json', 'photos.json', 'pins.json'].map(f => c.add(f).catch(() => {})))).then(() => self.skipWaiting()));
@@ -16,10 +16,14 @@ const marked = async res => {
 /* A language switch reloads the page. For the next few seconds everything comes from the saved copy at once,
    so the other language shows without waiting for the network. */
 let FAST = 0;
-self.addEventListener('message', e => { if (e.data && e.data.qpFast) FAST = Date.now(); });
+self.addEventListener('message', e => {
+  if (e.data && e.data.qpFast) FAST = Date.now();
+  if (e.data && e.data.qpV && e.ports && e.ports[0]) e.ports[0].postMessage({ v: 4 });   // the page asks which copy of this helper is in charge
+});
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== 'GET') return;
+  if (/\.ics$/i.test(u.pathname)) return;   // a calendar file goes straight from the site to the phone, so the phone's own Add screen opens
   const own = u.origin === self.location.origin, font = FONTS.includes(u.hostname);
   if (!own && !font) return;
   const key = own ? u.origin + u.pathname : r.url;

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-21.0915.slow-flow-vinyasa-yoga-1-hr.eagle-s-nest-a@quepasa
+ atitlan.com
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T151500Z
+DTEND:20261221T161500Z
+SUMMARY:Slow Flow Vinyasa Yoga (1 hr)
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Mahana Cordonnier. Secret Garden - Upper. US$20. Book
+  on their page. Guests staying there join free.\nPrice: US$20\nHost: E
+ agle's Nest Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026
+ -12-21&session=147069827\nhttps://quepasaatitlan.com/e/2026-12-21.0915
+ .slow-flow-vinyasa-yoga-1-hr.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaa
+ titlan.com
+END:VEVENT
+END:VCALENDAR

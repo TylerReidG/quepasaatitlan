@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.0815.stretch-strength-yoga.gathering-gard@quepasaatitla
+ n.com
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T141500Z
+DTEND:20261225T153000Z
+SUMMARY:Stretch & Strength Yoga
+LOCATION:Gathering Garden\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Romano. At the Gathering Garden\, inside Unicorn Rebo
+ rn. Message KEFI on WhatsApp to reserve.\nPrice: Q100\nHost: KEFI Coll
+ ective\nhttps://www.unicornreborn.com/kefi\nhttps://quepasaatitlan.com
+ /e/2026-12-25.0815.stretch-strength-yoga.gathering-gard/\nFrom Qué Pas
+ a\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

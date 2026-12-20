@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28.1900.movie-night.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20261228T000000Z
+DTSTART:20261229T010000Z
+DTEND:20261229T020000Z
+SUMMARY:Movie Night
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:Weekly film and popcorn in the Shala. Free entry.\nPrice: 
+ Free\nHost: Eagle's Nest Atitlán\nhttps://eaglesnestatitlan.com/en/cla
+ sses?day=2026-12-28&session=144924284\nhttps://quepasaatitlan.com/e/20
+ 26-12-28.1900.movie-night.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatit
+ lan.com
+END:VEVENT
+END:VCALENDAR

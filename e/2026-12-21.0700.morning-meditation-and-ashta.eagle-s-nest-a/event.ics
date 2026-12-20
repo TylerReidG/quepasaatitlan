@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-21.0700.morning-meditation-and-ashta.eagle-s-nest-a@quepas
+ aatitlan.com
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T130000Z
+DTEND:20261221T150000Z
+SUMMARY:Morning Meditation and Ashtanga Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Vito Ayerdi. Main Platform. US$35. Book on their page
+ . Guests staying there join free.\nPrice: US$35\nHost: Eagle's Nest At
+ itlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12-21&session
+ =139082055\nhttps://quepasaatitlan.com/e/2026-12-21.0700.morning-medit
+ ation-and-ashta.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

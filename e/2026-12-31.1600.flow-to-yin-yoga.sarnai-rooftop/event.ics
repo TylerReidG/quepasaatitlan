@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.1600.flow-to-yin-yoga.sarnai-rooftop@quepasaatitlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T220000Z
+DTEND:20261231T233000Z
+SUMMARY:Flow to Yin Yoga
+LOCATION:Sarnai Rooftop Yoga Shala\, San Marcos La Laguna\, Sololá\, G
+ uatemala
+DESCRIPTION:With Lau. Rooftop shala. Drop in\, no reservation needed.\
+ nPrice: Q100\nHost: Sarnai\nhttps://sarnai.co/yoga\nhttps://quepasaati
+ tlan.com/e/2026-12-31.1600.flow-to-yin-yoga.sarnai-rooftop/\nFrom Qué 
+ Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

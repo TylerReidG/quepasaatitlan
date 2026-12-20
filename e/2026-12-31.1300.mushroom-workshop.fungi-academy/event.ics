@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.1300.mushroom-workshop.fungi-academy@quepasaatitlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T190000Z
+DTEND:20261231T220000Z
+SUMMARY:Mushroom Workshop
+LOCATION:Fungi Academy\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Weekly Thursday lecture and tour about growing mushrooms. 
+ Private sessions are also available.\nPrice: Q200\nHost: Fungi Academy
+ \nhttps://fungiacademy.com\nhttps://quepasaatitlan.com/e/2026-12-31.13
+ 00.mushroom-workshop.fungi-academy/\nFrom Qué Pasa\, quepasaatitlan.co
+ m
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20.1200.sunday-community-kirtan.karuna-atitlan@quepasaatit
+ lan.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T180000Z
+DTEND:20261220T190000Z
+SUMMARY:Sunday Community Kirtan
+LOCATION:Karuna Atitlán\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Weekly gathering of devotional singing with cacao\, overlo
+ oking the lake.\nHost: Karuna Atitlán\nhttps://www.karunaatitlan.com/o
+ fferings/community-kirtan\nhttps://quepasaatitlan.com/e/2026-12-20.120
+ 0.sunday-community-kirtan.karuna-atitlan/\nFrom Qué Pasa\, quepasaatit
+ lan.com
+END:VEVENT
+END:VCALENDAR

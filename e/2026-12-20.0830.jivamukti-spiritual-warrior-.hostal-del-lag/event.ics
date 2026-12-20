@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20.0830.jivamukti-spiritual-warrior-.hostal-del-lag@quepas
+ aatitlan.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T143000Z
+DTEND:20261220T153000Z
+SUMMARY:Jivamukti: Spiritual Warrior Yoga
+LOCATION:Hostal Del Lago\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Lu. On Del Lago's lakefront yoga platform. Cash only.
+ \nPrice: Q80\nHost: Hostal Del Lago\nhttps://www.instagram.com/dellago
+ atitlan/p/DhDpR0wB4MP/\nhttps://quepasaatitlan.com/e/2026-12-20.0830.j
+ ivamukti-spiritual-warrior-.hostal-del-lag/\nFrom Qué Pasa\, quepasaat
+ itlan.com
+END:VEVENT
+END:VCALENDAR

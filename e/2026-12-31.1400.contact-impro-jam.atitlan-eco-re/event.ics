@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.1400.contact-impro-jam.atitlan-eco-re@quepasaatitlan.co
+ m
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T200000Z
+DTEND:20261231T221500Z
+SUMMARY:Contact Impro Jam
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:From their weekly schedule on Instagram.\nPrice: Q30\nHost
+ : Atitlan Eco Retreat\nhttps://www.instagram.com/atitlanecoretreat/\nh
+ ttps://quepasaatitlan.com/e/2026-12-31.1400.contact-impro-jam.atitlan-
+ eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

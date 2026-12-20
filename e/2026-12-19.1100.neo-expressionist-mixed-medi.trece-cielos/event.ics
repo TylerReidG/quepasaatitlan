@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19.1100.neo-expressionist-mixed-medi.trece-cielos@quepasaa
+ titlan.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T220000Z
+SUMMARY:Neo-expressionist Mixed Media Painting
+LOCATION:Trece Cielos\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:With Xibalba Art Studio. Come by during these hours. Ask t
+ here for the price.\nHost: Trece Cielos\nhttps://www.instagram.com/tre
+ cecielos.atitlan/p/DhHR21gBVUw/\nhttps://quepasaatitlan.com/e/2026-12-
+ 19.1100.neo-expressionist-mixed-medi.trece-cielos/\nFrom Qué Pasa\, qu
+ epasaatitlan.com
+END:VEVENT
+END:VCALENDAR

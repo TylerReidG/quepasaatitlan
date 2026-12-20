@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-22.0815.sivananda-yoga.gathering-gard@quepasaatitlan.com
+DTSTAMP:20261222T000000Z
+DTSTART:20261222T141500Z
+DTEND:20261222T154500Z
+SUMMARY:Sivananda Yoga
+LOCATION:Gathering Garden\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Romano. At the Gathering Garden\, inside Unicorn Rebo
+ rn. Message KEFI on WhatsApp to reserve.\nPrice: Q100\nHost: KEFI Coll
+ ective\nhttps://www.unicornreborn.com/kefi\nhttps://quepasaatitlan.com
+ /e/2026-12-22.0815.sivananda-yoga.gathering-gard/\nFrom Qué Pasa\, que
+ pasaatitlan.com
+END:VEVENT
+END:VCALENDAR

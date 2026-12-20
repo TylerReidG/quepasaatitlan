@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24.1630.acro-yoga.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20261224T000000Z
+DTSTART:20261224T223000Z
+DTEND:20261225T000000Z
+SUMMARY:Acro Yoga
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:From their weekly schedule on Instagram.\nHost: Atitlan Ec
+ o Retreat\nhttps://www.instagram.com/atitlanecoretreat/\nhttps://quepa
+ saatitlan.com/e/2026-12-24.1630.acro-yoga.atitlan-eco-re/\nFrom Qué Pa
+ sa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

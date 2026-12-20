@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.0830.qi-gong-five-elements-practi.eden-holistic-@quepas
+ aatitlan.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T143000Z
+DTEND:20270101T153000Z
+SUMMARY:Qi Gong Five Elements Practice
+LOCATION:Eden Holistic Retreat\, San Marcos La Laguna\, Sololá\, Guate
+ mala
+DESCRIPTION:With Samuel. Weekly Friday group class using the Eight Bro
+ cades\; beginners welcome.\nHost: Eden Holistic Retreat\nhttps://quepa
+ saatitlan.com/e/2027-01-01.0830.qi-gong-five-elements-practi.eden-holi
+ stic-/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

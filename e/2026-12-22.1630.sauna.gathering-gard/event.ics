@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-22.1630.sauna.gathering-gard@quepasaatitlan.com
+DTSTAMP:20261222T000000Z
+DTSTART:20261222T223000Z
+DTEND:20261223T003000Z
+SUMMARY:Sauna
+LOCATION:Gathering Garden\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Unicorn Experiences. At the Gathering Garden\, inside
+  Unicorn Reborn. Message KEFI on WhatsApp to reserve.\nPrice: Q130\nHo
+ st: KEFI Collective\nhttps://www.unicornreborn.com/kefi\nhttps://quepa
+ saatitlan.com/e/2026-12-22.1630.sauna.gathering-gard/\nFrom Qué Pasa\,
+  quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

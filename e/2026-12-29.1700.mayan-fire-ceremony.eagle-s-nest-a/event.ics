@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-29.1700.mayan-fire-ceremony.eagle-s-nest-a@quepasaatitlan.
+ com
+DTSTAMP:20261229T000000Z
+DTSTART:20261229T230000Z
+DTEND:20261230T000000Z
+SUMMARY:Mayan Fire Ceremony
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:Weekly traditional ceremony around the sacred fire. US$39 
+ for visitors\, included for staying guests.\nPrice: US$39\nHost: Eagle
+ 's Nest Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12-
+ 29\nhttps://quepasaatitlan.com/e/2026-12-29.1700.mayan-fire-ceremony.e
+ agle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.1700.rebirth-nye-mini-festival.gathering-gard@quepasaat
+ itlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T230000Z
+DTEND:20270101T030000Z
+SUMMARY:Rebirth NYE Mini Festival
+LOCATION:Gathering Garden\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Workshops\, cacao\, fire\, DJs\, and performances.\nhttps:
+ //quepasaatitlan.com/e/2026-12-31.1700.rebirth-nye-mini-festival.gathe
+ ring-gard/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

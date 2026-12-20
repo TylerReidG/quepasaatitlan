@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16.day.realisation-silent-meditatio.casa-floresta@quepasaa
+ titlan.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Realisation Silent Meditation Retreat
+LOCATION:Casa Floresta\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Silent meditation retreat running Jan 16–21\, 2027.\nHost:
+  Jayaji\nhttps://www.forestpath.co/realisation-retreat\nhttps://quepas
+ aatitlan.com/e/2027-01-16.day.realisation-silent-meditatio.casa-flores
+ ta/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

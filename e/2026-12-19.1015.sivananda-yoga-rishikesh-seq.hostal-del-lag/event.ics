@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19.1015.sivananda-yoga-rishikesh-seq.hostal-del-lag@quepas
+ aatitlan.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T161500Z
+DTEND:20261219T171500Z
+SUMMARY:Sivananda Yoga (Rishikesh Sequence)
+LOCATION:Hostal Del Lago\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Romano. On Del Lago's lakefront yoga platform. Cash o
+ nly.\nPrice: Q80\nHost: Hostal Del Lago\nhttps://www.instagram.com/del
+ lagoatitlan/p/DhDpR0wB4MP/\nhttps://quepasaatitlan.com/e/2026-12-19.10
+ 15.sivananda-yoga-rishikesh-seq.hostal-del-lag/\nFrom Qué Pasa\, quepa
+ saatitlan.com
+END:VEVENT
+END:VCALENDAR

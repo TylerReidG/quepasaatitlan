@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-27.0700.morning-meditation-vinyasa-y.eagle-s-nest-a@quepas
+ aatitlan.com
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T130000Z
+DTEND:20261227T150000Z
+SUMMARY:Morning Meditation + Vinyasa Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Clara Martinez. Main Platform. US$35. Book on their p
+ age. Guests staying there join free.\nPrice: US$35\nHost: Eagle's Nest
+  Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12-27&sess
+ ion=144570724\nhttps://quepasaatitlan.com/e/2026-12-27.0700.morning-me
+ ditation-vinyasa-y.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

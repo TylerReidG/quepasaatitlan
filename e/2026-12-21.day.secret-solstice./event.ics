@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-21.day.secret-solstice.@quepasaatitlan.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Secret Solstice
+LOCATION:Sololá\, Guatemala
+DESCRIPTION:Solstice gathering\; DM host for location.\nhttps://quepas
+ aatitlan.com/e/2026-12-21.day.secret-solstice./\nFrom Qué Pasa\, quepa
+ saatitlan.com
+END:VEVENT
+END:VCALENDAR

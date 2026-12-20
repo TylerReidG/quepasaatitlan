@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.1400.travel-astrology-workshop.hostal-del-lag@quepasaat
+ itlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T200000Z
+DTEND:20261231T210000Z
+SUMMARY:Travel Astrology Workshop
+LOCATION:Hostal Del Lago\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Victoria. On Del Lago's lakefront yoga platform. Cash
+  only.\nPrice: Q200\nHost: Hostal Del Lago\nhttps://www.instagram.com/
+ dellagoatitlan/p/DhDpR0wB4MP/\nhttps://quepasaatitlan.com/e/2026-12-31
+ .1400.travel-astrology-workshop.hostal-del-lag/\nFrom Qué Pasa\, quepa
+ saatitlan.com
+END:VEVENT
+END:VCALENDAR

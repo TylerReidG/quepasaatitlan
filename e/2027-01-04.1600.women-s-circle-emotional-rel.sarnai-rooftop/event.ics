@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-04.1600.women-s-circle-emotional-rel.sarnai-rooftop@quepas
+ aatitlan.com
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T220000Z
+DTEND:20270104T233000Z
+SUMMARY:Women's Circle: Emotional Release
+LOCATION:Sarnai Rooftop Yoga Shala\, San Marcos La Laguna\, Sololá\, G
+ uatemala
+DESCRIPTION:Weekly workshop on the rooftop.\nPrice: Q200\nHost: Sarnai
+ \nhttps://sarnai.co/yoga\nhttps://quepasaatitlan.com/e/2027-01-04.1600
+ .women-s-circle-emotional-rel.sarnai-rooftop/\nFrom Qué Pasa\, quepasa
+ atitlan.com
+END:VEVENT
+END:VCALENDAR
