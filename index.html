@@ -126,6 +126,7 @@ main{flex:1;position:relative;overflow:hidden}
 .ev img.th{position:absolute;right:5px;top:5px;width:var(--th);height:var(--th);flex:none;margin:0;border-radius:7px}
 .ev.past{background:color-mix(in srgb,var(--c) 50%,var(--bg));color:color-mix(in srgb,#fff 50%,var(--bg))}
 .ev.past img{opacity:.5}
+.body .ev.front{z-index:6;box-shadow:0 0 0 1.5px var(--bg),0 6px 18px rgb(0 0 0/.4)}
 .ev.cx{background:color-mix(in srgb,var(--c) 38%,var(--bg));color:color-mix(in srgb,#fff 62%,var(--bg))}
 .ev.cx b{text-decoration:line-through}
 .body .ev{box-shadow:0 0 0 1.5px var(--bg)}
@@ -516,6 +517,7 @@ const mnum=n=>{const bars=Math.floor(n/5),dots=n%5;let g='';for(let i=0;i<bars;i
 const H0=6,N0=-3,N1=45,GUT=40,DAYS=[];let PX=72,BASE=72;
 for(let i=N0;i<=N1;i++)DAYS.push(addD(T0,i));
 const cal=$('#cal'),strip=$('#strip'),sheet=$('#sheet'),zoom=$('#zoom');
+let ST={},FRONT=null;
 let REAL=[],STATE='loading',OCC={},cw=320,shown=-1,bucket=3;
 /* Regular classes (a host's weekly schedule). They fill the Hosts page, and join the calendar only when a type filter is on, so the open calendar stays for events. */
 let SCHED={hosts:{},classes:[]},HO=[],HOCC={};
@@ -606,7 +608,9 @@ function dayHtml(l){
       let sp=1;while(e.ln+sp<n&&!cols[e.ln+sp].some(x=>x.a<e.vb&&x.vb>e.a))sp++;
       const top=pos(e.a)+1,h=Math.max(MINH-2,pos(e.vb)-top-1),ind=Math.min(e.dp,3)*7,cv=e.cov!==undefined,
         vh=cv?Math.max(TTL,Math.min(h,pos(e.cov)-top-1)):h;
-      out+=bub(e,`top:${top}px;height:${h}px;left:calc(${w*e.ln}% + ${2+ind}px);width:calc(${w*sp}% - ${4+ind}px)`,vh,n===1,cw*sp/n-4-ind,cv)});
+      const st=`top:${top}px;height:${h}px;left:calc(${w*e.ln}% + ${2+ind}px);width:calc(${w*sp}% - ${4+ind}px)`;
+      ST[e.oid]={st:st,top:top,h:h,one:n===1,w:cw*sp/n-4-ind};
+      out+=bub(e,st,vh,n===1,cw*sp/n-4-ind,cv)});
   });
   return out;
 }
@@ -618,7 +622,7 @@ function renderCal(){
      enough for a title, a time and a place in a one-hour class. The same hour stays at the top of the screen. */
   const want=F.types.length||F.all||F.fav||F.now?72:BASE,hrsTop=cal.scrollTop/PX;
   if(want!==PX){PX=want;document.documentElement.style.setProperty('--px',PX+'px')}
-  const st=hrsTop*PX;OCC={};
+  const st=hrsTop*PX;OCC={};ST={};FRONT=null;
   let hrs='';for(let h=H0+1;h<24;h++)hrs+=`<span style="top:${(h-H0)*PX}px">${h%12||12}${h<12?'am':'pm'}</span>`;
   const nt=(NOWM-H0*60)/60*PX,cols=[];ADS=[];
   DAYS.forEach((d,i)=>{
@@ -685,7 +689,27 @@ cal.addEventListener('touchstart',e=>{const t=e.touches[0];sw=e.touches.length==
 cal.addEventListener('touchend',e=>{if(!sw)return;const sw0=sw,t=e.changedTouches[0],dx=t.clientX-sw.x,dy=t.clientY-sw.y;sw=null;const moved=Math.abs(cal.scrollTop-sw0.top),quick=Date.now()-sw0.at<700;if(quick&&moved<8&&Math.abs(dx)>70&&Math.abs(dx)>3*Math.abs(dy))goDay(idx()+(dx<0?1:-1))},{passive:true});
 cal.addEventListener('touchcancel',()=>{sw=null},{passive:true});
 cal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();goDay(idx()+1)}if(e.key==='ArrowLeft'){e.preventDefault();goDay(idx()-1)}});
-cal.addEventListener('click',e=>{const b=e.target.closest('.ev');if(b)openSheet(b.dataset.o)});
+/* A card that lies partly under another comes to the front on the first tap, shown in full; a second tap opens it.
+   A card that the front card now covers at the top moves its words down into the part that still shows. A tap anywhere else puts the cards back. */
+function bringFront(b){
+  const e=OCC[b.dataset.o],s=ST[b.dataset.o];if(!e||!s)return false;
+  const body=b.parentElement,fr=b.getBoundingClientRect(),bottom=s.top+s.h,find=o=>body.querySelector('.ev[data-o="'+o+'"]');
+  b.outerHTML=bub(e,s.st,s.h,s.one,s.w,false);const nb=find(e.oid);if(!nb)return false;nb.classList.add('front');FRONT=e.oid;
+  [...body.querySelectorAll('.ev')].forEach(y=>{
+    const ey=OCC[y.dataset.o],sy=ST[y.dataset.o];if(y===nb||!ey||!sy||!(sy.top>s.top&&sy.top<bottom))return;
+    const yr=y.getBoundingClientRect();if(yr.right<=fr.left+2||yr.left>=fr.right-2)return;
+    const hid=bottom-sy.top+2,end=ey.cov!==undefined?Math.min(sy.top+sy.h,pos(ey.cov)):sy.top+sy.h,room=end-sy.top-hid;
+    if(room<20)return;
+    y.outerHTML=bub(ey,sy.st+';padding-top:'+Math.round(hid+3)+'px',room,sy.one,sy.w,false)});
+  return true;
+}
+cal.addEventListener('click',e=>{
+  let b=e.target.closest('.ev');
+  if(!b){if(FRONT)renderCal();return}
+  const oid=b.dataset.o;
+  if(b.classList.contains('front')){openSheet(oid);return}
+  if(FRONT){renderCal();b=cal.querySelector('.ev[data-o="'+oid+'"]');if(!b)return}
+  if(!(b.classList.contains('cv')&&bringFront(b)))openSheet(oid)});
 
 const toastEl=document.createElement('div');toastEl.className='toast';toastEl.hidden=true;toastEl.setAttribute('role','status');document.body.appendChild(toastEl);let toastT=0;
 const toast=m=>{toastEl.textContent=m;toastEl.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{toastEl.hidden=true},3500)};

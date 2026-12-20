@@ -50,6 +50,8 @@ with sync_playwright() as pw:
           return {pill:pill?pill.textContent:'',i:i,left:Math.round(c.scrollLeft),top:Math.round(c.scrollTop),inView:!!r&&Math.abs(r.left-cr.left-40)<3,
                   head:d?d.querySelector('.hd').textContent:''}})()""")
 
+    # Tap the first event of a day. A card that lies partly under another comes to the front first, so it gets a second tap.
+    TAP = "(i)=>{const d=document.querySelectorAll('.day')[i];d.querySelector('.body .ev').click();const f=d.querySelector('.body .ev.front');if(f&&document.querySelector('#sheet').hidden)f.click()}"
     today = datetime.datetime.now(zoneinfo.ZoneInfo('America/Guatemala'))
     p.goto(URL, wait_until='networkidle')
     p.wait_for_timeout(1200)
@@ -110,7 +112,7 @@ with sync_playwright() as pw:
     if target is not None:
         p.evaluate("(i)=>{const e=document.querySelectorAll('.day')[i].querySelector('.body .ev');document.querySelector('#cal').scrollTop=Math.max(0,e.offsetTop-40)}", target)
         p.wait_for_timeout(200)
-        p.evaluate("(i)=>document.querySelectorAll('.day')[i].querySelector('.body .ev').click()", target); p.wait_for_timeout(400)
+        p.evaluate(TAP, target); p.wait_for_timeout(400)
         open_ = p.evaluate("!document.querySelector('#sheet').hidden")
         text = p.locator('#sheet').inner_text() if open_ else ''
         check('tapping an event opens its details', open_ and len(text) > 20)
@@ -139,6 +141,13 @@ with sync_playwright() as pw:
           document.querySelectorAll('.day .body .ev').forEach(b=>{const a=+b.dataset.a,want=(Math.max(a,360)-360)/60*px+1;
             if(!(Math.abs(b.offsetTop-want)<=1.5))bad.push(b.textContent.slice(0,30))});return bad})()""")
         check('every event and class sits at its own start time', not off, off[:4])
+        cv = p.evaluate("(()=>{const b=document.querySelector('.day .body .ev.cv');if(!b)return '';b.click();return b.dataset.o})()"); p.wait_for_timeout(300)
+        if cv:
+            st1 = p.evaluate("o=>{const b=document.querySelector('.day .body .ev[data-o=\"'+o+'\"]');return [b.classList.contains('front'),document.querySelector('#sheet').hidden]}", cv)
+            check('a card partly under another comes to the front on the first tap', st1 == [True, True], st1)
+            p.evaluate("o=>document.querySelector('.day .body .ev[data-o=\"'+o+'\"]').click()", cv); p.wait_for_timeout(400)
+            check('and opens on the second tap', p.evaluate("!document.querySelector('#sheet').hidden"))
+            p.locator('#shx').click(); p.wait_for_timeout(300)
         p.locator('#chips .chip.all').click(); p.wait_for_timeout(300)
         check('Events returns to events only', p.evaluate("document.querySelectorAll('.day .body .ev, .day .ad .ev').length") == n_ev)
     else:
@@ -203,7 +212,7 @@ with sync_playwright() as pw:
     p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(400)
     if target is not None:
         p.locator('#strip .dp').nth(target).click(); p.wait_for_timeout(500)
-        p.evaluate("(i)=>document.querySelectorAll('.day')[i].querySelector('.body .ev').click()", target); p.wait_for_timeout(400)
+        p.evaluate(TAP, target); p.wait_for_timeout(400)
         p.locator('#want').click(); p.wait_for_timeout(300)
         check('an event can be added to My list', p.locator('#want[aria-pressed=true]').count() == 1)
         p.locator('#shx').click(); p.wait_for_timeout(300)
@@ -237,7 +246,7 @@ with sync_playwright() as pw:
     p.locator('#chips .chip.all').click(); p.locator('#today').click(); p.wait_for_timeout(400)
     if target is not None:
         p.locator('#strip .dp').nth(target).click(); p.wait_for_timeout(500)
-        p.evaluate("(i)=>document.querySelectorAll('.day')[i].querySelector('.body .ev').click()", target); p.wait_for_timeout(400)
+        p.evaluate(TAP, target); p.wait_for_timeout(400)
         title = p.locator('#sheet h2').inner_text()
         wa = p.locator('#sheet #swa').get_attribute('href') or ''
         from urllib.parse import unquote
