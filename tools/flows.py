@@ -178,7 +178,8 @@ with sync_playwright() as pw:
     p.locator('nav.tabs a[data-v=submit]').click(); p.wait_for_timeout(400)
     check('Add event page explains how to list an event', p.locator('#submit .steps').is_visible() and not p.locator('#f-date').is_visible())
     p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(400)
-    s = state(); check('back on the calendar, still on today', s['i'] == s0['i'] and s['inView'], s)
+    p.locator('#today').click(); p.wait_for_timeout(600)
+    s = state(); check('back on the calendar, Today returns to today', s['i'] == s0['i'] and s['inView'], s)
 
     # 10. Add-to-home-screen invitation after two minutes of use
     p.evaluate("localStorage.setItem('qp-use','200');localStorage.removeItem('qp-a2')")
