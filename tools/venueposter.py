@@ -155,7 +155,7 @@ CSS = """
 body{width:816px;height:1056px;font-family:Figtree,system-ui,sans-serif;color:#2a2520;background:#f6f1e7;position:relative;overflow:hidden}
 .top{position:relative;height:var(--th);background:var(--deep);color:#fff;overflow:hidden}
 .top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.top:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,26,22,.10) 0,rgba(30,26,22,.04) 34%,rgba(30,26,22,.80) 100%)}
+.top:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,26,22,.10) 0,rgba(30,26,22,.03) 32%,color-mix(in srgb,var(--deep) 90%,transparent) 100%)}
 .top.short:after{background:linear-gradient(180deg,rgba(30,26,22,.45) 0,rgba(30,26,22,.85) 100%)}
 .top.plain:after{background:none}
 .arc{position:absolute;right:-120px;top:-150px;width:520px;height:520px;border-radius:50%;border:60px solid color-mix(in srgb,var(--acc) 70%,transparent);opacity:.55}
@@ -276,10 +276,11 @@ GCSS = """
 .gf b{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:24px}
 """
 CHIP = {'yoga': '#7f8a44', 'dance': '#b8643a', 'music': '#a67a58', 'food': '#c0912f', 'cultural': '#4b7d84', 'healing': '#4f7a56', 'workshop': '#8a6a3a', 'performance': '#9a5a3a'}
+ALSO = {'KEFI Collective': ('Gathering Garden', 'Home of KEFI Collective: yoga, acro, aerials, martial arts and ice baths')}  # same place, second name
 KIND = {'yoga': 'Yoga', 'dance': 'Dance', 'music': 'Music', 'food': 'Food', 'cultural': 'Community', 'healing': 'Healing', 'workshop': 'Workshops', 'performance': 'Shows'}
 
 
-def generic(host, h, hosts, photos, folder, qrjs, site):
+def generic(host, h, hosts, photos, folder, qrjs, site, title=None, tagline=None):
     """A poster with no dates or times: the name, a photo, what kind of things happen there, and a large QR code."""
     esc = html.escape
     ph = [p for p in (photos.get(host) or []) if os.path.exists(os.path.join(folder, p))]
@@ -290,8 +291,9 @@ def generic(host, h, hosts, photos, folder, qrjs, site):
             count[i['type']] = count.get(i['type'], 0) + 1
     kinds = [k for k, _ in sorted(count.items(), key=lambda x: -x[1])][:4]
     about = str((hosts.get(host) or {}).get('about') or '')
-    tag = about.split('. ')[0].rstrip('.')[:110] if about else ''
-    fs = 86 if len(host) <= 14 else 72 if len(host) <= 20 else 60
+    tag = tagline or (about.split('. ')[0].rstrip('.')[:110] if about else '')
+    shown = title or host
+    fs = 86 if len(shown) <= 14 else 72 if len(shown) <= 20 else 60
     th = 400 if ph else 330
     link = SITE + '?ref=qr-venue#h=' + slug(host)
     dom = re.sub(r'^https?://(www\.)?', '', site).split('/')[0] if site else ''
@@ -300,7 +302,7 @@ def generic(host, h, hosts, photos, folder, qrjs, site):
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Marcellus&display=swap" rel="stylesheet">
 <style>{CSS}{GCSS}</style></head><body class="g" style="--acc:{acc};--deep:{deep};--th:{th}px;--fs:{fs}px;--qs:{250 if kinds else 280}px">
 <div class="top{'' if ph else ' plain'}">{f'<img src="file://{os.path.join(folder, ph[0])}" alt="">' if ph else '<div class="arc"></div><div class="arc b"></div>'}
-{f'<div class="site">{esc(dom)}</div>' if dom else ''}<div class="name"><h1>{esc(host)}</h1>{f'<p>{esc(tag)}</p>' if tag else ''}</div></div><div class="bar"></div>
+{f'<div class="site">{esc(dom)}</div>' if dom else ''}<div class="name"><h1>{esc(shown)}</h1>{f'<p>{esc(tag)}</p>' if tag else ''}</div></div><div class="bar"></div>
 <div class="gm"><h2>What is on today?</h2><p class="es">¿Qué hay hoy?</p><div class="gq" id="qr"></div>
 {('<div class="kinds">' + ''.join(f'<span style="--c:{CHIP[k]}">{KIND[k]}</span>' for k in kinds) + '</div>') if kinds else ''}
 <p class="how">Scan the code with your phone camera to see our classes and events, always up to date.<br><i>Escanea el código para ver nuestras clases y eventos, siempre al día.</i></p></div>
@@ -338,16 +340,19 @@ def main():
     made, index = 0, {}
     with sync_playwright() as pw:
         b = pw.chromium.launch(executable_path=found[-1] if found else None, proxy={'server': px} if px else None)
-        c = b.new_context(viewport={'width': 816, 'height': 1056}, device_scale_factor=2, ignore_https_errors=True)
+        c = b.new_context(viewport={'width': 816, 'height': 1056}, device_scale_factor=3, ignore_https_errors=True)
         p = c.new_page()
-        for host in sorted(items, key=lambda h: -count(items[h])):
+        todo = [(h, None) for h in sorted(items, key=lambda h: -count(items[h]))]
+        if not dated and not forsite:
+            todo += [(h, ALSO[h]) for h, _ in list(todo) if h in ALSO]
+        for host, other in todo:
             if (only and host != only) or (not only and count(items[host]) < 2):
                 continue
-            name = slug(host) if forsite else 'Poster ' + re.sub(r'[^A-Za-z0-9 ]+', '', unicodedata.normalize('NFD', host).encode('ascii', 'ignore').decode()).strip()
+            name = slug(host) if forsite else 'Poster ' + re.sub(r'[^A-Za-z0-9 ]+', '', unicodedata.normalize('NFD', other[0] if other else host).encode('ascii', 'ignore').decode()).strip()
             hp = os.path.join(out, name + '.html')
             has_photo = bool(photos.get(host))
             if not dated:
-                doc, link = generic(host, items[host], hosts, photos, folder, qrjs, site_of(host))
+                doc, link = generic(host, items[host], hosts, photos, folder, qrjs, site_of(host), *(other or ()))
                 with open(hp, 'w', encoding='utf-8') as f:
                     f.write(doc)
                 p.goto('file://' + hp, wait_until='networkidle'); p.wait_for_timeout(500)
@@ -361,9 +366,14 @@ def main():
                 over = p.evaluate("(()=>{const m=document.querySelector('.mid').lastElementChild,f=document.querySelector('.foot');return Math.round(m.getBoundingClientRect().bottom+14-f.getBoundingClientRect().top)})()")
                 if over <= 0:
                     break
-            p.pdf(path=os.path.join(out, name + '.pdf'), width='8.5in', height='11in', print_background=True)
-            if not forsite:
-                p.screenshot(path=os.path.join(out, name + '.png'))
+            # The page is saved as one flat picture inside the PDF (288 dots per inch). Some phone PDF viewers draw a see-through
+            # gradient over a photo in the wrong colour (pink); a flat picture looks the same everywhere and prints sharp.
+            shot = os.path.join(out, name + '.png')
+            p.screenshot(path=shot)
+            flat = Image.open(shot).convert('RGB')
+            flat.save(os.path.join(out, name + '.pdf'), 'PDF', resolution=flat.width / 8.5, quality=92)
+            if forsite:
+                os.remove(shot)
             os.remove(hp)
             made += 1
             index[slug(host)] = {'name': host, 'from': days[0].isoformat()}
