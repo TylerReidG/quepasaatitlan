@@ -1,0 +1,114 @@
+{
+ "note": "Positions from OpenStreetMap (c) OpenStreetMap contributors. A venue that is not on OpenStreetMap has no pin.",
+ "pins": [
+  {
+   "name": "Eagle's Nest Atitlán",
+   "lat": 14.7264,
+   "lng": -91.263419
+  },
+  {
+   "name": "Hostal Del Lago",
+   "lat": 14.722977,
+   "lng": -91.25672
+  },
+  {
+   "name": "La Cambalacha",
+   "lat": 14.727169,
+   "lng": -91.259056
+  },
+  {
+   "name": "Las Pirámides del Ka",
+   "lat": 14.722653,
+   "lng": -91.258686
+  },
+  {
+   "name": "Eden Holistic Retreat & Event Center",
+   "lat": 14.721712,
+   "lng": -91.258332
+  },
+  {
+   "name": "ELOA Atitlán",
+   "lat": 14.724265,
+   "lng": -91.262095
+  },
+  {
+   "name": "La Sagrada",
+   "lat": 14.72325,
+   "lng": -91.258861
+  },
+  {
+   "name": "Casa Floresta (Sound Ceremony)",
+   "lat": 14.721916,
+   "lng": -91.249845,
+   "approx": true
+  },
+  {
+   "name": "El Dragón / Amo Atitlán",
+   "lat": 14.723818,
+   "lng": -91.257276
+  },
+  {
+   "name": "Eco Hotel La Paz",
+   "lat": 14.723359,
+   "lng": -91.259604
+  },
+  {
+   "name": "Hostel Fé San Marcos",
+   "lat": 14.721919,
+   "lng": -91.258849
+  },
+  {
+   "name": "Blind Lemon's",
+   "lat": 14.72472,
+   "lng": -91.260358
+  },
+  {
+   "name": "LavaLove Cacao",
+   "lat": 14.72336,
+   "lng": -91.25934
+  },
+  {
+   "name": "Fungi Academy",
+   "lat": 14.7272,
+   "lng": -91.263829
+  },
+  {
+   "name": "Trece Cielos",
+   "lat": 14.731709,
+   "lng": -91.24665
+  },
+  {
+   "name": "El Picnic",
+   "lat": 14.732645,
+   "lng": -91.238697
+  },
+  {
+   "name": "Lomas de Tzununá",
+   "lat": 14.729175,
+   "lng": -91.233772,
+   "approx": true
+  },
+  {
+   "name": "Mahadevi Ashram",
+   "lat": 14.735973,
+   "lng": -91.248297
+  },
+  {
+   "name": "Bambu Guest House",
+   "lat": 14.735079,
+   "lng": -91.248143
+  }
+ ],
+ "docks": [
+  {
+   "name": "San Marcos",
+   "lat": 14.721393,
+   "lng": -91.258048
+  },
+  {
+   "name": "Tzununá",
+   "lat": 14.72831,
+   "lng": -91.243224
+  }
+ ]
+}

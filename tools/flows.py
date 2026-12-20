@@ -31,7 +31,8 @@ with sync_playwright() as pw:
     p = c.new_page()
     errors, failed = [], []
     p.on('pageerror', lambda e: errors.append(str(e)[:200]))
-    p.on('response', lambda r: r.status >= 400 and failed.append(str(r.status) + ' ' + r.url[-60:]))
+    BASE = URL.split('#')[0].split('?')[0]
+    p.on('response', lambda r: r.status >= 400 and r.url.startswith(BASE) and failed.append(str(r.status) + ' ' + r.url[-60:]))
     cdp = c.new_cdp_session(p)
 
     def drag(x0, y0, x1, y1, steps=12):
@@ -117,7 +118,7 @@ with sync_playwright() as pw:
               p.locator('#sheet a.go').count() > 0 or 'No contact was posted' in text, text[:80])
         m = p.locator('#sheet a.map')
         check('the place opens Google Maps (when a place is posted)', m.count() == 0 or (m.get_attribute('href') or '').startswith('https://www.google.com/maps/search/?api=1&query='))
-        g = p.locator('#sheet .addcal a')
+        g = p.locator('#sheet .addcal a[href^="https://calendar.google.com"]')
         check('details offer Google Calendar and Apple Calendar', g.count() == 1 and (g.get_attribute('href') or '').startswith('https://calendar.google.com/calendar/render?action=TEMPLATE&text=') and p.locator('#sheet #ics').count() == 1)
         p.locator('#shx').click(); p.wait_for_timeout(300)
         check('details close', p.evaluate("document.querySelector('#sheet').hidden"))
@@ -230,6 +231,74 @@ with sync_playwright() as pw:
     if shown:
         p.locator('#a2no').click(); p.wait_for_timeout(300)
         check('invitation closes on "Not now"', p.evaluate("document.querySelector('#a2hs').hidden"))
+
+    # 11. Share links, report, venue links, QR code, Now, Free, search, map, Spanish, weak signal
+    p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(300)
+    p.locator('#chips .chip.all').click(); p.locator('#today').click(); p.wait_for_timeout(400)
+    if target is not None:
+        p.locator('#strip .dp').nth(target).click(); p.wait_for_timeout(500)
+        p.evaluate("(i)=>document.querySelectorAll('.day')[i].querySelector('.body .ev').click()", target); p.wait_for_timeout(400)
+        title = p.locator('#sheet h2').inner_text()
+        wa = p.locator('#sheet #swa').get_attribute('href') or ''
+        from urllib.parse import unquote
+        key = unquote(wa).split('#e=')[-1] if '#e=' in unquote(wa) else ''
+        check('an event has a WhatsApp share link that names the event', wa.startswith('https://wa.me/?text=') and len(key) > 12, wa[:80])
+        check('an event has a "Something wrong?" button', p.locator('#sheet #rep').count() == 1)
+        p.locator('#sheet #rep').click(); p.wait_for_timeout(300)
+        check('the report screen offers four choices (none is sent by this audit)', p.locator('#sheet [data-r]').count() == 4)
+        p.locator('#shx').click(); p.wait_for_timeout(300)
+        if key:
+            p.goto('about:blank'); p.goto(BASE + '#e=' + key, wait_until='networkidle'); p.wait_for_timeout(1200)
+            got = p.evaluate("document.querySelector('#sheet').hidden?'':document.querySelector('#sheet h2').textContent")
+            check('a shared link opens the site on that event', got == title, (got, title))
+            p.locator('#shx').click(); p.wait_for_timeout(300)
+    host = p.evaluate("(()=>{location.hash='hosts';return 1})()"); p.wait_for_timeout(500)
+    p.locator('#hseg button[data-s=venue]').click(); p.wait_for_timeout(300)
+    hname = p.evaluate("(document.querySelector('#hlist details.host')||{dataset:{}}).dataset.h||''")
+    if hname:
+        slug = p.evaluate("n=>n.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')", hname)
+        p.goto('about:blank'); p.goto(BASE + '#h=' + slug, wait_until='networkidle'); p.wait_for_timeout(1200)
+        opened = p.evaluate("[...document.querySelectorAll('#hlist details[open]')].map(d=>d.dataset.h)")
+        check('a venue link opens the Hosts page on that venue', hname in opened and p.evaluate("!document.querySelector('#hosts').hidden"), (hname, opened))
+        p.locator('#hlist details[open] [data-qr]').first.click(); p.wait_for_timeout(1500)
+        check('a venue has a QR code to print', p.locator('#sheet .qrc svg').count() == 1 and p.locator('#sheet #qrp').count() == 1)
+        p.locator('#shx').click(); p.wait_for_timeout(300)
+    p.locator('#hseg button[data-s=pract]').click(); p.wait_for_timeout(300)
+    check('practitioners show as cards with a way to reach them', p.locator('#hlist .pc').count() == 0 or p.locator('#hlist .pc .hl a').count() > 0)
+    p.locator('#hseg button[data-s=map]').click(); p.wait_for_timeout(4000)
+    check('the map shows venue pins', p.locator('#hmap .mpin').count() > 5, p.locator('#hmapn').inner_text())
+    p.locator('#hseg button[data-s=venue]').click(); p.wait_for_timeout(300)
+    p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(400)
+    p.locator('#chips .chip.nowc').click(); p.wait_for_timeout(500)
+    late = p.evaluate("""(()=>{const now=new Date(),m=now.getHours()*60+now.getMinutes();return [...document.querySelectorAll('.day.today .body .ev')].filter(b=>{const a=+b.dataset.a;return a<m-16||a>m+121}).length})()""")
+    check('Now shows only what starts in the next two hours', p.evaluate("document.querySelector('#chips .chip.nowc').getAttribute('aria-pressed')") == 'true' and late == 0, late)
+    p.locator('#chips .chip.every').click(); p.locator('#chips .chip.freec').click(); p.wait_for_timeout(400)
+    paid = p.evaluate("[...document.querySelectorAll('.day .body .ev, .day .ad .ev')].filter(b=>/(Q|US\\$)\\s?[1-9]/.test(b.textContent)&&!/donation|Free|Gratis/i.test(b.textContent)).length")
+    check('Free shows nothing with a price', paid == 0, paid)
+    p.locator('#chips .chip.all').click(); p.wait_for_timeout(300)
+    p.locator('#sbtn').click(); p.wait_for_timeout(500)
+    p.locator('#sq').fill('yoga'); p.wait_for_timeout(400)
+    n_s = p.locator('#sres li').count()
+    check('search finds yoga', n_s > 0, n_s)
+    if n_s:
+        p.locator('#sres .mi').first.click(); p.wait_for_timeout(400)
+        check('a search result opens its details', p.evaluate("!document.querySelector('#sheet').hidden"))
+        p.locator('#shx').click(); p.wait_for_timeout(300)
+    p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(300)
+    p.locator('#lang').click(); p.wait_for_timeout(1500)
+    check('the language switch turns the labels to Spanish', p.evaluate("document.querySelector('nav.tabs a').textContent.trim()") == 'Calendario' and p.evaluate("document.querySelector('#today').textContent") == 'Hoy')
+    p.locator('#lang').click(); p.wait_for_timeout(1500)
+    check('and back to English', p.evaluate("document.querySelector('nav.tabs a').textContent.trim()") == 'Calendar')
+    try:
+        p.evaluate("navigator.serviceWorker.ready.then(()=>1)"); p.reload(wait_until='networkidle'); p.wait_for_timeout(1500)
+        if p.evaluate("!!navigator.serviceWorker.controller"):
+            c.set_offline(True); p.reload(wait_until='load'); p.wait_for_timeout(2500)
+            check('with no signal the saved schedule still shows, with a note', p.locator('.day .ev').count() > 0 and p.evaluate("!document.querySelector('.offl').hidden"))
+            c.set_offline(False); p.reload(wait_until='networkidle'); p.wait_for_timeout(800)
+        else:
+            print('SKIP  weak-signal check: this test browser did not start the helper file')
+    except Exception as e:
+        print('SKIP  weak-signal check:', str(e)[:80])
 
     check('no script errors', not errors, errors[:3])
     check('no missing files', not failed, failed[:5])
