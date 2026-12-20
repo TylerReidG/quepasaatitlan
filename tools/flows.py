@@ -277,6 +277,17 @@ with sync_playwright() as pw:
         p.locator('#hlist details[open] [data-qr]').first.click(); p.wait_for_timeout(1500)
         check('a venue has a QR code to print', p.locator('#sheet .qrc svg').count() == 1 and p.locator('#sheet #qrp').count() == 1)
         p.locator('#shx').click(); p.wait_for_timeout(300)
+        # "Is this yours? Update it": the form opens. This audit never sends it.
+        p.evaluate("document.querySelector('#hlist details[open] [data-own]').click()"); p.wait_for_timeout(400)
+        check('a venue page offers "Is this yours? Update it" (nothing is sent by this audit)', p.locator('#hf #hfu #hu-note').count() == 1)
+        p.evaluate("document.querySelector('#hfx')&&document.querySelector('#hfx').click()"); p.wait_for_timeout(300)
+    # Venue pictures: a venue that has pictures shows them, and they load
+    pk = p.evaluate("fetch('photos.json',{cache:'no-store'}).then(r=>r.json()).then(j=>Object.keys(j).filter(k=>Array.isArray(j[k])&&j[k].length)).catch(()=>[])")
+    shown = [n for n in pk if p.evaluate("n=>[...document.querySelectorAll('#hlist details.host')].some(d=>d.dataset.h===n)", n)]
+    if shown:
+        p.evaluate("n=>{const d=[...document.querySelectorAll('#hlist details.host')].find(d=>d.dataset.h===n);d.open=true;d.scrollIntoView()}", shown[0]); p.wait_for_timeout(1500)
+        ok_pic = p.evaluate("n=>{const d=[...document.querySelectorAll('#hlist details.host')].find(d=>d.dataset.h===n),i=[...d.querySelectorAll('.pics img')];return i.length>0&&i[0].naturalWidth>300}", shown[0])
+        check('a venue with pictures shows them', ok_pic, shown[0])
     p.locator('#hseg button[data-s=pract]').click(); p.wait_for_timeout(300)
     check('practitioners show as cards with a way to reach them', p.locator('#hlist .pc').count() == 0 or p.locator('#hlist .pc .hl a').count() > 0)
     p.locator('#hseg button[data-s=map]').click(); p.wait_for_timeout(4000)
@@ -301,7 +312,10 @@ with sync_playwright() as pw:
     p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(300)
     p.locator('#lang').click(); p.wait_for_timeout(1500)
     check('the language switch turns the labels to Spanish', p.evaluate("document.querySelector('nav.tabs a').textContent.trim()") == 'Calendario' and p.evaluate("document.querySelector('#today').textContent") == 'Hoy')
-    p.locator('#lang').click(); p.wait_for_timeout(1500)
+    es_titles = p.evaluate("fetch('es.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{const v=new Set(Object.values(j));const t=[...document.querySelectorAll('.day .ev>b')].map(b=>b.textContent);return [t.filter(x=>v.has(x)).length,t.length]}).catch(()=>[0,0])")
+    check('in Spanish, event titles come from the saved Spanish texts', es_titles[1] > 0 and es_titles[0] >= es_titles[1] * 0.9, es_titles)
+    p.locator('#lang').click(); p.wait_for_function("document.documentElement.lang==='en'&&document.querySelectorAll('.day .ev').length>0", timeout=8000)
+    p.wait_for_timeout(1500)
     check('and back to English', p.evaluate("document.querySelector('nav.tabs a').textContent.trim()") == 'Calendar')
     try:
         p.evaluate("navigator.serviceWorker.ready.then(()=>1)"); p.reload(wait_until='networkidle'); p.wait_for_timeout(1500)
