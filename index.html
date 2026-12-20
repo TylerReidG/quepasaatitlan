@@ -271,7 +271,10 @@ nav.tabs a.has svg{fill:var(--acc);stroke:var(--acc)}
    The hour scale is set in size() so that about ten hours fit. */
 @media (max-width:600px){
 :root{--hd:32px}
-.brand{height:calc(40px + env(safe-area-inset-top));padding:max(8px,env(safe-area-inset-top)) 12px 0}
+/* Phones with a notch draw a soft blur over the page just below the status bar. The title sits lower than that, so it stays sharp. */
+.brand{height:calc(40px + env(safe-area-inset-top) * 1.5 + min(6px,env(safe-area-inset-top)));padding:max(8px,calc(env(safe-area-inset-top) * 1.5)) 12px 0}
+.brand svg{height:min(100%,96px)}
+.brand::before{height:min(18.2%,17.5px)}
 .brand h1{font-size:22px}
 .brand p{display:none}
 .dayrow{gap:6px;padding:5px 0 2px 8px}
