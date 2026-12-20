@@ -645,6 +645,21 @@ addEventListener('hashchange',route);
     if(used>=120&&sheet.hidden&&zoom.hidden&&onb.hidden){clearInterval(tick);show()}
   },2000);
 })();
+/* Visitor counts with GoatCounter: no cookies, no personal data. It starts only when analytics.json names a site code, and only on the site itself.
+   Page views carry the link's utm_source and utm_campaign tags (QR code or shared link); taps on Book and on the contact button are counted as events. */
+(()=>{
+  if(self!==top)return;
+  fetch('analytics.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{
+    const code=c&&String(c.goatcounter||'');if(!code||!/^[a-z0-9][a-z0-9-]{1,60}$/.test(code))return;
+    window.goatcounter={path:()=>location.pathname};
+    const sc=document.createElement('script');sc.async=true;sc.dataset.goatcounter='https://'+code+'.goatcounter.com/count';sc.src='https://gc.zgo.at/count.js';
+    /* Once the visit is counted, drop the tags from the address so a copied link does not carry them on. */
+    sc.onload=()=>setTimeout(()=>{if(/[?&](utm_|ref=|src=|source=|campaign=)/.test(location.search))history.replaceState(null,'',location.pathname+location.hash)},1500);
+    document.head.appendChild(sc);
+    sheet.addEventListener('click',e=>{const a=e.target.closest('a.go');if(!a||!window.goatcounter||!window.goatcounter.count)return;
+      const t=sheet.querySelector('h2');window.goatcounter.count({path:a.classList.contains('alt')||!/Book|See the host/.test(a.textContent)?'tap-contact':'tap-book',title:t?t.textContent.slice(0,80):'',event:true})});
+  }).catch(()=>{});
+})();
 /* Add your venue. A host leaves a name, town, schedule link and contact; the answers are filed in a Google Form (set in hostform.json),
    and the web scan checks the link before anything is listed. Without hostform.json the section stays hidden. */
 (()=>{
