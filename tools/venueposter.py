@@ -4,9 +4,9 @@
     python3 venueposter.py <data folder> <output folder> [--start YYYY-MM-DD] [--only "Host name"] [--site] [--schedule]
 
 Each poster carries the venue's name, a photo from the venue's own page when photos.json has one, colours taken from
-that photo (or the colours set below for venues without a photo), the kinds of things that happen there, and a large
+that photo, the kinds of things that happen there, and a large
 QR code that opens the venue's page on quepasaatitlan.com, where the schedule is always current. It prints no dates
-or times, so it never goes out of date. With --schedule it prints the venue's classes and events for 7 days from
+or times, so it never goes out of date. A venue with no photo in photos.json gets no poster. With --schedule it prints the venue's classes and events for 7 days from
 --start (default: tomorrow in Guatemala) instead. No logo is used: a venue can add its own.
 """
 import colorsys, datetime, html, json, os, re, sys, unicodedata, glob
@@ -272,18 +272,19 @@ GCSS = """
 .kinds{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px 0 0}
 .kinds span{padding:7px 18px;border-radius:99px;font-size:18px;font-weight:600;color:#fff;background:var(--c)}
 .gm .how{margin:16px 0 0;font-size:18px;line-height:1.4;color:#4a4339;max-width:560px}
+body[data-tall] .gm h2{font-size:38px}body[data-tall] .gm .es{margin-bottom:12px;font-size:18px}body[data-tall] .kinds{margin-top:12px}body[data-tall] .gm .how{margin-top:10px;font-size:16px}
 .gf{position:absolute;left:0;right:0;bottom:0;height:74px;padding:0 48px 6px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--deep);color:#fff;font-size:16px}
 .gf b{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:24px}
 """
 CHIP = {'yoga': '#7f8a44', 'dance': '#b8643a', 'music': '#a67a58', 'food': '#c0912f', 'cultural': '#4b7d84', 'healing': '#4f7a56', 'workshop': '#8a6a3a', 'performance': '#9a5a3a'}
-ALSO = {'KEFI Collective': ('Gathering Garden', 'Home of KEFI Collective: yoga, acro, aerials, martial arts and ice baths')}  # same place, second name
+ALSO = {'KEFI Collective': ('Gathering Garden', 'Home of KEFI Collective: yoga, acro, aerials, martial arts and ice baths', 'photos/gathering-garden.jpg')}  # same place, second name, its own photo
 KIND = {'yoga': 'Yoga', 'dance': 'Dance', 'music': 'Music', 'food': 'Food', 'cultural': 'Community', 'healing': 'Healing', 'workshop': 'Workshops', 'performance': 'Shows'}
 
 
-def generic(host, h, hosts, photos, folder, qrjs, site, title=None, tagline=None):
+def generic(host, h, hosts, photos, folder, qrjs, site, title=None, tagline=None, photo=None):
     """A poster with no dates or times: the name, a photo, what kind of things happen there, and a large QR code."""
     esc = html.escape
-    ph = [p for p in (photos.get(host) or []) if os.path.exists(os.path.join(folder, p))]
+    ph = [p for p in ([photo] if photo else photos.get(host) or []) if os.path.exists(os.path.join(folder, p))]
     acc, deep = palette(os.path.join(folder, ph[0])) if ph else SET.get(host, ('#c2552d', '#2f4a3f'))
     count = {}
     for i in list(h['weekly']) + h['dated'] + h['events']:
@@ -295,12 +296,18 @@ def generic(host, h, hosts, photos, folder, qrjs, site, title=None, tagline=None
     shown = title or host
     fs = 86 if len(shown) <= 14 else 72 if len(shown) <= 20 else 60
     th = 400 if ph else 330
+    tall = False
+    if ph:  # an upright photo gets a taller picture area, so the people in it are not cut off
+        with Image.open(os.path.join(folder, ph[0])) as pim:
+            tall = pim.height > pim.width * 0.95
+        if tall:
+            th = 520
     link = SITE + '?ref=qr-venue#h=' + slug(host)
     dom = re.sub(r'^https?://(www\.)?', '', site).split('/')[0] if site else ''
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{esc(host)}: poster</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Marcellus&display=swap" rel="stylesheet">
-<style>{CSS}{GCSS}</style></head><body class="g" style="--acc:{acc};--deep:{deep};--th:{th}px;--fs:{fs}px;--qs:{250 if kinds else 280}px">
+<style>{CSS}{GCSS}</style></head><body class="g" style="--acc:{acc};--deep:{deep};--th:{th}px;--fs:{fs}px;--qs:{200 if tall else 250 if kinds else 280}px"{' data-tall="1"' if tall else ''}>
 <div class="top{'' if ph else ' plain'}">{f'<img src="file://{os.path.join(folder, ph[0])}" alt="">' if ph else '<div class="arc"></div><div class="arc b"></div>'}
 {f'<div class="site">{esc(dom)}</div>' if dom else ''}<div class="name"><h1>{esc(shown)}</h1>{f'<p>{esc(tag)}</p>' if tag else ''}</div></div><div class="bar"></div>
 <div class="gm"><h2>What is on today?</h2><p class="es">¿Qué hay hoy?</p><div class="gq" id="qr"></div>
@@ -351,6 +358,8 @@ def main():
             name = slug(host) if forsite else 'Poster ' + re.sub(r'[^A-Za-z0-9 ]+', '', unicodedata.normalize('NFD', other[0] if other else host).encode('ascii', 'ignore').decode()).strip()
             hp = os.path.join(out, name + '.html')
             has_photo = bool(photos.get(host))
+            if not dated and not has_photo:
+                continue  # a poster without a real photo of the place is not made
             if not dated:
                 doc, link = generic(host, items[host], hosts, photos, folder, qrjs, site_of(host), *(other or ()))
                 with open(hp, 'w', encoding='utf-8') as f:
