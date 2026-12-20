@@ -18,6 +18,7 @@ open(site + '/index.html', 'w', encoding='utf-8').write(s)
 for f in ['events.json', 'events-web.json', 'blurbs.json', 'contacts.json', 'contacts-venues.json', 'posters.json', 'schedules.json', 'hostform.json', 'analytics.json', 'offerings.json', 'venues.json', 'venues.html', 'sw.js', 'pins.json', 'es.json', 'en.json', 'photos.json']:
     if os.path.exists(app + '/' + f): shutil.copyfile(app + '/' + f, site + '/' + f)
 if os.path.isdir(app + '/photos'): shutil.copytree(app + '/photos', site + '/photos', dirs_exist_ok=True)
+if os.path.isdir(app + '/print'): shutil.copytree(app + '/print', site + '/print', dirs_exist_ok=True)
 if os.path.isdir(app + '/lib'): shutil.copytree(app + '/lib', site + '/lib', dirs_exist_ok=True)
 for f in os.listdir(app + '/posters'):
     if re.fullmatch(r'[A-Za-z0-9-]+\.(jpg|png|webp)', f):
