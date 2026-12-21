@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-22.day.mycelia-mushroom-mysteries-f.fungi-academy@quepasaa
+ titlan.com
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Mycelia: Mushroom Mysteries for the Feminine Retreat
+LOCATION:Fungi Academy\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:7 days of womb medicine\, Feb 22-28\, 2027\, at Fungi Acad
+ emy\, Tzununá: ceremonies\, womb care\, herbalism\, breathwork\, sauna
+ \, cold plunge\, plant baths and yoni steams.\nHost: @KarenaaBeana & @
+ Origins.Oracle\nhttps://quepasaatitlan.com/e/2027-02-22.day.mycelia-mu
+ shroom-mysteries-f.fungi-academy/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

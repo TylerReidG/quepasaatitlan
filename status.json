@@ -1,9 +1,9 @@
 {
  "runs": {
   "Claude in chat": {
-   "at": "2026-12-20T22:27:21Z",
-   "changed": 1,
-   "note": "Walk-through test opens a covered event the right way"
+   "at": "2026-12-21T23:59:13Z",
+   "changed": 6,
+   "note": "Events sync by hand: 106 events from the sheet, 34 new, 5 updated, 2 new posters"
   },
   "daily review": {
    "at": "2026-12-21T17:38:44Z",

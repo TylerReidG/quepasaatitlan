@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26.1000.waterfall-hike.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T160000Z
+DTEND:20261226T190000Z
+SUMMARY:Waterfall Hike
+LOCATION:Atitlán Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Waterfall hike from Atitlán Eco Retreat\, Tzununá.\nHost: 
+ Atitlán Eco Retreat\nhttps://quepasaatitlan.com/e/2026-12-26.1000.wate
+ rfall-hike.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

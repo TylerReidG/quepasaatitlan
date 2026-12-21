@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24.1630.acroyoga-jam.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20261224T000000Z
+DTSTART:20261224T223000Z
+DTEND:20261225T000000Z
+SUMMARY:Acroyoga Jam
+LOCATION:Atitlán Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Acroyoga jam at Atitlán Eco Retreat\, Tzununá. Donation ba
+ sed.\nHost: Atitlán Eco Retreat\nhttps://quepasaatitlan.com/e/2026-12-
+ 24.1630.acroyoga-jam.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.c
+ om
+END:VEVENT
+END:VCALENDAR

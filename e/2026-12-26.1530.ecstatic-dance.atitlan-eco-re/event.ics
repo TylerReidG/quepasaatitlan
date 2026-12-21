@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26.1530.ecstatic-dance.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T213000Z
+DTEND:20261227T000000Z
+SUMMARY:Ecstatic Dance
+LOCATION:Atitlán Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Ecstatic Dance at Atitlán Eco Retreat\, Tzununá. Donation 
+ based.\nHost: Atitlán Eco Retreat\nhttps://quepasaatitlan.com/e/2026-1
+ 2-26.1530.ecstatic-dance.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitl
+ an.com
+END:VEVENT
+END:VCALENDAR

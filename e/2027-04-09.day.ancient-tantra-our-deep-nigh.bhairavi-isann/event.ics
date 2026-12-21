@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-09.day.ancient-tantra-our-deep-nigh.bhairavi-isann@quepasa
+ atitlan.com
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Ancient Tantra: Our Deep Nights Ritual Retreat
+LOCATION:Sololá\, Guatemala
+DESCRIPTION:Ancient Tantra retreat at Lake Atitlán that begins April 9
+ th\, with Dhyan\, Kamakhya wisdom\, Naagini asana and mudra. The poste
+ r names no town.\nHost: Bhairavi Isanni & Boonath\nhttps://quepasaatit
+ lan.com/e/2027-04-09.day.ancient-tantra-our-deep-nigh.bhairavi-isann/\
+ nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

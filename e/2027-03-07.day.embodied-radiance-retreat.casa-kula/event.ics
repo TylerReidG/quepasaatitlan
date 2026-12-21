@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-07.day.embodied-radiance-retreat.casa-kula@quepasaatitlan.
+ com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Embodied Radiance Retreat
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Embodied Radiance Retreat with Randi\, March 7-11\, 2027\,
+  at Casa Kula. Movement\, bodywork and spa.\nHost: Randi / SuryaFlow\n
+ https://suryaflow.com\nhttps://quepasaatitlan.com/e/2027-03-07.day.emb
+ odied-radiance-retreat.casa-kula/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

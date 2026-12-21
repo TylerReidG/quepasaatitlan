@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-17.day.ista-living-level-1-luxury-e.ista-guatemala@quepasa
+ atitlan.com
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:ISTA Living Level 1 (Luxury Edition)
+LOCATION:Sololá\, Guatemala
+DESCRIPTION:International School of Temple Arts Living Level 1\, Luxur
+ y Edition\, January 17-23\, 2027\, Lake Atitlán. Facilitators Blake Ze
+ alear\, Briana Cribeyer and Javi Martinez.\nHost: ISTA Guatemala\nhttp
+ s://ista.life/events/lake-atitlan-guatemala-luxury-ll1-living-level-1-
+ jan-2027\nhttps://quepasaatitlan.com/e/2027-01-17.day.ista-living-leve
+ l-1-luxury-e.ista-guatemala/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

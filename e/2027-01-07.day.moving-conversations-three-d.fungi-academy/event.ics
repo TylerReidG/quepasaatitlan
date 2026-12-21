@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07.day.moving-conversations-three-d.fungi-academy@quepasaa
+ titlan.com
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Moving Conversations: Three-Day Contact Improvisation Intensiv
+ e
+LOCATION:Fungi Academy\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Three-day contact improvisation intensive with Monica Carr
+  and Paris Young\, Thursday to Saturday\, January 7-9\, 2027. All leve
+ ls welcome.\nHost: Monica Carr and Paris Young\nhttps://quepasaatitlan
+ .com/e/2027-01-07.day.moving-conversations-three-d.fungi-academy/\nFro
+ m Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03.day.yin-somatics-retreat.casa-kula@quepasaatitlan.com
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Yin & Somatics Retreat
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Yin and somatics retreat with Randi\, January 3-7\, 2027\,
+  at Casa Kula. Part of SuryaFlow's Retreats with Randi: movement\, bod
+ ywork\, spa.\nHost: Randi / SuryaFlow\nhttps://suryaflow.com\nhttps://
+ quepasaatitlan.com/e/2027-01-03.day.yin-somatics-retreat.casa-kula/\nF
+ rom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

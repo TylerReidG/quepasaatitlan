@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26.day.community-day.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Community Day
+LOCATION:Atitlán Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Community Day at Atitlán Eco Retreat\, Tzununá. Free.\nPri
+ ce: Free\nHost: Atitlán Eco Retreat\nhttps://quepasaatitlan.com/e/2026
+ -12-26.day.community-day.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitl
+ an.com
+END:VEVENT
+END:VCALENDAR
