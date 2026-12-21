@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-20.day.the-embodied-writer-s-retrea.casa-awanima@quepasaat
+ itlan.com
+DTSTAMP:20270720T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:The Embodied Writer's Retreat
+LOCATION:Casa Awänímä\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Writing retreat for up to 15 people at Casa Awänímä\, July
+  20 to 27\, 2027\, hosted by writer Ally Austin. Guests stay on site. 
+ See their page for the price.\nHost: Casa Awänímä\nhttps://casaawanima
+ .com/upcoming-retreats/the-embodied-writers-retreat\nhttps://quepasaat
+ itlan.com/e/2027-07-20.day.the-embodied-writer-s-retrea.casa-awanima/\
+ nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

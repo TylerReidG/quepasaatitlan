@@ -74,6 +74,20 @@
   "Love Probiotics": {
    "about": "Fermentation kitchen in Tzununá. Pizza night every Friday, with a shuttle from Hostal Del Lago at 4:45 pm. Sign up by 3 pm on Friday.",
    "schedule": "https://www.instagram.com/loveprobiotics/"
+  },
+  "Maestro Valley": {
+   "about": "Retreat centre above San Marcos. Its Instagram lists a yoga master class on Monday, Wednesday and Friday at 8 am, Q120. Message them to confirm.",
+   "schedule": "https://www.instagram.com/maestrovalley/"
+  },
+  "LavaLove Cacao": {
+   "about": "Cacao shop in Barrio 3. Cacao ceremony on Fridays at 10 am and a Maya fire ceremony on Mondays at 1 pm, Q250 each. No reservation needed.",
+   "schedule": "https://lavalovecacao.com/mayan-cacao-ceremonies/",
+   "contact": "https://www.instagram.com/lavalovecacao/"
+  },
+  "Casa Awänímä": {
+   "about": "Eco lodge in Tzununá. Yoga Monday to Saturday at 8 am (Q100, reserve first), a weaving morning on Wednesdays, and cacao and tüj ceremonies on Saturdays.",
+   "schedule": "https://casaawanima.com/activities",
+   "contact": "+502 3703 4224"
   }
  },
  "classes": [
@@ -553,146 +567,6 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
-   "title": "Morning Meditation + Vinyasa Yoga",
-   "type": "yoga",
-   "date": "2026-12-20",
-   "days": [
-    "sun"
-   ],
-   "start": "07:00",
-   "end": "09:00",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-20&session=144570723",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Satya Yoga",
-   "description": "With Satya Yoga. Main Platform. US$35. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 35
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Vinyasa Yoga Class",
-   "type": "yoga",
-   "date": "2026-12-20",
-   "days": [
-    "sun"
-   ],
-   "start": "09:15",
-   "end": "10:15",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-20&session=147271357",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Victoria França",
-   "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Athletic Yoga",
-   "type": "yoga",
-   "date": "2026-12-20",
-   "days": [
-    "sun"
-   ],
-   "start": "09:45",
-   "end": "10:45",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-20&session=141136486",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Katy Lyn",
-   "description": "With Katy Lyn. Main Platform. US$29. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 29
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Primary Series Ashtanga Yoga",
-   "type": "yoga",
-   "date": "2026-12-20",
-   "days": [
-    "sun"
-   ],
-   "start": "11:30",
-   "end": "13:00",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-20&session=143294349",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Vito Ayerdi",
-   "description": "With Vito Ayerdi. Main Platform. US$29. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 29
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Yin Yoga",
-   "type": "yoga",
-   "date": "2026-12-20",
-   "days": [
-    "sun"
-   ],
-   "start": "15:30",
-   "end": "17:00",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-20&session=139452791",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Mahana Cordonnier",
-   "description": "With Mahana Cordonnier. Main Platform. US$29. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 29
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Sauna",
-   "type": "healing",
-   "date": "2026-12-20",
-   "days": [
-    "sun"
-   ],
-   "start": "15:45",
-   "end": "17:45",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-20&session=147692136",
-   "contact": "+1 737 383 1831",
-   "blurb": "Sauna session",
-   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Sauna",
-   "type": "healing",
-   "date": "2026-12-20",
-   "days": [
-    "sun"
-   ],
-   "start": "18:00",
-   "end": "20:00",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-20&session=144319970",
-   "contact": "+1 737 383 1831",
-   "blurb": "Sauna session",
-   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
    "title": "Morning Meditation and Ashtanga Yoga",
    "type": "yoga",
    "date": "2026-12-21",
@@ -933,26 +807,6 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
-   "title": "Align and Flow",
-   "type": "yoga",
-   "date": "2026-12-22",
-   "days": [
-    "tue"
-   ],
-   "start": "11:00",
-   "end": "12:30",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-22&session=147067815",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Be Kassel",
-   "description": "With Be Kassel. Secret Garden - Upper. US$25. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 25
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
    "title": "Hatha-Vinyasa Yoga",
    "type": "yoga",
    "date": "2026-12-22",
@@ -1013,26 +867,6 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
-   "title": "Hatha Yoga",
-   "type": "yoga",
-   "date": "2026-12-22",
-   "days": [
-    "tue"
-   ],
-   "start": "15:15",
-   "end": "16:30",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-22&session=147073729",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Clara Martinez",
-   "description": "With Clara Martinez. Secret Garden - Upper. US$23. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 23
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
    "title": "Sauna",
    "type": "healing",
    "date": "2026-12-22",
@@ -1088,26 +922,6 @@
    "description": "With Mahana Cordonnier. Main Platform. US$35. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 35
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Slow Flow Vinyasa Yoga (1 hr)",
-   "type": "yoga",
-   "date": "2026-12-23",
-   "days": [
-    "wed"
-   ],
-   "start": "07:30",
-   "end": "08:30",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-23&session=147072477",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Victoria França",
-   "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -2891,6 +2705,425 @@
    "blurb": "Open art studio with Xibalba",
    "description": "With Xibalba Art Studio. Come by during these hours. Ask there for the price.",
    "source": "Instagram @trececielos.atitlan"
+  },
+  {
+   "host": "Eden Holistic Retreat",
+   "place": "Eden Holistic Retreat",
+   "town": "San Marcos",
+   "title": "Breathwork & Vinyasa Flow",
+   "type": "yoga",
+   "days": [
+    "thu"
+   ],
+   "start": "08:00",
+   "end": "09:00",
+   "price_q": "",
+   "link": "https://www.instagram.com/edenatitlan/p/Dgcp294xAFQ/",
+   "contact": "https://www.instagram.com/edenatitlan/",
+   "blurb": "With Sahel",
+   "description": "With Sahel. From their weekly schedule on Instagram.",
+   "source": "Instagram @edenatitlan"
+  },
+  {
+   "host": "Eden Holistic Retreat",
+   "place": "Eden Holistic Retreat",
+   "town": "San Marcos",
+   "title": "Belly Dance",
+   "type": "dance",
+   "days": [
+    "thu"
+   ],
+   "start": "15:00",
+   "end": "16:00",
+   "price_q": 100,
+   "link": "https://www.instagram.com/maar.autrement/p/DglEv3GkRLX/",
+   "contact": "https://www.instagram.com/edenatitlan/",
+   "blurb": "With @maar.autrement",
+   "description": "With @maar.autrement. From their weekly schedule on Instagram.",
+   "source": "Instagram @edenatitlan"
+  },
+  {
+   "host": "Trece Cielos",
+   "place": "Trece Cielos",
+   "town": "Tzununá",
+   "title": "Flash Tattoos and Stick and Poke",
+   "type": "other",
+   "days": [
+    "thu"
+   ],
+   "start": "12:00",
+   "end": "18:00",
+   "price_q": "",
+   "link": "https://www.instagram.com/trececielos.atitlan/p/DhHR21gBVUw/",
+   "contact": "+502 4098 8123",
+   "blurb": "Tattoo sessions with Xibalba",
+   "description": "With Xibalba Art Studio. Come by during these hours. Ask there for the price.",
+   "source": "Instagram @trececielos.atitlan"
+  },
+  {
+   "host": "Trece Cielos",
+   "place": "Trece Cielos",
+   "town": "Tzununá",
+   "title": "Flash Tattoos and Stick and Poke",
+   "type": "other",
+   "days": [
+    "fri"
+   ],
+   "start": "11:00",
+   "end": "18:30",
+   "price_q": "",
+   "link": "https://www.instagram.com/trececielos.atitlan/p/DhHR21gBVUw/",
+   "contact": "+502 4098 8123",
+   "blurb": "Tattoo sessions with Xibalba",
+   "description": "With Xibalba Art Studio. Come by during these hours. Ask there for the price.",
+   "source": "Instagram @trececielos.atitlan"
+  },
+  {
+   "host": "Maestro Valley",
+   "place": "Maestro Valley",
+   "town": "San Marcos",
+   "title": "Yoga Master Class",
+   "type": "yoga",
+   "days": [
+    "mon"
+   ],
+   "start": "08:00",
+   "end": "09:00",
+   "price_q": 120,
+   "link": "https://www.instagram.com/maestrovalley/",
+   "contact": "https://www.instagram.com/maestrovalley/",
+   "blurb": "With Jonathan, in the Main House",
+   "description": "With Jonathan, in the Main House. Free for guests. From the Classes highlight on their Instagram. Message them first to confirm the class is on.",
+   "source": "Instagram @maestrovalley"
+  },
+  {
+   "host": "Maestro Valley",
+   "place": "Maestro Valley",
+   "town": "San Marcos",
+   "title": "Yoga Master Class",
+   "type": "yoga",
+   "days": [
+    "wed"
+   ],
+   "start": "08:00",
+   "end": "09:00",
+   "price_q": 120,
+   "link": "https://www.instagram.com/maestrovalley/",
+   "contact": "https://www.instagram.com/maestrovalley/",
+   "blurb": "With Jonathan, in the Main House",
+   "description": "With Jonathan, in the Main House. Free for guests. From the Classes highlight on their Instagram. Message them first to confirm the class is on.",
+   "source": "Instagram @maestrovalley"
+  },
+  {
+   "host": "Maestro Valley",
+   "place": "Maestro Valley",
+   "town": "San Marcos",
+   "title": "Yoga Master Class",
+   "type": "yoga",
+   "days": [
+    "fri"
+   ],
+   "start": "08:00",
+   "end": "09:00",
+   "price_q": 120,
+   "link": "https://www.instagram.com/maestrovalley/",
+   "contact": "https://www.instagram.com/maestrovalley/",
+   "blurb": "With Jonathan, in the Main House",
+   "description": "With Jonathan, in the Main House. Free for guests. From the Classes highlight on their Instagram. Message them first to confirm the class is on.",
+   "source": "Instagram @maestrovalley"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "KEFI Collective",
+   "town": "San Marcos",
+   "title": "Open Gym",
+   "type": "other",
+   "days": [
+    "mon"
+   ],
+   "start": "10:00",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Open gym time",
+   "description": "Open gym time at the Gathering Garden. From their weekly schedule on Instagram.",
+   "source": "Instagram @keficollective_"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "KEFI Collective",
+   "town": "San Marcos",
+   "title": "Rope Open Gym",
+   "type": "other",
+   "days": [
+    "tue"
+   ],
+   "start": "14:00",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Open gym time for rope",
+   "description": "Open gym time for rope at the Gathering Garden. From their weekly schedule on Instagram.",
+   "source": "Instagram @keficollective_"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "KEFI Collective",
+   "town": "San Marcos",
+   "title": "Open Gym (Rope/Pole/Aerial)",
+   "type": "other",
+   "days": [
+    "tue"
+   ],
+   "start": "16:00",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Open gym for rope, pole and aerial",
+   "description": "Open gym time for rope, pole and aerial at the Gathering Garden. From their weekly schedule on Instagram.",
+   "source": "Instagram @keficollective_"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "KEFI Collective",
+   "town": "San Marcos",
+   "title": "Aerial Dance",
+   "type": "other",
+   "days": [
+    "wed"
+   ],
+   "start": "14:00",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "With Kaleesa",
+   "description": "With Kaleesa. From their weekly schedule on Instagram.",
+   "source": "Instagram @keficollective_"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "KEFI Collective",
+   "town": "San Marcos",
+   "title": "Aerial Acrobatics",
+   "type": "other",
+   "days": [
+    "wed"
+   ],
+   "start": "16:00",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "With Kaleesa",
+   "description": "With Kaleesa. From their weekly schedule on Instagram.",
+   "source": "Instagram @keficollective_"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "KEFI Collective",
+   "town": "San Marcos",
+   "title": "Open Gym",
+   "type": "other",
+   "days": [
+    "thu"
+   ],
+   "start": "12:15",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Open gym time",
+   "description": "Open gym time at the Gathering Garden. From their weekly schedule on Instagram.",
+   "source": "Instagram @keficollective_"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "KEFI Collective",
+   "town": "San Marcos",
+   "title": "Open Gym (Rope/Pole/Aerial)",
+   "type": "other",
+   "days": [
+    "thu"
+   ],
+   "start": "16:00",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Open gym for rope, pole and aerial",
+   "description": "Open gym time for rope, pole and aerial at the Gathering Garden. From their weekly schedule on Instagram.",
+   "source": "Instagram @keficollective_"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "KEFI Collective",
+   "town": "San Marcos",
+   "title": "Open Gym",
+   "type": "other",
+   "days": [
+    "fri"
+   ],
+   "start": "12:15",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Open gym time",
+   "description": "Open gym time at the Gathering Garden. From their weekly schedule on Instagram.",
+   "source": "Instagram @keficollective_"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "KEFI Collective",
+   "town": "San Marcos",
+   "title": "Acro Open Gym",
+   "type": "other",
+   "days": [
+    "sat"
+   ],
+   "start": "08:15",
+   "end": "",
+   "price_q": 50,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Open gym for pole, aerial and acro",
+   "description": "Open gym time for pole, aerial and acro at the Gathering Garden. From their weekly schedule on Instagram.",
+   "source": "Instagram @keficollective_"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "KEFI Collective",
+   "town": "San Marcos",
+   "title": "Open Gym",
+   "type": "other",
+   "days": [
+    "sun"
+   ],
+   "start": "12:15",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Open gym time",
+   "description": "Open gym time at the Gathering Garden. From their weekly schedule on Instagram.",
+   "source": "Instagram @keficollective_"
+  },
+  {
+   "host": "LavaLove Cacao",
+   "place": "LavaLove Cacao",
+   "town": "San Marcos",
+   "title": "Sacred Cacao Ceremony",
+   "type": "cultural",
+   "days": [
+    "fri"
+   ],
+   "start": "10:00",
+   "end": "13:00",
+   "price_q": 250,
+   "link": "https://lavalovecacao.com/mayan-cacao-ceremonies/",
+   "contact": "https://www.instagram.com/lavalovecacao/",
+   "blurb": "Weekly cacao ceremony at the shop",
+   "description": "Friday cacao ceremony at the LavaLove Cacao shop. Sign in from 9:50 am. Q250, cash or card. No reservation needed.",
+   "source": "lavalovecacao.com"
+  },
+  {
+   "host": "LavaLove Cacao",
+   "place": "LavaLove Cacao",
+   "town": "San Marcos",
+   "title": "Toj Fire and Cacao Ceremony",
+   "type": "cultural",
+   "days": [
+    "mon"
+   ],
+   "start": "13:00",
+   "end": "17:30",
+   "price_q": 250,
+   "link": "https://lavalovecacao.com/fire-cacao-ceremonies/",
+   "contact": "https://www.instagram.com/lavalovecacao/",
+   "blurb": "Maya fire ceremony with cacao",
+   "description": "Monday fire ceremony led by Maya spiritual guides. Sign in at the LavaLove Cacao shop from 12:45 pm. Q250 at the door, cash or card. No reservation needed.",
+   "source": "lavalovecacao.com"
+  },
+  {
+   "host": "Casa Awänímä",
+   "place": "Casa Awänímä",
+   "town": "Tzununá",
+   "title": "Daily Yoga",
+   "type": "yoga",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "start": "08:00",
+   "end": "09:00",
+   "price_q": 100,
+   "link": "https://casaawanima.com/activities",
+   "contact": "+502 3703 4224",
+   "blurb": "Morning yoga, reserve ahead",
+   "description": "Morning yoga, Monday to Saturday. Q100 per person. Reservation required: message them first to confirm the class is on.",
+   "source": "casaawanima.com"
+  },
+  {
+   "host": "Casa Awänímä",
+   "place": "Casa Awänímä",
+   "town": "Tzununá",
+   "title": "Ceremonial Tüj",
+   "type": "healing",
+   "days": [
+    "sat"
+   ],
+   "start": "17:00",
+   "end": "",
+   "price_q": 325,
+   "link": "https://casaawanima.com/activities",
+   "contact": "+502 3703 4224",
+   "blurb": "Traditional Maya sweat lodge",
+   "description": "Tüj (Maya sweat lodge) ceremony with Cheyo Perez, guided in Spanish. Lasts 2 to 3 hours. Q325 per person. Profits go to a fund for community elders.",
+   "source": "casaawanima.com"
+  },
+  {
+   "host": "Casa Awänímä",
+   "place": "Casa Awänímä",
+   "town": "Tzununá",
+   "title": "Cacao Circle",
+   "type": "cultural",
+   "days": [
+    "sat"
+   ],
+   "start": "10:00",
+   "end": "",
+   "price_q": "",
+   "link": "https://casaawanima.com/activities",
+   "contact": "+502 3703 4224",
+   "blurb": "Gratitude circle with cacao",
+   "description": "A circle of gratitude with Cheyo. Reserve your place. Ask them for the price.",
+   "source": "casaawanima.com"
+  },
+  {
+   "host": "Casa Awänímä",
+   "place": "Casa Awänímä",
+   "town": "Tzununá",
+   "title": "Weaver Wednesdays",
+   "type": "cultural",
+   "days": [
+    "wed"
+   ],
+   "start": "10:00",
+   "end": "12:00",
+   "price_q": "",
+   "link": "https://casaawanima.com/activities",
+   "contact": "+502 3703 4224",
+   "blurb": "Watch local weavers at work",
+   "description": "Local Kaqchikel women weave here. Visitors can watch and buy their pieces. No reservation needed.",
+   "source": "casaawanima.com"
   }
  ]
 }

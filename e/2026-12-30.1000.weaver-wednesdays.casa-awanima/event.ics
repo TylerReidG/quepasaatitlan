@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30.1000.weaver-wednesdays.casa-awanima@quepasaatitlan.com
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T160000Z
+DTEND:20261230T180000Z
+SUMMARY:Weaver Wednesdays
+LOCATION:Casa Awänímä\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Local Kaqchikel women weave here. Visitors can watch and b
+ uy their pieces. No reservation needed.\nHost: Casa Awänímä\nhttps://c
+ asaawanima.com/activities\nhttps://quepasaatitlan.com/e/2026-12-30.100
+ 0.weaver-wednesdays.casa-awanima/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-05.1700.nervous-system-reset.atitlan-eco-re@quepasaatitlan
+ .com
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T230000Z
+DTEND:20270106T001500Z
+SUMMARY:Nervous System Reset
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:With Jess. From their weekly schedule on Instagram.\nPrice
+ : Q125\nHost: Atitlan Eco Retreat\nhttps://www.instagram.com/atitlanec
+ oretreat/\nhttps://quepasaatitlan.com/e/2027-01-05.1700.nervous-system
+ -reset.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

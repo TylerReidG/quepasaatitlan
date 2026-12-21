@@ -4,6 +4,11 @@
    "at": "2026-12-20T22:27:21Z",
    "changed": 1,
    "note": "Walk-through test opens a covered event the right way"
+  },
+  "daily review": {
+   "at": "2026-12-21T17:38:44Z",
+   "changed": 4,
+   "note": "Removed 14 stale or repeated items; took in 17 classes from Instagram; 0 reports, 0 update requests; checked 12 venues (6 classes and 5 events added from LavaLove, Casa Awänímä, Keith's Cacao; 1 new venue); problems: events sync and web scan ran today without saving"
   }
  }
 }

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02.1000.cacao-circle.casa-awanima@quepasaatitlan.com
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T160000Z
+DTEND:20270102T170000Z
+SUMMARY:Cacao Circle
+LOCATION:Casa Awänímä\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:A circle of gratitude with Cheyo. Reserve your place. Ask 
+ them for the price.\nHost: Casa Awänímä\nhttps://casaawanima.com/activ
+ ities\nhttps://quepasaatitlan.com/e/2027-01-02.1000.cacao-circle.casa-
+ awanima/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

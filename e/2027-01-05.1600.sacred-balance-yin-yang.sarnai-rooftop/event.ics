@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-05.1600.sacred-balance-yin-yang.sarnai-rooftop@quepasaatit
+ lan.com
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T220000Z
+DTEND:20270105T233000Z
+SUMMARY:Sacred Balance: Yin & Yang
+LOCATION:Sarnai Rooftop Yoga Shala\, San Marcos La Laguna\, Sololá\, G
+ uatemala
+DESCRIPTION:Weekly workshop on the rooftop.\nPrice: Q200\nHost: Sarnai
+ \nhttps://sarnai.co/yoga\nhttps://quepasaatitlan.com/e/2027-01-05.1600
+ .sacred-balance-yin-yang.sarnai-rooftop/\nFrom Qué Pasa\, quepasaatitl
+ an.com
+END:VEVENT
+END:VCALENDAR

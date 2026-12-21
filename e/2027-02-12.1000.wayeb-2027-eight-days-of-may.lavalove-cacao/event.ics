@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-12.1000.wayeb-2027-eight-days-of-may.lavalove-cacao@quepas
+ aatitlan.com
+DTSTAMP:20270212T000000Z
+DTSTART:20270212T160000Z
+DTEND:20270212T170000Z
+SUMMARY:Wayeb 2027: Eight Days of Maya Ceremonies
+LOCATION:LavaLove Cacao\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:A Maya ceremony each day at 10 am\, February 12 to 19\, 20
+ 27\, at a different altar each day. Q275 for one day or Q2\,200 for al
+ l eight. Register before 10 am or the day before.\nPrice: Q275\nHost: 
+ LavaLove Cacao\nhttps://lavalovecacao.com/wayeb-2027/\nhttps://quepasa
+ atitlan.com/e/2027-02-12.1000.wayeb-2027-eight-days-of-may.lavalove-ca
+ cao/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

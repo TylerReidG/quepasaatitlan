@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-05.0730.morning-meditation.kawoq-forest@quepasaatitlan.com
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T133000Z
+DTEND:20270105T140000Z
+SUMMARY:Morning Meditation
+LOCATION:Kawoq Forest\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Daily morning meditation at Kawoq Forest (The Yoga Forest)
+ . The forest is about 20 minutes on foot above San Marcos.\nHost: Kawo
+ q Forest\nhttps://kawoqforest.com/yoga-classes\nhttps://quepasaatitlan
+ .com/e/2027-01-05.0730.morning-meditation.kawoq-forest/\nFrom Qué Pasa
+ \, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

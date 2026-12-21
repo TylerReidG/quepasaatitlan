@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-27.1215.open-gym.kefi-collectiv@quepasaatitlan.com
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T181500Z
+DTEND:20261227T191500Z
+SUMMARY:Open Gym
+LOCATION:KEFI Collective\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Open gym time at the Gathering Garden. From their weekly s
+ chedule on Instagram.\nHost: KEFI Collective\nhttps://www.unicornrebor
+ n.com/kefi\nhttps://quepasaatitlan.com/e/2026-12-27.1215.open-gym.kefi
+ -collectiv/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

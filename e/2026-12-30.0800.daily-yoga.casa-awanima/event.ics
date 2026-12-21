@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30.0800.daily-yoga.casa-awanima@quepasaatitlan.com
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T140000Z
+DTEND:20261230T150000Z
+SUMMARY:Daily Yoga
+LOCATION:Casa Awänímä\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Morning yoga\, Monday to Saturday. Q100 per person. Reserv
+ ation required: message them first to confirm the class is on.\nPrice:
+  Q100\nHost: Casa Awänímä\nhttps://casaawanima.com/activities\nhttps:/
+ /quepasaatitlan.com/e/2026-12-30.0800.daily-yoga.casa-awanima/\nFrom Q
+ ué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

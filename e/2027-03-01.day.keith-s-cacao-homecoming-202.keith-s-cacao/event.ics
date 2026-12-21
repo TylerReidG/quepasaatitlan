@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-01.day.keith-s-cacao-homecoming-202.keith-s-cacao@quepasaa
+ titlan.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Keith's Cacao Homecoming 2027
+LOCATION:Keith's Cacao\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Seven-day cacao retreat in San Marcos\, March 1 to 7\, 202
+ 7. 25 places. US$1\,999\, lodging not included. Book on their page\; i
+ t may be sold out.\nPrice: US$1999\nHost: Keith's Cacao\nhttps://www.k
+ eithscacao.com/pages/homecoming-2027\nhttps://quepasaatitlan.com/e/202
+ 7-03-01.day.keith-s-cacao-homecoming-202.keith-s-cacao/\nFrom Qué Pasa
+ \, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

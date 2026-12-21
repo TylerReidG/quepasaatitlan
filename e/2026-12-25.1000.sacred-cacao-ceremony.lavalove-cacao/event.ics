@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.1000.sacred-cacao-ceremony.lavalove-cacao@quepasaatitla
+ n.com
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T160000Z
+DTEND:20261225T190000Z
+SUMMARY:Sacred Cacao Ceremony
+LOCATION:LavaLove Cacao\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Friday cacao ceremony at the LavaLove Cacao shop. Sign in 
+ from 9:50 am. Q250\, cash or card. No reservation needed.\nPrice: Q250
+ \nHost: LavaLove Cacao\nhttps://lavalovecacao.com/mayan-cacao-ceremoni
+ es/\nhttps://quepasaatitlan.com/e/2026-12-25.1000.sacred-cacao-ceremon
+ y.lavalove-cacao/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
