@@ -1,9 +1,9 @@
 {
  "runs": {
   "Claude in chat": {
-   "at": "2026-12-22T22:01:55Z",
-   "changed": 12,
-   "note": "One runner for many places: job files read the place card, lake details in tasks/local.md, tools/sync.py"
+   "at": "2026-12-22T22:03:52Z",
+   "changed": 1,
+   "note": "The Sacred Valley is on as a draft place"
   },
   "daily review": {
    "at": "2026-12-22T17:46:53Z",
