@@ -257,6 +257,8 @@ with sync_playwright() as pw:
         mk = _re.search(r'quepasaatitlan\.com/e/([a-z0-9.-]+)/', unquote(wa))
         key = mk.group(1) if mk else ''
         check('an event has a WhatsApp share link that names the event', wa.startswith('https://wa.me/?text=') and len(key) > 12, wa[:80])
+        vis = p.evaluate("(()=>{const a=document.querySelector('#sheet a.act.wa#swa');if(!a)return null;const r=a.getBoundingClientRect();return [Math.round(r.height),a.innerText.trim(),getComputedStyle(a).backgroundColor]})()")
+        check('the WhatsApp button is one of the three clear buttons at the bottom of an event, one tap to WhatsApp', bool(vis) and vis[0] >= 56 and vis[1] == 'WhatsApp' and p.locator('#sheet #pshr, #sheet #ashr').count() == 0, vis)
         if key:
             sp = p.request.get(BASE + 'e/' + key + '/')
             check('the shared link has its own page with the event title for the WhatsApp preview', sp.status == 200 and 'og:title' in sp.text() and title.replace('&', '&amp;').replace("'", '&#x27;') in sp.text(), sp.status)
