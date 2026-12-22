@@ -105,6 +105,12 @@ def main():
         s = f.read()
     new = stamp(s, c)
     left = leftovers(new, c)
+    # the venue master list page names the towns in one spot
+    vp = os.path.join(APP, 'venues.html')
+    v_old = open(vp, encoding='utf-8').read() if os.path.exists(vp) else ''
+    names = [t['full'] for t in c['towns']]
+    towns = names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1]
+    v_new = re.sub(r'<!--P:venue_towns-->.*?<!--/P-->', lambda m: '<!--P:venue_towns-->' + html.escape(towns, quote=False) + '<!--/P-->', v_old, flags=re.S)
     mp = os.path.join(APP, 'manifest.webmanifest')
     man = json.dumps(manifest(c), ensure_ascii=False, indent=1)
     old_man = open(mp, encoding='utf-8').read() if os.path.exists(mp) else ''
@@ -114,6 +120,8 @@ def main():
             bad.append('index.html does not match place.json: run python3 -I tools/place.py')
         if json.loads(old_man or '{}') != json.loads(man):
             bad.append('manifest.webmanifest does not match place.json: run python3 -I tools/place.py')
+        if v_new != v_old:
+            bad.append('venues.html does not match place.json: run python3 -I tools/place.py')
         if left:
             bad.append('these words of the place are written in the app outside the place card: ' + ', '.join(left) + '. Use PLACE in the script instead.')
         if bad:
@@ -124,6 +132,9 @@ def main():
     if new != s:
         with open(p, 'w', encoding='utf-8') as f:
             f.write(new)
+    if v_new != v_old:
+        with open(vp, 'w', encoding='utf-8') as f:
+            f.write(v_new)
     if json.loads(old_man or '{}') != json.loads(man):
         with open(mp, 'w', encoding='utf-8') as f:
             f.write(man)

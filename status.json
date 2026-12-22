@@ -1,9 +1,9 @@
 {
  "runs": {
   "Claude in chat": {
-   "at": "2026-12-22T20:57:49Z",
-   "changed": 20,
-   "note": "One shared app with a place card; people can send events, poster photos and pictures; six classes from posters; search for new places"
+   "at": "2026-12-22T21:08:32Z",
+   "changed": 2,
+   "note": "Venue list page takes the towns from the place card"
   },
   "daily review": {
    "at": "2026-12-22T17:46:53Z",
