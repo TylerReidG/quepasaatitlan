@@ -8,7 +8,8 @@
   "contact": "+502 3497 0518",
   "link": "",
   "posted": "2026-12-18",
-  "source": "WhatsApp events group"
+  "source": "WhatsApp events group",
+  "photo": "posters/1CLFz1e0bC8i6vX79mThLxIl4iAXohT-.jpg"
  },
  {
   "name": "Xibalba",
@@ -19,7 +20,8 @@
   "contact": "+502 4098 8123",
   "link": "",
   "posted": "2026-12-18",
-  "source": "WhatsApp events group"
+  "source": "WhatsApp events group",
+  "photo": "posters/1ifMVQtbyC06kaAiFMViUhmnNiBCqTvR-.jpg"
  },
  {
   "name": "Mahadevi",
@@ -30,7 +32,8 @@
   "contact": "+1 919 996 0480",
   "link": "",
   "posted": "2026-12-19",
-  "source": "WhatsApp events group"
+  "source": "WhatsApp events group",
+  "photo": "posters/1ht0dNMRsANA7sbe7jFbFrnF8OpIrkNDe.jpg"
  },
  {
   "name": "Mahana",
@@ -41,7 +44,8 @@
   "contact": "+91 81100 60167",
   "link": "https://www.instagram.com/_voiceofthewomb_",
   "posted": "2026-12-19",
-  "source": "WhatsApp events group"
+  "source": "WhatsApp events group",
+  "photo": "posters/139Vjb4T1kRwxQnU3hKjoBqZTSmbqSadP.jpg"
  },
  {
   "name": "Madalina",
@@ -53,7 +57,8 @@
   "link": "",
   "posted": "2026-12-20",
   "source": "WhatsApp events group",
-  "price": "Portrait sessions from US$80"
+  "price": "Portrait sessions from US$80",
+  "photo": "posters/1QRFY9te2hsEjRYC0MBQOFMuX2gYspaHp.jpg"
  },
  {
   "name": "Gabo Largaespada",
@@ -65,7 +70,8 @@
   "link": "",
   "posted": "2026-12-20",
   "source": "WhatsApp events group",
-  "price": "Q50 per class"
+  "price": "Q50 per class",
+  "photo": "posters/1TvnVJ628Qf13X6fuXKNQPiDPrTybaxBu.jpg"
  },
  {
   "name": "Karra",
@@ -77,7 +83,8 @@
   "link": "",
   "posted": "2026-12-20",
   "source": "WhatsApp events group",
-  "price": "Q350 for 60 minutes"
+  "price": "Q350 for 60 minutes",
+  "photo": "posters/1FNDFWSdxMhrOdQbU6mjyiCFu-WJAwPg.jpg"
  },
  {
   "name": "Berry°utz",
@@ -87,9 +94,10 @@
   "about": "Linocut classes at Xibalbá every Wednesday: design and print your own stamp on clothing. Up to 3 hours, materials included, 3 students at most.",
   "contact": "+502 4823 1175",
   "link": "",
-  "posted": "2026-12-21",
+  "posted": "2026-12-22",
   "source": "WhatsApp events group",
-  "price": "Q100 per class"
+  "price": "Q100 per class",
+  "photo": "posters/1GQsuF0aeMFkRfrqqhTimGCUOde63vGSu.jpg"
  },
  {
   "name": "Samuel",
@@ -101,7 +109,8 @@
   "link": "",
   "posted": "2026-12-17",
   "source": "WhatsApp events group",
-  "price": ""
+  "price": "",
+  "photo": "posters/1dyN-YbKvPs8ajUyu6B1gx6RNTfr6ZO60.jpg"
  },
  {
   "name": "Hands of Mercury (Samantha Melitta)",
@@ -402,5 +411,17 @@
   "posted": "2026-12-21",
   "source": "WhatsApp events group",
   "price": "Sound journey US$140 for 90 minutes"
+ },
+ {
+  "name": "Jose Mora",
+  "type": "other",
+  "town": "Tzununá",
+  "title": "Waterfall tours",
+  "about": "Guided waterfall hikes in Tzununá. A 1-hour hike goes to one waterfall; a 2.5-hour hike goes to two waterfalls and jocote trees. Children under 7 go free; groups over 4 get a discount.",
+  "contact": "+502 4823 1175",
+  "link": "",
+  "posted": "2026-12-22",
+  "source": "WhatsApp events group",
+  "price": "Q75 for 1 hour, Q125 for 2.5 hours"
  }
 ]

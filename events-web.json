@@ -1,24 +1,5 @@
 [
  {
-  "event_id": "2026-12-22-1700-mayan-fire-ceremony",
-  "date": "2026-12-22",
-  "start": "17:30",
-  "end": "19:00",
-  "title": "Mayan Fire Ceremony",
-  "type": "cultural",
-  "place": "Eagle's Nest Atitlán",
-  "town": "San Marcos",
-  "price_q": "",
-  "host": "Eagle's Nest Atitlán",
-  "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-22&session=144580599",
-  "description": "Weekly traditional ceremony around the sacred fire. US$39 for visitors, included for staying guests.",
-  "status": "new",
-  "source": "eaglesnestatitlan.com",
-  "blurb": "Traditional Maya fire ceremony",
-  "contact": "https://eaglesnestatitlan.com/events",
-  "price_usd": 39
- },
- {
   "event_id": "2026-12-22-eden-drum-circle",
   "date": "2026-12-22",
   "start": "",

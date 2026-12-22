@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24.1345.slow-flow-vinyasa-yoga.eagle-s-nest-a@quepasaatitl
+ an.com
+DTSTAMP:20261224T000000Z
+DTSTART:20261224T194500Z
+DTEND:20261224T210000Z
+SUMMARY:Slow Flow Vinyasa Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Clara Martinez. Main Platform. US$27. Book on their p
+ age. Guests staying there join free.\nPrice: US$27\nHost: Eagle's Nest
+  Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12-24&sess
+ ion=147146550\nhttps://quepasaatitlan.com/e/2026-12-24.1345.slow-flow-
+ vinyasa-yoga.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
