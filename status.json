@@ -11,9 +11,9 @@
    "note": "Removed 14 stale or repeated items; took in 17 classes from Instagram; 0 reports, 0 update requests; checked 12 venues (6 classes and 5 events added from LavaLove, Casa Awänímä, Keith's Cacao; 1 new venue); problems: events sync and web scan ran today without saving"
   },
   "events sync": {
-   "at": "2026-12-22T01:20:42Z",
-   "changed": 8,
-   "note": "107 events from the sheet, 1 new, 2 updated, 6 new posters"
+   "at": "2026-12-22T03:20:34Z",
+   "changed": 3,
+   "note": "99 events from the sheet, 0 new, 8 taken out (rejected in the sheet), 2 new posters"
   },
   "web scan": {
    "at": "2026-12-22T01:32:37Z",
