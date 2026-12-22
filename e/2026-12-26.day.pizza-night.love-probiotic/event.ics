@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26.day.pizza-night.love-probiotic@quepasaatitlan.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Pizza Night
+LOCATION:Love Probiotics\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Date change: Pizza Night moves to Saturday December 26\, n
+ ot Friday December 25. Time not posted.\nHost: Love Probiotics\nhttps:
+ //www.instagram.com/loveprobiotics/\nhttps://quepasaatitlan.com/e/2026
+ -12-26.day.pizza-night.love-probiotic/\nFrom Qué Pasa\, quepasaatitlan
+ .com
+END:VEVENT
+END:VCALENDAR

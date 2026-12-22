@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26.1500.ecstatic-dance.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T210000Z
+DTEND:20261226T230000Z
+SUMMARY:Ecstatic Dance
+LOCATION:Atitlán Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Ecstatic Dance with DJ Bruce Yantra and a sunset dance jou
+ rney at Atitlán Eco Retreat\, Tzununá. 3-5 PM. Donation based.\nHost: 
+ Atitlán Eco Retreat\nhttps://quepasaatitlan.com/e/2026-12-26.1500.ecst
+ atic-dance.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

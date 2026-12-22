@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-11.day.200hr-holistic-yoga-teacher-.casa-kula@quepasaatitl
+ an.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:200hr Holistic Yoga Teacher Training
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Last call for the 200hr Holistic YTT with @jessilunaflow a
+ nd @suryaflow\, Jan 11 to Feb 1\, 2027\, at Casa Kula.\nHost: Kula Col
+ lective\nhttps://www.instagram.com/casa_kula/\nhttps://quepasaatitlan.
+ com/e/2027-01-11.day.200hr-holistic-yoga-teacher-.casa-kula/\nFrom Qué
+  Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

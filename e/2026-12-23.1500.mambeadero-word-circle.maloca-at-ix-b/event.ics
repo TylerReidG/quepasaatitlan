@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23.1500.mambeadero-word-circle.maloca-at-ix-b@quepasaatitl
+ an.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T210000Z
+DTEND:20261224T020000Z
+SUMMARY:Mambeadero Word Circle
+LOCATION:Maloca at Ix Balam\, San Marcos La Laguna\, Sololá\, Guatemal
+ a
+DESCRIPTION:Mambeadero\, a word circle: a place to sit\, listen and le
+ arn\, sharing words from the heart. Bring some food to share.\nHost: I
+ x Balam\nhttps://www.instagram.com/_ixbalam_/\nhttps://quepasaatitlan.
+ com/e/2026-12-23.1500.mambeadero-word-circle.maloca-at-ix-b/\nFrom Qué
+  Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.1200.christmas-at-karuna.karuna-atitlan@quepasaatitlan.
+ com
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T180000Z
+DTEND:20261226T000000Z
+SUMMARY:Christmas at Karuna
+LOCATION:Karuna Atitlán\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Christmas Day at Karuna\, doors open at noon until 6 pm. S
+ acred fire all day\, Christmas feast\, and Steal the Gift (suggested g
+ ift value Q50-100).\nHost: Karuna Atitlán\nhttps://www.instagram.com/k
+ arunaatitlan/reel/DhOcZ6oSVEr/\nhttps://quepasaatitlan.com/e/2026-12-2
+ 5.1200.christmas-at-karuna.karuna-atitlan/\nFrom Qué Pasa\, quepasaati
+ tlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23.0730.community-yoga-10-tz-ikin-fu.bambu-guest-ho@quepas
+ aatitlan.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T133000Z
+DTEND:20261223T150000Z
+SUMMARY:Community Yoga: 10 Tz'ikin Full Moon
+LOCATION:Bambu Guest House\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Full moon community yoga class for 10 Tz'ikin (joy\, prosp
+ erity and vision) at Bambu Guest House\, Tzununá. Price Q50-100.\nHost
+ : Mish\nhttps://quepasaatitlan.com/e/2026-12-23.0730.community-yoga-10
+ -tz-ikin-fu.bambu-guest-ho/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

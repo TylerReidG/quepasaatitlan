@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-11.day.300hr-advanced-yoga-teacher-.casa-kula@quepasaatitl
+ an.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:300hr Advanced Yoga Teacher Training
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Last call for the 300hr Advanced YTT with @suryaflow and @
+ jessilunaflow\, Jan 11 to Feb 1\, 2027\, at Casa Kula. Only a few spac
+ es left.\nHost: Kula Collective\nhttps://www.instagram.com/casa_kula/\
+ nhttps://quepasaatitlan.com/e/2027-01-11.day.300hr-advanced-yoga-teach
+ er-.casa-kula/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

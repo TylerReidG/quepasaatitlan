@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23.0930.sacred-sweat-ceremony.bambu-guest-ho@quepasaatitla
+ n.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T153000Z
+DTEND:20261223T170000Z
+SUMMARY:Sacred Sweat Ceremony
+LOCATION:Bambu Guest House\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Full moon sacred sweat ceremony on 10 Tz'ikin at Bambu Gue
+ st House\, Tzununá\, after the 7:30 community yoga class. Price Q100-2
+ 00.\nHost: Mish\nhttps://quepasaatitlan.com/e/2026-12-23.0930.sacred-s
+ weat-ceremony.bambu-guest-ho/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
