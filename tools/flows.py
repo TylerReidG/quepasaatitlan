@@ -181,7 +181,10 @@ with sync_playwright() as pw:
 
     # 8b. Follow a host, then see only that host on the calendar
     p.locator('nav.tabs a[data-v=hosts]').click(); p.wait_for_timeout(400)
-    star = p.locator('#hlist .fv').first
+    # the first host with something inside the days the calendar shows (a host whose only event is months ahead shows nothing there yet)
+    pick = p.evaluate("""(()=>{const lim=new Date(Date.now()+40*864e5).toISOString().slice(0,10);
+      return [...document.querySelectorAll('#hlist details')].findIndex(d=>[...d.querySelectorAll('li button[data-up],li button[data-ho]')].some(b=>(b.dataset.up||b.dataset.ho).slice(-10)<=lim))})()""")
+    star = p.locator('#hlist details').nth(max(pick, 0)).locator('.fv').first
     name = star.get_attribute('data-fav'); star.click(); p.wait_for_timeout(300)
     check('a host can be followed', p.locator('#hlist .fv[aria-pressed=true]').count() == 1)
     p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(400)
