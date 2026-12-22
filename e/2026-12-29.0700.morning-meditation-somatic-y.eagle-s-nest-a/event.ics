@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-29.0700.morning-meditation-somatic-y.eagle-s-nest-a@quepas
+ aatitlan.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261229T130000Z
+DTEND:20261229T150000Z
+SUMMARY:Morning Meditation + Somatic Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Hannah Cunha. Main Platform. US$35. Book on their pag
+ e. Guests staying there join free.\nPrice: US$35\nHost: Eagle's Nest A
+ titlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12-29&sessio
+ n=144949100\nhttps://quepasaatitlan.com/e/2026-12-29.0700.morning-medi
+ tation-somatic-y.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

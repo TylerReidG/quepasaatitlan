@@ -92,478 +92,6 @@
  },
  "classes": [
   {
-   "host": "Kawoq Forest",
-   "place": "Kawoq Forest",
-   "town": "San Marcos",
-   "title": "Morning Meditation",
-   "type": "healing",
-   "days": [
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri",
-    "sat",
-    "sun"
-   ],
-   "start": "07:30",
-   "end": "08:00",
-   "price_q": "",
-   "link": "https://kawoqforest.com/yoga-classes",
-   "contact": "+502 3301 1835",
-   "blurb": "Daily sit before yoga",
-   "description": "Daily morning meditation at Kawoq Forest (The Yoga Forest). The forest is about 20 minutes on foot above San Marcos.",
-   "source": "kawoqforest.com"
-  },
-  {
-   "host": "Kawoq Forest",
-   "place": "Kawoq Forest",
-   "town": "San Marcos",
-   "title": "Energizing Yoga",
-   "type": "yoga",
-   "days": [
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri",
-    "sat",
-    "sun"
-   ],
-   "start": "08:00",
-   "end": "09:30",
-   "price_q": 190,
-   "link": "https://kawoqforest.com/yoga-classes",
-   "contact": "+502 3301 1835",
-   "blurb": "Daily morning class, all levels",
-   "description": "Daily morning yoga at Kawoq Forest (The Yoga Forest), all levels, drop-ins welcome. About 20 minutes on foot above San Marcos.",
-   "source": "kawoqforest.com"
-  },
-  {
-   "host": "Kawoq Forest",
-   "place": "Kawoq Forest",
-   "town": "San Marcos",
-   "title": "Restorative Yoga",
-   "type": "yoga",
-   "days": [
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri",
-    "sat",
-    "sun"
-   ],
-   "start": "15:00",
-   "end": "16:30",
-   "price_q": 190,
-   "link": "https://kawoqforest.com/yoga-classes",
-   "contact": "+502 3301 1835",
-   "blurb": "Daily slow afternoon class",
-   "description": "Daily afternoon restorative yoga at Kawoq Forest (The Yoga Forest), drop-ins welcome. About 20 minutes on foot above San Marcos.",
-   "source": "kawoqforest.com"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Yin Yoga: Slow & Gentle",
-   "type": "yoga",
-   "days": [
-    "mon"
-   ],
-   "start": "08:15",
-   "end": "09:30",
-   "price_q": 100,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Slow, gentle yin with Giovanni",
-   "description": "With Giovanni. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Fit Circuit & Calisthenics",
-   "type": "other",
-   "days": [
-    "mon"
-   ],
-   "start": "12:15",
-   "end": "13:30",
-   "price_q": 130,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Circuit training with Jonathan",
-   "description": "With Jonathan. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Aerial Dance",
-   "type": "dance",
-   "days": [
-    "mon"
-   ],
-   "start": "14:00",
-   "end": "15:30",
-   "price_q": 200,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Dance in the air with Kaleesa",
-   "description": "With Kaleesa. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Aerial Acrobatics",
-   "type": "other",
-   "days": [
-    "mon"
-   ],
-   "start": "16:00",
-   "end": "17:15",
-   "price_q": 200,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Aerial acrobatics with Kaleesa",
-   "description": "With Kaleesa. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Sivananda Yoga",
-   "type": "yoga",
-   "days": [
-    "tue"
-   ],
-   "start": "08:15",
-   "end": "09:45",
-   "price_q": 100,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Classic Sivananda class with Romano",
-   "description": "With Romano. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Jiu-Jitsu + Open Mat",
-   "type": "other",
-   "days": [
-    "tue"
-   ],
-   "start": "10:00",
-   "end": "11:45",
-   "price_q": 130,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Jiu-jitsu class, then open mat",
-   "description": "With Tom and Jonathan. 75 minutes of class, then 30 minutes of open mat. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Ice Bath: Cold Therapy",
-   "type": "healing",
-   "days": [
-    "tue"
-   ],
-   "start": "12:15",
-   "end": "13:15",
-   "price_q": 100,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Guided ice bath",
-   "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Sauna",
-   "type": "healing",
-   "days": [
-    "tue"
-   ],
-   "start": "16:30",
-   "end": "18:30",
-   "price_q": 130,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Two hours of sauna",
-   "description": "With Unicorn Experiences. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Yin Yoga: Restore",
-   "type": "yoga",
-   "days": [
-    "wed"
-   ],
-   "start": "08:15",
-   "end": "09:30",
-   "price_q": 100,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Restful yin with Giovanni",
-   "description": "With Giovanni. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Acro-Yoga",
-   "type": "yoga",
-   "days": [
-    "wed"
-   ],
-   "start": "10:00",
-   "end": "11:30",
-   "price_q": 130,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Partner acro with Jonathan and Karla",
-   "description": "With Jonathan and Karla. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Acro Jam & Circus Flow",
-   "type": "other",
-   "days": [
-    "wed"
-   ],
-   "start": "11:30",
-   "end": "14:00",
-   "price_q": "",
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Open jam for acro and circus play",
-   "description": "With KEFI and Atitlán Circus. Q20 to Q50. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Pole Fitness: Prep & Conditioning",
-   "type": "other",
-   "days": [
-    "thu"
-   ],
-   "start": "08:15",
-   "end": "09:15",
-   "price_q": 130,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Pole strength with Karla Sofia",
-   "description": "With Karla Sofia. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Muay Thai: Self Defense + Open Mat",
-   "type": "other",
-   "days": [
-    "thu"
-   ],
-   "start": "10:00",
-   "end": "11:45",
-   "price_q": 130,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Muay Thai class, then open mat",
-   "description": "With Timo. 75 minutes of class, then 30 minutes of open mat. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Stretch & Strength Yoga",
-   "type": "yoga",
-   "days": [
-    "fri"
-   ],
-   "start": "08:15",
-   "end": "09:30",
-   "price_q": 100,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Stretch and strength with Romano",
-   "description": "With Romano. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Adventure Day",
-   "type": "other",
-   "days": [
-    "fri"
-   ],
-   "start": "09:15",
-   "end": "13:15",
-   "price_q": 150,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Four-hour group outing",
-   "description": "With Unicorn Experiences and iTravel. Ask KEFI where the group meets. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Handbalancing",
-   "type": "other",
-   "days": [
-    "fri"
-   ],
-   "start": "10:00",
-   "end": "11:30",
-   "price_q": 130,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Handstand practice with Hannah",
-   "description": "With Hannah. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "BJJ Basics + MMA Intro",
-   "type": "other",
-   "days": [
-    "sat"
-   ],
-   "start": "10:00",
-   "end": "11:45",
-   "price_q": 130,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Jiu-jitsu basics, then open mat",
-   "description": "With Tom and Jonathan. 75 minutes of class, then 30 minutes of open mat. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Ice Bath: Cold Therapy",
-   "type": "healing",
-   "days": [
-    "sat"
-   ],
-   "start": "12:15",
-   "end": "13:15",
-   "price_q": 100,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Guided ice bath",
-   "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Anahata Breath",
-   "type": "healing",
-   "days": [
-    "sun"
-   ],
-   "start": "09:00",
-   "end": "10:15",
-   "price_q": 130,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Breathwork with Roberto",
-   "description": "With Roberto. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Ice Bath: Cold Therapy",
-   "type": "healing",
-   "days": [
-    "sun"
-   ],
-   "start": "10:30",
-   "end": "11:30",
-   "price_q": 100,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Guided ice bath",
-   "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20"
-  },
-  {
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
@@ -1047,26 +575,6 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
-   "title": "Sauna",
-   "type": "healing",
-   "date": "2026-12-23",
-   "days": [
-    "wed"
-   ],
-   "start": "15:45",
-   "end": "17:45",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-23&session=147691915",
-   "contact": "+1 737 383 1831",
-   "blurb": "Sauna session",
-   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
    "title": "Frequency & Flow- Live Music Yoga Class",
    "type": "yoga",
    "date": "2026-12-23",
@@ -1082,6 +590,26 @@
    "description": "With Be Kassel & Jorge Guzman. Main Platform. US$34. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 34
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "date": "2026-12-23",
+   "days": [
+    "wed"
+   ],
+   "start": "15:45",
+   "end": "17:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-23&session=147691915",
+   "contact": "+1 737 383 1831",
+   "blurb": "Sauna session",
+   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -1142,6 +670,27 @@
    "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "1Hr Ashtanga Yoga",
+   "type": "yoga",
+   "date": "2026-12-24",
+   "days": [
+    "thu"
+   ],
+   "start": "09:15",
+   "end": "10:15",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-24&session=129715806",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Vito Ayerdi",
+   "description": "With Vito Ayerdi. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20,
+   "status": "cancelled"
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -1786,6 +1335,27 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
+   "title": "Primary Series Ashtanga Yoga",
+   "type": "yoga",
+   "date": "2026-12-27",
+   "days": [
+    "sun"
+   ],
+   "start": "11:30",
+   "end": "13:00",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=143653291",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Vito Ayerdi",
+   "description": "With Vito Ayerdi. Main Platform. US$29. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 29,
+   "status": "cancelled"
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
    "title": "Yin Yoga",
    "type": "yoga",
    "date": "2026-12-27",
@@ -1843,22 +1413,936 @@
    "price_usd": 20
   },
   {
-   "host": "Sarnai",
-   "place": "Sarnai Rooftop Yoga Shala",
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
-   "link": "https://sarnai.co/yoga",
-   "contact": "+502 3634 9385",
-   "source": "sarnai.co",
-   "title": "Morning Stretch & Yoga Flow",
+   "title": "Morning Meditation and Ashtanga Yoga",
+   "type": "yoga",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "07:00",
+   "end": "09:00",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=139482714",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Vito Ayerdi",
+   "description": "With Vito Ayerdi. Main Platform. US$35. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 35
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Vinyasa Yoga Class",
+   "type": "yoga",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=147069403",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Clara Martinez",
+   "description": "With Clara Martinez. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Slow Flow Vinyasa Yoga (1 hr)",
+   "type": "yoga",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "09:15",
+   "end": "10:15",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=147069823",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Mahana Cordonnier",
+   "description": "With Mahana Cordonnier. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Hatha Yoga",
+   "type": "yoga",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "09:45",
+   "end": "10:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=139912225",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Clara Martinez",
+   "description": "With Clara Martinez. Main Platform. US$29. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 29
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Yin Yoga",
+   "type": "yoga",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "11:00",
+   "end": "12:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=147070534",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Mahana Cordonnier",
+   "description": "With Mahana Cordonnier. Secret Garden - Upper. US$25. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 25
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Vinyasa Yoga Class",
+   "type": "yoga",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "11:30",
+   "end": "13:00",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=146408461",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Clara Martinez",
+   "description": "With Clara Martinez. Main Platform. US$29. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 29
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Handstands!",
+   "type": "other",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "13:15",
+   "end": "14:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=144165519",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Hannah Cunha",
+   "description": "With Hannah Cunha. Secret Garden - Upper. US$29. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 29
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Aerial Silks",
+   "type": "other",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "13:45",
+   "end": "15:15",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=144165825",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Ale Sandoval",
+   "description": "With Ale Sandoval. Main Platform. US$45. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 45
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Yin Yoga",
+   "type": "yoga",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "15:15",
+   "end": "16:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=147070583",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Hannah Cunha",
+   "description": "With Hannah Cunha. Secret Garden - Upper. US$25. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 25
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Grounded & Centered Yoga Flow",
+   "type": "yoga",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "15:45",
+   "end": "17:15",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=144165288",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Lauren Elizabeth",
+   "description": "With Lauren Elizabeth. Main Platform. US$29. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 29
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "15:45",
+   "end": "17:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=147692180",
+   "contact": "+1 737 383 1831",
+   "blurb": "Sauna session",
+   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "18:00",
+   "end": "20:00",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=144319958",
+   "contact": "+1 737 383 1831",
+   "blurb": "Sauna session",
+   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Morning Meditation + Somatic Yoga",
+   "type": "yoga",
+   "date": "2026-12-29",
+   "days": [
+    "tue"
+   ],
+   "start": "07:00",
+   "end": "09:00",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=144949100",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Hannah Cunha",
+   "description": "With Hannah Cunha. Main Platform. US$35. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 35
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Vinyasa Yoga Class",
+   "type": "yoga",
+   "date": "2026-12-29",
+   "days": [
+    "tue"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=147072086",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Katy Lyn",
+   "description": "With Katy Lyn. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Hatha-Vinyasa Yoga",
+   "type": "yoga",
+   "date": "2026-12-29",
+   "days": [
+    "tue"
+   ],
+   "start": "09:15",
+   "end": "10:15",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=147072395",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Lau Figueiredo",
+   "description": "With Lau Figueiredo. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Yin Yoga",
+   "type": "yoga",
+   "date": "2026-12-29",
+   "days": [
+    "tue"
+   ],
+   "start": "09:45",
+   "end": "10:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=141710417",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Hannah Cunha",
+   "description": "With Hannah Cunha. Main Platform. US$29. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 29
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Align and Flow",
+   "type": "yoga",
+   "date": "2026-12-29",
+   "days": [
+    "tue"
+   ],
+   "start": "11:00",
+   "end": "12:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=147067814",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Be Kassel",
+   "description": "With Be Kassel. Secret Garden - Upper. US$25. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 25
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Hatha-Vinyasa Yoga",
+   "type": "yoga",
+   "date": "2026-12-29",
+   "days": [
+    "tue"
+   ],
+   "start": "11:30",
+   "end": "13:00",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=146524829",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Clara Martinez",
+   "description": "With Clara Martinez. Main Platform. US$29. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 29
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Clase de Hatha en Español",
+   "type": "yoga",
+   "date": "2026-12-29",
+   "days": [
+    "tue"
+   ],
+   "start": "13:15",
+   "end": "14:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=144573236",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Clara Martinez",
+   "description": "With Clara Martinez. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Vinyasa Yoga Class",
+   "type": "yoga",
+   "date": "2026-12-29",
+   "days": [
+    "tue"
+   ],
+   "start": "13:45",
+   "end": "14:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=144969921",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Katy Lyn",
+   "description": "With Katy Lyn. Main Platform. US$29. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 29
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Hatha Yoga",
+   "type": "yoga",
+   "date": "2026-12-29",
+   "days": [
+    "tue"
+   ],
+   "start": "15:15",
+   "end": "16:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=147073730",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Clara Martinez",
+   "description": "With Clara Martinez. Secret Garden - Upper. US$23. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 23
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Aerial Silks",
+   "type": "other",
+   "date": "2026-12-29",
+   "days": [
+    "tue"
+   ],
+   "start": "15:45",
+   "end": "17:15",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=146540506",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Ale Sandoval",
+   "description": "With Ale Sandoval. Main Platform. US$45. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 45
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "date": "2026-12-29",
+   "days": [
+    "tue"
+   ],
+   "start": "15:45",
+   "end": "17:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=147692247",
+   "contact": "+1 737 383 1831",
+   "blurb": "Sauna session",
+   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "date": "2026-12-29",
+   "days": [
+    "tue"
+   ],
+   "start": "18:00",
+   "end": "20:00",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=144319953",
+   "contact": "+1 737 383 1831",
+   "blurb": "Sauna session",
+   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Kawoq Forest",
+   "place": "Kawoq Forest",
+   "town": "San Marcos",
+   "title": "Morning Meditation",
+   "type": "healing",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "07:30",
+   "end": "08:00",
+   "price_q": "",
+   "link": "https://kawoqforest.com/yoga-classes",
+   "contact": "+502 3301 1835",
+   "blurb": "Daily sit before yoga",
+   "description": "Daily morning meditation at Kawoq Forest (The Yoga Forest). The forest is about 20 minutes on foot above San Marcos.",
+   "source": "kawoqforest.com"
+  },
+  {
+   "host": "Kawoq Forest",
+   "place": "Kawoq Forest",
+   "town": "San Marcos",
+   "title": "Energizing Yoga",
+   "type": "yoga",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "08:00",
+   "end": "09:30",
+   "price_q": 190,
+   "link": "https://kawoqforest.com/yoga-classes",
+   "contact": "+502 3301 1835",
+   "blurb": "Daily morning class, all levels",
+   "description": "Daily morning yoga at Kawoq Forest (The Yoga Forest), all levels, drop-ins welcome. About 20 minutes on foot above San Marcos.",
+   "source": "kawoqforest.com"
+  },
+  {
+   "host": "Kawoq Forest",
+   "place": "Kawoq Forest",
+   "town": "San Marcos",
+   "title": "Restorative Yoga",
+   "type": "yoga",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "15:00",
+   "end": "16:30",
+   "price_q": 190,
+   "link": "https://kawoqforest.com/yoga-classes",
+   "contact": "+502 3301 1835",
+   "blurb": "Daily slow afternoon class",
+   "description": "Daily afternoon restorative yoga at Kawoq Forest (The Yoga Forest), drop-ins welcome. About 20 minutes on foot above San Marcos.",
+   "source": "kawoqforest.com"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Yin Yoga: Slow & Gentle",
    "type": "yoga",
    "days": [
     "mon"
    ],
-   "start": "09:00",
-   "end": "10:30",
+   "start": "08:15",
+   "end": "09:30",
    "price_q": 100,
-   "blurb": "Rooftop class with Laura",
-   "description": "With Laura. Rooftop shala. Drop in, no reservation needed."
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Slow, gentle yin with Giovanni",
+   "description": "With Giovanni. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Fit Circuit & Calisthenics",
+   "type": "other",
+   "days": [
+    "mon"
+   ],
+   "start": "12:15",
+   "end": "13:30",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Circuit training with Jonathan",
+   "description": "With Jonathan. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Aerial Dance",
+   "type": "dance",
+   "days": [
+    "mon"
+   ],
+   "start": "14:00",
+   "end": "15:30",
+   "price_q": 200,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Dance in the air with Kaleesa",
+   "description": "With Kaleesa. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Aerial Acrobatics",
+   "type": "other",
+   "days": [
+    "mon"
+   ],
+   "start": "16:00",
+   "end": "17:15",
+   "price_q": 200,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Aerial acrobatics with Kaleesa",
+   "description": "With Kaleesa. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Sivananda Yoga",
+   "type": "yoga",
+   "days": [
+    "tue"
+   ],
+   "start": "08:15",
+   "end": "09:45",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Classic Sivananda class with Romano",
+   "description": "With Romano. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Jiu-Jitsu + Open Mat",
+   "type": "other",
+   "days": [
+    "tue"
+   ],
+   "start": "10:00",
+   "end": "11:45",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Jiu-jitsu class, then open mat",
+   "description": "With Tom and Jonathan. 75 minutes of class, then 30 minutes of open mat. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Ice Bath: Cold Therapy",
+   "type": "healing",
+   "days": [
+    "tue"
+   ],
+   "start": "12:15",
+   "end": "13:15",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Guided ice bath",
+   "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "days": [
+    "tue"
+   ],
+   "start": "16:30",
+   "end": "18:30",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Two hours of sauna",
+   "description": "With Unicorn Experiences. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Yin Yoga: Restore",
+   "type": "yoga",
+   "days": [
+    "wed"
+   ],
+   "start": "08:15",
+   "end": "09:30",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Restful yin with Giovanni",
+   "description": "With Giovanni. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Acro-Yoga",
+   "type": "yoga",
+   "days": [
+    "wed"
+   ],
+   "start": "10:00",
+   "end": "11:30",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Partner acro with Jonathan and Karla",
+   "description": "With Jonathan and Karla. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Acro Jam & Circus Flow",
+   "type": "other",
+   "days": [
+    "wed"
+   ],
+   "start": "11:30",
+   "end": "14:00",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Open jam for acro and circus play",
+   "description": "With KEFI and Atitlán Circus. Q20 to Q50. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Muay Thai: Self Defense + Open Mat",
+   "type": "other",
+   "days": [
+    "thu"
+   ],
+   "start": "10:00",
+   "end": "11:45",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Muay Thai class, then open mat",
+   "description": "With Timo. 75 minutes of class, then 30 minutes of open mat. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Stretch & Strength Yoga",
+   "type": "yoga",
+   "days": [
+    "fri"
+   ],
+   "start": "08:15",
+   "end": "09:30",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Stretch and strength with Romano",
+   "description": "With Romano. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Adventure Day",
+   "type": "other",
+   "days": [
+    "fri"
+   ],
+   "start": "09:15",
+   "end": "13:15",
+   "price_q": 150,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Four-hour group outing",
+   "description": "With Unicorn Experiences and iTravel. Ask KEFI where the group meets. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Handbalancing",
+   "type": "other",
+   "days": [
+    "fri"
+   ],
+   "start": "10:00",
+   "end": "11:30",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Handstand practice with Hannah",
+   "description": "With Hannah. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "BJJ Basics + MMA Intro",
+   "type": "other",
+   "days": [
+    "sat"
+   ],
+   "start": "10:00",
+   "end": "11:45",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Jiu-jitsu basics, then open mat",
+   "description": "With Tom and Jonathan. 75 minutes of class, then 30 minutes of open mat. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Ice Bath: Cold Therapy",
+   "type": "healing",
+   "days": [
+    "sat"
+   ],
+   "start": "12:15",
+   "end": "13:15",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Guided ice bath",
+   "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Anahata Breath",
+   "type": "healing",
+   "days": [
+    "sun"
+   ],
+   "start": "09:00",
+   "end": "10:15",
+   "price_q": 130,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Breathwork with Roberto",
+   "description": "With Roberto. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Ice Bath: Cold Therapy",
+   "type": "healing",
+   "days": [
+    "sun"
+   ],
+   "start": "10:30",
+   "end": "11:30",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Guided ice bath",
+   "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27"
   },
   {
    "host": "Sarnai",
@@ -1867,7 +2351,25 @@
    "link": "https://sarnai.co/yoga",
    "contact": "+502 3634 9385",
    "source": "sarnai.co",
-   "title": "Hatha Yoga + Core Strength",
+   "title": "Vinyasa Flow",
+   "type": "yoga",
+   "days": [
+    "mon"
+   ],
+   "start": "09:00",
+   "end": "10:30",
+   "price_q": 100,
+   "blurb": "Rooftop class with Olivia",
+   "description": "With Olivia. Rooftop shala. Drop in, no reservation needed."
+  },
+  {
+   "host": "Sarnai",
+   "place": "Sarnai Rooftop Yoga Shala",
+   "town": "San Marcos",
+   "link": "https://sarnai.co/yoga",
+   "contact": "+502 3634 9385",
+   "source": "sarnai.co",
+   "title": "Holistic Hatha Yoga",
    "type": "yoga",
    "days": [
     "tue"
@@ -1893,8 +2395,8 @@
    "start": "09:00",
    "end": "10:30",
    "price_q": 100,
-   "blurb": "Rooftop class with Ingrid",
-   "description": "With Ingrid. Rooftop shala. Drop in, no reservation needed."
+   "blurb": "Rooftop class with Olivia",
+   "description": "With Olivia. Rooftop shala. Drop in, no reservation needed."
   },
   {
    "host": "Sarnai",
@@ -1903,7 +2405,7 @@
    "link": "https://sarnai.co/yoga",
    "contact": "+502 3634 9385",
    "source": "sarnai.co",
-   "title": "Inner Asana: Elemental Embodiment",
+   "title": "Slow Flow & Sound",
    "type": "yoga",
    "days": [
     "thu"
@@ -1911,8 +2413,8 @@
    "start": "09:00",
    "end": "10:30",
    "price_q": 100,
-   "blurb": "Rooftop class with Robin",
-   "description": "With Robin. Rooftop shala. Drop in, no reservation needed."
+   "blurb": "Rooftop class with Kiki",
+   "description": "With Kiki. Rooftop shala. Drop in, no reservation needed."
   },
   {
    "host": "Sarnai",
@@ -2011,7 +2513,7 @@
    "link": "https://sarnai.co/yoga",
    "contact": "+502 3634 9385",
    "source": "sarnai.co",
-   "title": "Flow to Yin Yoga",
+   "title": "Restorative Yin",
    "type": "yoga",
    "days": [
     "thu"
@@ -2019,8 +2521,8 @@
    "start": "16:00",
    "end": "17:30",
    "price_q": 100,
-   "blurb": "Rooftop class with Lau",
-   "description": "With Lau. Rooftop shala. Drop in, no reservation needed."
+   "blurb": "Rooftop class with Olivia",
+   "description": "With Olivia. Rooftop shala. Drop in, no reservation needed."
   },
   {
    "host": "Sarnai",
@@ -2047,7 +2549,7 @@
    "link": "https://sarnai.co/yoga",
    "contact": "+502 3634 9385",
    "source": "sarnai.co",
-   "title": "Dynamic Hatha",
+   "title": "Slow Flow",
    "type": "yoga",
    "days": [
     "sat"

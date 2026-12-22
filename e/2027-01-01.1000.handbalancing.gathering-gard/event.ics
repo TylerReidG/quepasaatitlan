@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.1000.handbalancing.gathering-gard@quepasaatitlan.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T160000Z
+DTEND:20270101T173000Z
+SUMMARY:Handbalancing
+LOCATION:Gathering Garden\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Hannah. At the Gathering Garden\, inside Unicorn Rebo
+ rn. Message KEFI on WhatsApp to reserve.\nPrice: Q130\nHost: KEFI Coll
+ ective\nhttps://www.unicornreborn.com/kefi\nhttps://quepasaatitlan.com
+ /e/2027-01-01.1000.handbalancing.gathering-gard/\nFrom Qué Pasa\, quep
+ asaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+{
+ "sources": [
+  {
+   "name": "TEST from Claude (please ignore)",
+   "town": "San Marcos",
+   "url": "https://example.com/claude-form-test",
+   "contact": "",
+   "added": "2026-12-20",
+   "kind": "venue",
+   "status": "rejected",
+   "reason": "test entry"
+  }
+ ]
+}

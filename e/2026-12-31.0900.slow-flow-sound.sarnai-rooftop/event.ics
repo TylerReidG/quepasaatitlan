@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.0900.slow-flow-sound.sarnai-rooftop@quepasaatitlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T150000Z
+DTEND:20261231T163000Z
+SUMMARY:Slow Flow & Sound
+LOCATION:Sarnai Rooftop Yoga Shala\, San Marcos La Laguna\, Sololá\, G
+ uatemala
+DESCRIPTION:With Kiki. Rooftop shala. Drop in\, no reservation needed.
+ \nPrice: Q100\nHost: Sarnai\nhttps://sarnai.co/yoga\nhttps://quepasaat
+ itlan.com/e/2026-12-31.0900.slow-flow-sound.sarnai-rooftop/\nFrom Qué 
+ Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

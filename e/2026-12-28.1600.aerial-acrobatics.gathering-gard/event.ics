@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28.1600.aerial-acrobatics.gathering-gard@quepasaatitlan.co
+ m
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T220000Z
+DTEND:20261228T231500Z
+SUMMARY:Aerial Acrobatics
+LOCATION:Gathering Garden\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Kaleesa. At the Gathering Garden\, inside Unicorn Reb
+ orn. Message KEFI on WhatsApp to reserve.\nPrice: Q200\nHost: KEFI Col
+ lective\nhttps://www.unicornreborn.com/kefi\nhttps://quepasaatitlan.co
+ m/e/2026-12-28.1600.aerial-acrobatics.gathering-gard/\nFrom Qué Pasa\,
+  quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

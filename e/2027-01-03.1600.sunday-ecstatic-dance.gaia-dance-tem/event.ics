@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03.1600.sunday-ecstatic-dance.gaia-dance-tem@quepasaatitla
+ n.com
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T220000Z
+DTEND:20270104T020000Z
+SUMMARY:Sunday Ecstatic Dance
+LOCATION:Gaia Dance Temple\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Weekly Sunday ecstatic dance. Tickets online or at the doo
+ r.\nHost: Gaia Dance Temple\nhttps://embodiment.ticketspice.com/cacao-
+ ecstatic-dance\nhttps://quepasaatitlan.com/e/2027-01-03.1600.sunday-ec
+ static-dance.gaia-dance-tem/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
