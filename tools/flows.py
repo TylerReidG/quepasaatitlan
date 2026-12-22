@@ -124,7 +124,7 @@ with sync_playwright() as pw:
         text = p.locator('#sheet').inner_text() if open_ else ''
         check('tapping an event opens its details', open_ and len(text) > 20)
         check('details show a way to act (book, message, or a clear note)',
-              p.locator('#sheet a.go').count() > 0 or 'No contact was posted' in text, text[:80])
+              p.locator('#sheet a.go, #sheet a.act.wa').count() > 0 or 'No contact was posted' in text, text[:80])
         m = p.locator('#sheet a.map')
         check('the place opens Google Maps (when a place is posted)', m.count() == 0 or (m.get_attribute('href') or '').startswith('https://www.google.com/maps/search/?api=1&query='))
         g = p.locator('#sheet .addcal a[href^="https://calendar.google.com"]')
@@ -258,14 +258,19 @@ with sync_playwright() as pw:
         p.locator('#strip .dp').nth(target).click(); p.wait_for_timeout(500)
         p.evaluate(TAP, target); p.wait_for_timeout(400)
         title = p.locator('#sheet h2').inner_text()
-        wa = p.locator('#sheet #swa').get_attribute('href') or ''
+        wa = p.locator('#sheet #sfr').get_attribute('href') or ''
         from urllib.parse import unquote
         import re as _re
         mk = _re.search(_re.escape(DOMAIN) + r'/e/([a-z0-9.-]+)/', unquote(wa))
         key = mk.group(1) if mk else ''
         check('an event has a WhatsApp share link that names the event', wa.startswith('https://wa.me/?text=') and len(key) > 12, wa[:80])
-        vis = p.evaluate("(()=>{const a=document.querySelector('#sheet a.act.wa#swa');if(!a)return null;const r=a.getBoundingClientRect();return [Math.round(r.height),a.innerText.trim(),getComputedStyle(a).backgroundColor]})()")
-        check('the WhatsApp button is one of the three clear buttons at the bottom of an event, one tap to WhatsApp', bool(vis) and vis[0] >= 56 and vis[1] == 'WhatsApp' and p.locator('#sheet #pshr, #sheet #ashr').count() == 0, vis)
+        res = p.evaluate("""(()=>{const sh=document.querySelector('#sheet'),ids=[...new Set([...document.querySelectorAll('.day .ev[data-o]:not(.cx)')].map(b=>b.dataset.o))].slice(0,60),bad=[];let n=0;
+          for(const o of ids){const hit=()=>{const b=[...document.querySelectorAll('.day .ev[data-o]')].find(x=>x.dataset.o===o);if(b)b.click()};hit();if(sh.hidden)hit();if(sh.hidden)continue;
+            const a=sh.querySelector('a.act.wa');if(a){n++;if(!/^https:[/][/]wa[.]me[/](\\d{8,15}[?]text=.{20,}|qr[/])/.test(a.href)||a.getBoundingClientRect().height<56)bad.push(o+' '+a.href.slice(0,60))}
+            const x=sh.querySelector('#shx');if(x)x.click()}
+          return [n,ids.length,bad.slice(0,3)]})()""")
+        check('the green WhatsApp button opens a chat with the host, with a message ready', res[0] > 0 and not res[2], res)
+        p.evaluate(TAP, target); p.wait_for_timeout(400)
         if key:
             sp = p.request.get(BASE + 'e/' + key + '/')
             check('the shared link has its own page with the event title for the WhatsApp preview', sp.status == 200 and 'og:title' in sp.text() and title.replace('&', '&amp;').replace("'", '&#x27;') in sp.text(), sp.status)
@@ -334,7 +339,7 @@ with sync_playwright() as pw:
         nm = p.locator('#hlist .pc h3').first.inner_text().strip()
         p.locator('#hlist .pc').first.click(); p.wait_for_timeout(400)
         check('tapping a practitioner opens their page with the buttons', p.evaluate("!document.querySelector('#sheet').hidden") and nm.replace('★ ', '') in p.locator('#sheet #sht').inner_text()
-              and p.locator('#sheet #pfav').count() == 1 and p.locator('#sheet [data-own]').count() == 1 and p.locator('#sheet a.act[href^="https://wa.me/?text="]').count() == 1)
+              and p.locator('#sheet #pfav').count() == 1 and p.locator('#sheet [data-own]').count() == 1 and p.locator('#sheet a#sfr[href^="https://wa.me/?text="]').count() == 1 and p.locator('#sheet a.act[href^="https://wa.me/?text="]').count() == 0)
         p.locator('#sheet #pfav').click(); p.wait_for_timeout(400)
         check('a practitioner can be followed from their page', p.locator('#sheet #pfav[aria-pressed=true]').count() == 1 and p.locator('#hlist .pc .fvm').count() == 1)
         p.locator('#sheet #pfav').click(); p.wait_for_timeout(300)

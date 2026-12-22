@@ -1,9 +1,9 @@
 {
  "runs": {
   "Claude in chat": {
-   "at": "2026-12-22T21:08:32Z",
+   "at": "2026-12-22T21:52:29Z",
    "changed": 2,
-   "note": "Venue list page takes the towns from the place card"
+   "note": "The green WhatsApp button opens a chat with the host, with a message ready; sending to a friend is a link below"
   },
   "daily review": {
    "at": "2026-12-22T17:46:53Z",
