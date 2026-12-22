@@ -88,6 +88,15 @@
    "about": "Eco lodge in Tzununá. Yoga Monday to Saturday at 8 am (Q100, reserve first), a weaving morning on Wednesdays, and cacao and tüj ceremonies on Saturdays.",
    "schedule": "https://casaawanima.com/activities",
    "contact": "+502 3703 4224"
+  },
+  "Granja Tz'ikin": {
+   "about": "Permaculture farm above Tzununá with a restaurant. Farm tour on Fridays at 2 pm (Q200 with lunch), poker on Saturdays, pizza and open mic on Sundays.",
+   "schedule": "https://www.granjatzikin.com/experiencias",
+   "contact": "+502 5755 9000",
+   "places": [
+    "Granja Tzikin",
+    "Granja Tz’ikin"
+   ]
   }
  },
  "classes": [
@@ -2994,7 +3003,10 @@
    "contact": "+502 4101 6627",
    "blurb": "With Paras",
    "description": "With Paras. From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat"
+   "source": "Instagram @atitlanecoretreat",
+   "cancelled": [
+    "2026-12-22"
+   ]
   },
   {
    "host": "Atitlan Eco Retreat",
@@ -3030,7 +3042,10 @@
    "contact": "+502 4101 6627",
    "blurb": "With Luiz",
    "description": "With Luiz. From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat"
+   "source": "Instagram @atitlanecoretreat",
+   "cancelled": [
+    "2026-12-23"
+   ]
   },
   {
    "host": "Atitlan Eco Retreat",
@@ -3066,7 +3081,10 @@
    "contact": "+502 4101 6627",
    "blurb": "With Erin",
    "description": "With Erin. From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat"
+   "source": "Instagram @atitlanecoretreat",
+   "cancelled": [
+    "2026-12-24"
+   ]
   },
   {
    "host": "Atitlan Eco Retreat",
@@ -3138,7 +3156,10 @@
    "contact": "+502 4101 6627",
    "blurb": "With Livvy",
    "description": "With Livvy. From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat"
+   "source": "Instagram @atitlanecoretreat",
+   "cancelled": [
+    "2026-12-25"
+   ]
   },
   {
    "host": "Atitlan Eco Retreat",
@@ -3396,24 +3417,6 @@
    "host": "KEFI Collective",
    "place": "KEFI Collective",
    "town": "San Marcos",
-   "title": "Rope Open Gym",
-   "type": "other",
-   "days": [
-    "tue"
-   ],
-   "start": "14:00",
-   "end": "",
-   "price_q": "",
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Open gym time for rope",
-   "description": "Open gym time for rope at the Gathering Garden. From their weekly schedule on Instagram.",
-   "source": "Instagram @keficollective_"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "KEFI Collective",
-   "town": "San Marcos",
    "title": "Open Gym (Rope/Pole/Aerial)",
    "type": "other",
    "days": [
@@ -3426,42 +3429,6 @@
    "contact": "+502 4571 9999",
    "blurb": "Open gym for rope, pole and aerial",
    "description": "Open gym time for rope, pole and aerial at the Gathering Garden. From their weekly schedule on Instagram.",
-   "source": "Instagram @keficollective_"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "KEFI Collective",
-   "town": "San Marcos",
-   "title": "Aerial Dance",
-   "type": "other",
-   "days": [
-    "wed"
-   ],
-   "start": "14:00",
-   "end": "",
-   "price_q": "",
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "With Kaleesa",
-   "description": "With Kaleesa. From their weekly schedule on Instagram.",
-   "source": "Instagram @keficollective_"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "KEFI Collective",
-   "town": "San Marcos",
-   "title": "Aerial Acrobatics",
-   "type": "other",
-   "days": [
-    "wed"
-   ],
-   "start": "16:00",
-   "end": "",
-   "price_q": "",
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "With Kaleesa",
-   "description": "With Kaleesa. From their weekly schedule on Instagram.",
    "source": "Instagram @keficollective_"
   },
   {
@@ -3666,6 +3633,24 @@
    "blurb": "Watch local weavers at work",
    "description": "Local Kaqchikel women weave here. Visitors can watch and buy their pieces. No reservation needed.",
    "source": "casaawanima.com"
+  },
+  {
+   "host": "Granja Tz'ikin",
+   "place": "Granja Tz'ikin",
+   "town": "Tzununá",
+   "title": "Farm Tour",
+   "type": "other",
+   "days": [
+    "fri"
+   ],
+   "start": "14:00",
+   "end": "",
+   "price_q": 200,
+   "link": "https://www.granjatzikin.com/experiencias",
+   "contact": "+502 5755 9000",
+   "blurb": "Guided farm walk, then lunch",
+   "description": "A guided walk through the gardens, food forest, water systems and animals of this permaculture farm. About one hour, then lunch. Q200 per person, lunch included. Reserve on WhatsApp.",
+   "source": "granjatzikin.com"
   }
  ]
 }

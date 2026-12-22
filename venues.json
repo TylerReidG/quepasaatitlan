@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "venues": [
   {
    "name": "Eagle's Nest Atitlán",
@@ -208,7 +208,7 @@
    "capture": "WhatsApp group posts",
    "status": "In the app from WhatsApp posts only",
    "contact": "",
-   "note": "",
+   "note": "Checked 22 Dec 2026: its own event pages give the address KM 171, San Pablo La Laguna, on the road between San Pablo and San Marcos. To decide whether it belongs here.",
    "checked": "2026-12-20"
   },
   {
@@ -223,7 +223,7 @@
    "capture": "WhatsApp group posts",
    "status": "In the app from WhatsApp posts only",
    "contact": "+502 3719 5722",
-   "note": "Travel sites place Wachalal Lake Lodge in San Pedro La Laguna, outside this calendar's area. To confirm.",
+   "note": "Checked 22 Dec 2026: hotel listings that carry its own phone number give its address as San Pedro La Laguna. That is outside this calendar's area.",
    "checked": "2026-12-20"
   },
   {
@@ -475,7 +475,7 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Love%20Probiotics%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJg94nB8i1joURAO7BGAFCcT8",
    "maps_verified": true,
    "schedule": "",
-   "capture": "Instagram: weekly post; also WhatsApp group posts",
+   "capture": "Instagram: stories, weekly post; also WhatsApp group posts",
    "status": "In the app from Instagram",
    "contact": "+502 3737 5645",
    "note": "",
@@ -535,7 +535,7 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Casa%20Kula%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJa-vpAeW1joUR_XvjdFU8-Eo",
    "maps_verified": true,
    "schedule": "",
-   "capture": "Instagram: weekly post",
+   "capture": "Instagram: weekly post, stories",
    "status": "In the app from Instagram",
    "contact": "",
    "note": "",
@@ -610,11 +610,11 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Bambu%20Guest%20House%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "",
-   "capture": "Not found yet",
-   "status": "Not checked yet",
-   "contact": "",
-   "note": "",
-   "checked": "2026-12-20"
+   "capture": "No schedule posted online; classes come from WhatsApp group posts",
+   "status": "In the app from WhatsApp posts only",
+   "contact": "+502 3298 0158",
+   "note": "Looked on 22 Dec 2026: its site is for retreat groups and lists no timetable. Sauna and fire circle can be booked.",
+   "checked": "2026-12-22"
   },
   {
    "name": "Nova Yoga",
@@ -625,11 +625,11 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Nova%20Yoga%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "",
-   "capture": "Not found yet",
-   "status": "Not checked yet",
+   "capture": "No schedule posted online; retreats are sold one at a time on its site",
+   "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "",
-   "checked": "2026-12-20"
+   "note": "Looked on 22 Dec 2026: Nova Yoga is a retreat company based in North Carolina that rents venues in Tzununá for some retreats. It has no studio here and lists no dated retreat now.",
+   "checked": "2026-12-22"
   },
   {
    "name": "Sacha Center (One Light Tribe)",
@@ -655,11 +655,11 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Ix%20Balam%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "",
-   "capture": "",
-   "status": "Not checked yet",
-   "contact": "",
-   "note": "No public schedule found.",
-   "checked": "2026-12-20"
+   "capture": "Instagram: stories; single event pages on its website",
+   "status": "In the app from Instagram",
+   "contact": "+502 3026 8475",
+   "note": "Looked on 22 Dec 2026: no calendar page. An older page lists a Body Temple class on Tuesdays and Fridays at 10 am; not confirmed as still running, so it is not in the app.",
+   "checked": "2026-12-22"
   },
   {
    "name": "Casa Curativa",
@@ -685,11 +685,11 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Saasil%20Eco%20Retreat%20%2B%20Yoga%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "",
-   "capture": "Instagram only",
-   "status": "Not checked yet",
+   "capture": "No schedule posted online",
+   "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Its websites are expired.",
-   "checked": "2026-12-20"
+   "note": "Looked on 22 Dec 2026: its websites are expired. Travel listings suggest the property now runs as Atitlan Eco Retreat; not confirmed.",
+   "checked": "2026-12-22"
   },
   {
    "name": "Granja Tz'ikin",
@@ -699,12 +699,117 @@
    "instagram": "https://www.instagram.com/granjatzikin/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Granja%20Tz%27ikin%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
-   "schedule": "",
-   "capture": "WhatsApp group posts",
-   "status": "Not checked yet",
+   "schedule": "https://www.granjatzikin.com/experiencias",
+   "capture": "Text on its website: farm tour Fridays, poker Saturdays, pizza and open mic Sundays",
+   "status": "In the app, read automatically",
    "contact": "+502 5755 9000",
-   "note": "Sunday Jungle Jazz Jam comes from WhatsApp posts. Its own events page lists nothing yet.",
-   "checked": ""
+   "note": "The Friday farm tour is in the app. Its site gives no start time for the Saturday and Sunday nights; the Sunday Jungle Jazz Jam comes from WhatsApp posts.",
+   "checked": "2026-12-22"
+  },
+  {
+   "name": "Xibalbá Community Art Studio",
+   "town": "Tzununá",
+   "kind": "Art studio, workshops",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Xibalb%C3%A1%20Community%20Art%20Studio%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "https://www.instagram.com/trececielos.atitlan/",
+   "capture": "Weekly picture on the Trece Cielos Instagram; also WhatsApp group posts",
+   "status": "In the app from Instagram",
+   "contact": "+502 4098 8123",
+   "note": "Works at the cafe Trece Cielos. Its sessions are listed in the app under Trece Cielos. No own page found on 22 Dec 2026.",
+   "checked": "2026-12-22"
+  },
+  {
+   "name": "Casa AMMALA / MUSE / MULTIKULTI",
+   "town": "San Marcos",
+   "kind": "Lessons venue",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Casa%20Ammala%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
+   "capture": "No schedule posted online",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "Looked on 22 Dec 2026: nothing confirmed online under these names. A WhatsApp post names it as a place for guitar lessons.",
+   "checked": "2026-12-22"
+  },
+  {
+   "name": "Elephant Library (above Nectar)",
+   "town": "San Marcos",
+   "kind": "Library, reading circle",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Elephant%20Library%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
+   "capture": "Notice-board poster only",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "Looked on 22 Dec 2026: no own page found. A poster lists a reading circle on Mondays, with no start time.",
+   "checked": "2026-12-22"
+  },
+  {
+   "name": "Casa Surya",
+   "town": "Tzununá",
+   "kind": "Rental house, spa days",
+   "website": "https://www.suryaflow.com/casa-surya",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Casa%20Surya%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
+   "capture": "No timetable; spa days by appointment",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "Looked on 22 Dec 2026: a private house with spa days by appointment. Its owner's retreats are held at Casa Kula. Its Instagram is not confirmed.",
+   "checked": "2026-12-22"
+  },
+  {
+   "name": "Echo Sanctuary",
+   "town": "Tzununá",
+   "kind": "Music production retreats",
+   "website": "https://echo-sanctuary.com/",
+   "instagram": "https://www.instagram.com/echo.sanctuary/",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Echo%20Sanctuary%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "https://echo-sanctuary.com/",
+   "capture": "Retreat dates as text on its website",
+   "status": "In the app from WhatsApp posts only",
+   "contact": "+33 6 50 19 31 31",
+   "note": "A programme held at Granja Tz'ikin twice a year. The immersion of 15 to 21 February 2027 is in the app.",
+   "checked": "2026-12-22"
+  },
+  {
+   "name": "Taiji Tao Temple (Taui Tao Temple)",
+   "town": "San Marcos",
+   "kind": "Practice hall",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Taiji%20Tao%20Temple%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
+   "capture": "No schedule posted online; teachers announce their own classes",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "Looked on 22 Dec 2026: no own page. Posters spell it Taui Tao Temple. A poster lists a Monday dance class here.",
+   "checked": "2026-12-22"
+  },
+  {
+   "name": "Moonfish",
+   "town": "San Marcos",
+   "kind": "Cafe, meeting point",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Moonfish%20Cafe%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
+   "capture": "No schedule posted online",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "Looked on 22 Dec 2026: a cafe on the main street. Posters name it as the meeting point for Spanish classes.",
+   "checked": "2026-12-22"
   }
  ]
 }

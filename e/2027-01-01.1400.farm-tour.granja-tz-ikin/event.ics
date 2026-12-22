@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.1400.farm-tour.granja-tz-ikin@quepasaatitlan.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000Z
+DTEND:20270101T210000Z
+SUMMARY:Farm Tour
+LOCATION:Granja Tz'ikin\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:A guided walk through the gardens\, food forest\, water sy
+ stems and animals of this permaculture farm. About one hour\, then lun
+ ch. Q200 per person\, lunch included. Reserve on WhatsApp.\nPrice: Q20
+ 0\nHost: Granja Tz'ikin\nhttps://www.granjatzikin.com/experiencias\nht
+ tps://quepasaatitlan.com/e/2027-01-01.1400.farm-tour.granja-tz-ikin/\n
+ From Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
