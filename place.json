@@ -37,7 +37,24 @@
   "sheet_name": "Qué Pasa inbox",
   "sheet_id": "1Sp27DGwpKIaNw4U7oKCUJYuLLK73P0wSHUPk0Gi3SzY",
   "visitor_counter": "quepasaatitlan",
-  "whatsapp_groups": ["LAKE ATITLAN - Events, Services, Jobs & Offerings!"],
-  "area_note": "Only events in San Marcos La Laguna and Tzununá belong. Events in other towns on the lake are left out."
+  "whatsapp_groups": [
+   "LAKE ATITLAN - Events, Services, Jobs & Offerings!"
+  ],
+  "area_note": "Only events in San Marcos La Laguna and Tzununá belong. Events in other towns on the lake are left out.",
+  "area": "Lake Atitlán",
+  "other_towns": [
+   "Panajachel",
+   "San Pedro",
+   "San Juan",
+   "San Pablo",
+   "Santa Cruz",
+   "Jaibalito",
+   "Santiago",
+   "Santa Catarina",
+   "San Antonio",
+   "Sololá",
+   "Antigua",
+   "Guatemala City"
+  ]
  }
 }

@@ -20,7 +20,10 @@ the line under the name in both languages, phrase rules that name a local venue,
 - In the app use `PLACE`, `TOWNS`, `townFull()`, `SYM`; in a tool use `load_card()` from `tools/place.py`. Never write a place's words into shared files.
 - A second place is built by copying the app and tools, giving it its own `place.json` and data files, and running `tools/place.py`.
   `tools/flows.py URL --card path/to/place.json` walks through that place's site.
-- Still to do: the scan instructions in `tasks/` name this place directly; the header drawing (three peaks over water) is the same for every place.
+- `places.json` lists every place. This repository is the first place and the master copy. The scheduled runner works through all places, one after the other.
+- `tasks/` is shared too. Its files use words such as TOWNS and SITE for the card's values (explained in `tasks/runner.md`). Only `tasks/local.md` differs per place.
+- `tools/sync.py <master clone> <other clone>` brings the shared files into another place; `tools/save.py ... --shared <master clone>` saves them there and refuses any file that is not exactly the master's.
+- The header drawing (three peaks over water) is the same for every place.
 
 ## The app
 

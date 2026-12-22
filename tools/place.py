@@ -74,6 +74,13 @@ def stamp(s, c):
     return s
 
 
+def stamp_venues(s, c):
+    """The venue master list page names the towns in one spot."""
+    names = [t['full'] for t in c['towns']]
+    towns = names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1]
+    return re.sub(r'<!--P:venue_towns-->.*?<!--/P-->', lambda m: '<!--P:venue_towns-->' + html.escape(towns, quote=False) + '<!--/P-->', s, flags=re.S)
+
+
 def leftovers(s, c):
     """Words of this place that are written in the app outside the card's own spots."""
     t = re.sub(r'const PLACE=/\*PLACE\*/.*?/\*END\*/;', '', s, flags=re.S)
@@ -108,9 +115,7 @@ def main():
     # the venue master list page names the towns in one spot
     vp = os.path.join(APP, 'venues.html')
     v_old = open(vp, encoding='utf-8').read() if os.path.exists(vp) else ''
-    names = [t['full'] for t in c['towns']]
-    towns = names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1]
-    v_new = re.sub(r'<!--P:venue_towns-->.*?<!--/P-->', lambda m: '<!--P:venue_towns-->' + html.escape(towns, quote=False) + '<!--/P-->', v_old, flags=re.S)
+    v_new = stamp_venues(v_old, c)
     mp = os.path.join(APP, 'manifest.webmanifest')
     man = json.dumps(manifest(c), ensure_ascii=False, indent=1)
     old_man = open(mp, encoding='utf-8').read() if os.path.exists(mp) else ''

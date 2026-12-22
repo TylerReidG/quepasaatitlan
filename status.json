@@ -1,9 +1,9 @@
 {
  "runs": {
   "Claude in chat": {
-   "at": "2026-12-22T21:52:29Z",
-   "changed": 2,
-   "note": "The green WhatsApp button opens a chat with the host, with a message ready; sending to a friend is a link below"
+   "at": "2026-12-22T22:01:55Z",
+   "changed": 12,
+   "note": "One runner for many places: job files read the place card, lake details in tasks/local.md, tools/sync.py"
   },
   "daily review": {
    "at": "2026-12-22T17:46:53Z",

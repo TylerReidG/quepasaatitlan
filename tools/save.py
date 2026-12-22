@@ -2,6 +2,7 @@
 """Qué Pasa: the one command that checks, builds and saves a change to the site.
 
     python3 -I tools/save.py "<task name>" "<one line: what changed>" [--code] [--dry]
+    python3 -I tools/save.py "shared update" "<one line>" --shared <clone of the first place>
 
 Run it in a clone of the site's repository after editing the data files in the clone's root folder. It:
   1. checks that every data file is valid and has not shrunk by accident, that every event is in a town on the place card
@@ -90,7 +91,7 @@ def check_data():
         floor = a if name == 'venues.json' else a * 0.6 if name in ('events.json', 'events-web.json', 'schedules.json') else a * 0.8
         if a >= 5 and b < floor:
             stop(1, f'{name} went from {a} to {b} entries. That looks like lost data, so nothing was saved. If it is right, save in two smaller steps.')
-    if len(got['events.json']) < 1:
+    if len(got['events.json']) < 1 and head('events.json'):
         stop(1, 'events.json holds no event')
     towns = set(TOWNS) | {''}
     bad = [str(e.get('title'))[:40] for e in got['events.json'] + got['events-web.json'] if isinstance(e, dict) and str(e.get('town', '')) not in towns]
@@ -108,7 +109,12 @@ def changed_paths():
 
 
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    av, master = sys.argv[1:], None
+    if '--shared' in av:
+        i = av.index('--shared')
+        master = os.path.abspath(av[i + 1]) if len(av) > i + 1 else stop(1, 'give the clone of the first place after --shared')
+        del av[i:i + 2]
+    args = [a for a in av if not a.startswith('--')]
     if len(args) < 2:
         stop(1, 'give the task name and a one-line note')
     task, note = args[0][:60], ' '.join(args[1].split())[:300]
@@ -137,7 +143,15 @@ def main():
         stop(1, 'the share pages could not be built: ' + (r.stderr or r.stdout).strip()[-300:])
     paths = changed_paths()
     # tasks/ holds Tyler's saved instructions for the scheduled tasks: only the chat with Tyler may change them, never a scheduled run
-    wrong = [p for p in paths if not (DATA_OK.search(p) or (code and CODE_OK.search(p)) or (code and task == 'Claude in chat' and re.search(r'^tasks/[a-z-]+\.md$|^place\.json$|^manifest\.webmanifest$|^tools/README\.md$|^\.gitignore$', p)))]
+    wrong = [p for p in paths if not (DATA_OK.search(p) or (code and CODE_OK.search(p)) or (code and task == 'Claude in chat' and re.search(r'^tasks/[a-z-]+\.md$|^places?\.json$|^CNAME$|^hostform\.json$|^analytics\.json$|^manifest\.webmanifest$|^tools/README\.md$|^\.gitignore$', p)))]
+    if wrong and master:
+        # shared files may come in only when they are exactly those of the first place, with this place's card written in
+        import sync
+        if git('remote', 'get-url', 'origin').stdout.strip() == subprocess.run(['git', '-C', master, 'remote', 'get-url', 'origin'], capture_output=True, text=True).stdout.strip():
+            stop(4, '--shared needs the clone of another place')
+        _, differ, gone = sync.differences(master, ROOT)
+        ok = set(sync.shared(master)) - set(differ) | {'manifest.webmanifest'}
+        wrong = [p for p in wrong if p not in ok and not (not os.path.exists(os.path.join(ROOT, p)) and p.split('/')[0] in sync.FOLDERS and p not in sync.OWN and p not in sync.shared(master))]
     if wrong:
         stop(4, 'this run may not change: ' + ', '.join(wrong[:8]) + '. Put those files back (git checkout -- <file>, or delete a new file) and run again.')
     real = [p for p in paths if p != 'status.json' and not p.startswith('e/') and p != '404.html']

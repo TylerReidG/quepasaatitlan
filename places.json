@@ -1,0 +1,15 @@
+{
+ "about": "Every Qué Pasa place, in order. The first is the master copy of the app, the tools and the job files. status: live, draft (worked on, not public) or off.",
+ "places": [
+  {
+   "slug": "atitlan",
+   "store": "TylerReidG/quepasaatitlan",
+   "status": "live"
+  },
+  {
+   "slug": "valle-sagrado",
+   "store": "TylerReidG/quepasavallesagrado",
+   "status": "off"
+  }
+ ]
+}
