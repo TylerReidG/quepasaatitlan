@@ -97,6 +97,23 @@
     "Granja Tzikin",
     "Granja Tz’ikin"
    ]
+  },
+  "Eco Hotel La Paz": {
+   "about": "Hotel with a yoga hall and palapa where visiting teachers give classes and workshops."
+  },
+  "Shamana Yoga Retreat Center": {
+   "about": "Yoga retreat centre with cacao kirtans and drop-in classes by visiting teachers.",
+   "schedule": "https://www.shamana-atitlan.com/",
+   "places": [
+    "Shamana"
+   ]
+  },
+  "Taiji Tao Temple": {
+   "about": "Hall in San Marcos where teachers announce their own classes."
+  },
+  "Sacha Center": {
+   "about": "Retreat centre of One Light Tribe, with a weekly drop-in clinic.",
+   "schedule": "https://onelighttribe.com/sacha-center/"
   }
  },
  "classes": [
@@ -3651,6 +3668,120 @@
    "blurb": "Guided farm walk, then lunch",
    "description": "A guided walk through the gardens, food forest, water systems and animals of this permaculture farm. About one hour, then lunch. Q200 per person, lunch included. Reserve on WhatsApp.",
    "source": "granjatzikin.com"
+  },
+  {
+   "host": "Eco Hotel La Paz",
+   "place": "Eco Hotel La Paz",
+   "town": "San Marcos",
+   "title": "Dynamics in Constellation Work",
+   "type": "workshop",
+   "days": [
+    "mon"
+   ],
+   "start": "10:30",
+   "end": "12:00",
+   "price_q": 100,
+   "link": "",
+   "contact": "+502 4047 4376",
+   "blurb": "With Kun",
+   "description": "With Kun, at the palapa. A workshop on work, life changes and challenges. Register before you come.",
+   "source": "a poster in town",
+   "seen": "2026-12-21"
+  },
+  {
+   "host": "Taiji Tao Temple",
+   "place": "Taiji Tao Temple",
+   "town": "San Marcos",
+   "title": "Dance Mandala",
+   "type": "dance",
+   "days": [
+    "mon"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "price_q": 100,
+   "link": "",
+   "contact": "+32 499 41 41 13",
+   "blurb": "With Sarine Arslanian",
+   "description": "With Sarine Arslanian. A guided free-flow dance meditation. Sliding scale, Q100 to Q150.",
+   "source": "a poster in town",
+   "seen": "2026-12-21"
+  },
+  {
+   "host": "Shamana Yoga Retreat Center",
+   "place": "Shamana Yoga Retreat Center",
+   "town": "San Marcos",
+   "title": "Yogalates: Pilates and Yoga",
+   "type": "yoga",
+   "days": [
+    "tue"
+   ],
+   "start": "09:00",
+   "end": "10:15",
+   "price_q": 100,
+   "link": "",
+   "contact": "+352 691 265 504",
+   "blurb": "With Margaux",
+   "description": "With Margaux. Yoga and classical Pilates, with yin movements to close.",
+   "source": "a poster in town",
+   "seen": "2026-12-21"
+  },
+  {
+   "host": "Shamana Yoga Retreat Center",
+   "place": "Shamana Yoga Retreat Center",
+   "town": "San Marcos",
+   "title": "Yogalates: Pilates and Yoga",
+   "type": "yoga",
+   "days": [
+    "fri"
+   ],
+   "start": "09:00",
+   "end": "10:15",
+   "price_q": 100,
+   "link": "",
+   "contact": "+352 691 265 504",
+   "blurb": "With Margaux",
+   "description": "With Margaux. Yoga and classical Pilates, with yin movements to close.",
+   "source": "a poster in town",
+   "seen": "2026-12-21"
+  },
+  {
+   "host": "Sacha Center",
+   "place": "Sacha Center",
+   "town": "San Marcos",
+   "title": "AcuDetox Drop-in Clinic",
+   "type": "healing",
+   "days": [
+    "tue"
+   ],
+   "start": "11:00",
+   "end": "13:00",
+   "price_q": 111,
+   "link": "",
+   "contact": "",
+   "blurb": "Ear acupuncture, drop in",
+   "description": "Weekly ear acupuncture clinic by Ready 4 Change Wellness. Arrive before 12:30 pm.",
+   "source": "a poster in town",
+   "seen": "2026-12-21"
+  },
+  {
+   "host": "Eco Hotel La Paz",
+   "place": "Eco Hotel La Paz",
+   "town": "San Marcos",
+   "title": "Inner Dance and Reiki",
+   "type": "healing",
+   "days": [
+    "fri"
+   ],
+   "start": "13:30",
+   "end": "15:30",
+   "price_q": 100,
+   "link": "",
+   "contact": "+32 499 41 41 13",
+   "blurb": "With Maurits and Sarine",
+   "description": "With Maurits and Sarine. A sound meditation lying down, with Reiki. Sliding scale, Q100 to Q200.",
+   "source": "a poster in town",
+   "seen": "2026-12-21"
   }
  ]
 }

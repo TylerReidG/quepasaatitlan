@@ -13,20 +13,22 @@ every text that still has no Spanish, one per line after "MISSING es|". Whoever 
 into es.json. With --check it changes nothing and exits 1 when something is missing.
 """
 import json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode = True
+from place import load_card
+PLACE = load_card(next((a for a in sys.argv[1:] if not a.startswith('--')), None))
+SYM, CUR = PLACE['currency']['symbol'], r'\b' + PLACE['currency']['find']
 
 RULES = [  # the same fixed phrases the hosts' timetables are written with
     (r'^With ', 'Con '), (r' with ', ' con '), (r'\bBook on their page\.', 'Reserva en su página.'),
     (r'\bGuests staying there join free\.', 'Gratis para quienes se hospedan ahí.'), (r'\bMain Platform\b', 'Plataforma principal'),
     (r'^Sauna session$', 'Sesión de sauna'), (r'^Sauna\. ', 'Sauna. '), (r'^Rooftop class\b', 'Clase en la azotea'), (r'\bCash only\.', 'Solo efectivo.'),
-    (r'\bAt the Gathering Garden, inside Unicorn Reborn\.', 'En el Gathering Garden, dentro de Unicorn Reborn.'),
-    (r'\bMessage KEFI on WhatsApp to reserve\.', 'Escribe a KEFI por WhatsApp para reservar.'),
     (r'\bRooftop shala\. Drop in, no reservation needed\.', 'Shala en la azotea. Llega sin reservar.'),
     (r'\b75 minutes of class, then 30 minutes of open mat\.', '75 minutos de clase y luego 30 minutos de práctica libre.'),
-    (r'\bAsk KEFI where the group meets\.', 'Pregunta a KEFI dónde se reúne el grupo.'), (r'\bQ(\d+) to Q(\d+)\b', r'Q\1 a Q\2'),
+    (CUR + r'(\d+) to ' + CUR + r'(\d+)\b', SYM.replace('\\', '\\\\') + r'\1 a ' + SYM.replace('\\', '\\\\') + r'\2'),
     (r'^(Con [^.]*?) and ', r'\1 y '), (r'^(Con [^.]*?) & ', r'\1 y '), (r'\bFrom their weekly schedule on Instagram\.', 'De su horario semanal en Instagram.'),
-    (r"\bOn Del Lago's lakefront yoga platform\.", 'En la plataforma de yoga de Del Lago, frente al lago.'),
-    (r' on the lake platform$', ' en la plataforma del lago'), (r'\bSecret Garden - Upper\b', 'Secret Garden (arriba)'), (r'\. Free\. ', '. Gratis. '),
-]
+    (r'\. Free\. ', '. Gratis. '),
+] + [(p[0], p[2]) for p in PLACE.get('phrases', [])]  # the phrases that name a venue of this place come from its card
 # a text is "built from fixed phrases" when nothing English is left after the rules and the names are taken out
 LEFT = re.compile(r'\b(the|with|and|of|for|to|at|on|in|is|are|by|from|class|free|only|their|your|no|ask|bring|book|open|join|each|every|day|night|morning)\b', re.I)
 

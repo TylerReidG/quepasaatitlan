@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.1330.inner-dance-and-reiki.eco-hotel-la-p@quepasaatitla
+ n.com
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T193000Z
+DTEND:20261225T213000Z
+SUMMARY:Inner Dance and Reiki
+LOCATION:Eco Hotel La Paz\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Maurits and Sarine. A sound meditation lying down\, w
+ ith Reiki. Sliding scale\, Q100 to Q200.\nPrice: Q100\nHost: Eco Hotel
+  La Paz\nhttps://quepasaatitlan.com/e/2026-12-25.1330.inner-dance-and-
+ reiki.eco-hotel-la-p/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,43 @@
+{
+ "slug": "atitlan",
+ "title": "Qué Pasa San Marcos",
+ "domain": "quepasaatitlan.com",
+ "description": "All events in San Marcos La Laguna and Tzununá, Lake Atitlán, in one calendar.",
+ "tagline": {
+  "en": "San Marcos and Tzununá, Lake Atitlán",
+  "es": "San Marcos y Tzununá, Lago de Atitlán"
+ },
+ "towns": [
+  {"name": "San Marcos", "full": "San Marcos La Laguna", "match": "san marcos", "map": [14.7242, -91.26, 16]},
+  {"name": "Tzununá", "full": "Tzununá", "match": "tzunun", "map": [14.7335, -91.244, 15]}
+ ],
+ "region": "Sololá, Guatemala",
+ "tz": "America/Guatemala",
+ "utc_offset_hours": -6,
+ "currency": {"symbol": "Q", "name": "quetzales", "find": "Q"},
+ "phone_example": "+502 5555 0000",
+ "day_sign": "nawal",
+ "group": {
+  "name": "LAKE ATITLAN - Events, Services, Jobs & Offerings!",
+  "lead": {
+   "en": "Free to list. Events come in through the lake's WhatsApp events group.",
+   "es": "Publicar es gratis. Los eventos llegan por el grupo de WhatsApp de eventos del lago."
+  }
+ },
+ "phrases": [
+  ["\\bAt the Gathering Garden, inside Unicorn Reborn\\.", "g", "En el Gathering Garden, dentro de Unicorn Reborn."],
+  ["\\bMessage KEFI on WhatsApp to reserve\\.", "g", "Escribe a KEFI por WhatsApp para reservar."],
+  ["\\bAsk KEFI where the group meets\\.", "g", "Pregunta a KEFI dónde se reúne el grupo."],
+  ["\\bOn Del Lago's lakefront yoga platform\\.", "g", "En la plataforma de yoga de Del Lago, frente al lago."],
+  [" on the lake platform$", "", " en la plataforma del lago"],
+  ["\\bSecret Garden - Upper\\b", "", "Secret Garden (arriba)"]
+ ],
+ "ops": {
+  "about": "Settings the scheduled runs use. They are not copied into the app.",
+  "sheet_name": "Qué Pasa inbox",
+  "sheet_id": "1Sp27DGwpKIaNw4U7oKCUJYuLLK73P0wSHUPk0Gi3SzY",
+  "visitor_counter": "quepasaatitlan",
+  "whatsapp_groups": ["LAKE ATITLAN - Events, Services, Jobs & Offerings!"],
+  "area_note": "Only events in San Marcos La Laguna and Tzununá belong. Events in other towns on the lake are left out."
+ }
+}

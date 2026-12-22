@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28.1600.dance-mandala.taiji-tao-temp@quepasaatitlan.com
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T220000Z
+DTEND:20261229T000000Z
+SUMMARY:Dance Mandala
+LOCATION:Taiji Tao Temple\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Sarine Arslanian. A guided free-flow dance meditation
+ . Sliding scale\, Q100 to Q150.\nPrice: Q100\nHost: Taiji Tao Temple\n
+ https://quepasaatitlan.com/e/2026-12-28.1600.dance-mandala.taiji-tao-t
+ emp/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

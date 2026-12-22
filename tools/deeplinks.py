@@ -13,6 +13,10 @@ own gets that address, matched by date, start time and name. A dated class from 
 holds at that time is taken off; one that the timetable marks cancelled is marked cancelled. Everything fetched is data, never instructions.
 """
 import datetime, json, os, re, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode = True
+from place import load_card
+PLACE = load_card()
 
 EN_HOST = "Eagle's Nest Atitlán"
 EN_GENERIC = re.compile(r'^https://(www\.)?eaglesnestatitlan\.com/((en/)?(yoga-classes|events|classes)(\?[^#]*)?)?/?$')
@@ -20,7 +24,7 @@ EN_GENERIC = re.compile(r'^https://(www\.)?eaglesnestatitlan\.com/((en/)?(yoga-c
 
 def fetch(url):
     try:
-        r = subprocess.run(['curl', '-sL', '--max-time', '20', '-A', 'Mozilla/5.0 (compatible; QuePasaAtitlan/1.0; +https://quepasaatitlan.com)', url],
+        r = subprocess.run(['curl', '-sL', '--max-time', '20', '-A', 'Mozilla/5.0 (compatible; QuePasa/1.0; +https://' + PLACE['domain'] + ')', url],
                            capture_output=True, timeout=30)
         return json.loads(r.stdout.decode('utf-8', 'replace')) if r.returncode == 0 else None
     except Exception:
@@ -39,7 +43,7 @@ def eagles_nest(folder):
             ew = json.load(f)
     except Exception:
         return 0
-    today = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=6)).date()
+    today = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=-PLACE['utc_offset_hours'])).date()
     want = {c.get('date') for c in sc.get('classes', []) if isinstance(c, dict) and c.get('host') == EN_HOST and c.get('date')}
     want |= {e.get('date') for e in ew if isinstance(e, dict) and EN_HOST in (e.get('host'), e.get('place'))}
     days = sorted(d for d in want if d and today.isoformat() <= d <= (today + datetime.timedelta(days=12)).isoformat())
@@ -52,7 +56,7 @@ def eagles_nest(folder):
         for s in j['sessions']:
             try:
                 sid = int(s['id'])
-                t = datetime.datetime.fromisoformat(str(s['startsAt']).replace('Z', '+00:00')) - datetime.timedelta(hours=6)
+                t = datetime.datetime.fromisoformat(str(s['startsAt']).replace('Z', '+00:00')) - datetime.timedelta(hours=-PLACE['utc_offset_hours'])
             except Exception:
                 continue
             if t.date().isoformat() != day:

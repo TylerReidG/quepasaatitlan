@@ -1,6 +1,6 @@
 """Qué Pasa user-flow audit. Walks the app the way a visitor does, at phone size with touch input.
 
-    python3 flows.py URL            e.g. http://127.0.0.1:8931/  or  https://quepasaatitlan.com/
+    python3 flows.py URL            e.g. http://127.0.0.1:8931/  or  the live site   [--card OTHER/place.json]
 
 Prints one line per check (PASS / FAIL) and exits 1 if any check fails.
 """
@@ -8,6 +8,13 @@ import sys, re, datetime, zoneinfo
 from playwright.sync_api import sync_playwright
 
 URL = sys.argv[1]
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode = True
+from place import load_card
+_card = sys.argv[sys.argv.index('--card') + 1] if '--card' in sys.argv else None
+PLACE = load_card(_card)  # the place card: the walk-through uses the place's own web address and clock
+DOMAIN, TZ = PLACE['domain'], PLACE['tz']
 import glob
 _found = sorted(glob.glob('/opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell'))
 CHROME = _found[-1] if _found else None   # None: let Playwright use its own installed Chromium
@@ -27,7 +34,7 @@ with sync_playwright() as pw:
     px = os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy')
     b = pw.chromium.launch(executable_path=CHROME, args=['--no-proxy-server'] if local else [], proxy=None if local or not px else {'server': px})
     c = b.new_context(viewport={'width': 390, 'height': 664}, device_scale_factor=2, is_mobile=True, has_touch=True,
-                      user_agent=UA, timezone_id='America/Guatemala', ignore_https_errors=not local)
+                      user_agent=UA, timezone_id=TZ, ignore_https_errors=not local)
     p = c.new_page()
     errors, failed = [], []
     p.on('pageerror', lambda e: errors.append(str(e)[:200]))
@@ -52,7 +59,7 @@ with sync_playwright() as pw:
 
     # Tap the first event of a day. A card that lies partly under another comes to the front first, so it gets a second tap.
     TAP = "(i)=>{const d=document.querySelectorAll('.day')[i];d.querySelector('.body .ev').click();const f=d.querySelector('.body .ev.front');if(f&&document.querySelector('#sheet').hidden)f.click()}"
-    today = datetime.datetime.now(zoneinfo.ZoneInfo('America/Guatemala'))
+    today = datetime.datetime.now(zoneinfo.ZoneInfo(TZ))
     p.goto(URL, wait_until='networkidle')
     p.wait_for_timeout(1200)
 
@@ -230,7 +237,7 @@ with sync_playwright() as pw:
 
     # 9. Add event
     p.locator('nav.tabs a[data-v=submit]').click(); p.wait_for_timeout(400)
-    check('Add event page explains how to list an event', p.locator('#submit .steps').is_visible() and not p.locator('#f-date').is_visible())
+    check('Add event page explains how to list an event', p.locator('#submit .steps').is_visible() and p.locator('#posb').is_visible() and p.locator('#f-date').is_visible() and p.locator('#f-web').bounding_box()['x'] < -1000)
     p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(400)
     p.locator('#today').click(); p.wait_for_timeout(600)
     s = state(); check('back on the calendar, Today returns to today', s['i'] == s0['i'] and s['inView'], s)
@@ -254,7 +261,7 @@ with sync_playwright() as pw:
         wa = p.locator('#sheet #swa').get_attribute('href') or ''
         from urllib.parse import unquote
         import re as _re
-        mk = _re.search(r'quepasaatitlan\.com/e/([a-z0-9.-]+)/', unquote(wa))
+        mk = _re.search(_re.escape(DOMAIN) + r'/e/([a-z0-9.-]+)/', unquote(wa))
         key = mk.group(1) if mk else ''
         check('an event has a WhatsApp share link that names the event', wa.startswith('https://wa.me/?text=') and len(key) > 12, wa[:80])
         vis = p.evaluate("(()=>{const a=document.querySelector('#sheet a.act.wa#swa');if(!a)return null;const r=a.getBoundingClientRect();return [Math.round(r.height),a.innerText.trim(),getComputedStyle(a).backgroundColor]})()")
@@ -286,6 +293,33 @@ with sync_playwright() as pw:
         p.evaluate("document.querySelector('#hlist details[open] [data-own]').click()"); p.wait_for_timeout(400)
         check('a venue page offers "Is this yours? Update it" (nothing is sent by this audit)', p.locator('#hf #hfu #hu-note').count() == 1)
         p.evaluate("document.querySelector('#hfx')&&document.querySelector('#hfx').click()"); p.wait_for_timeout(300)
+    # What people send in: every form is filled in and "sent", but the posts are caught here, so nothing reaches the inbox.
+    if p.evaluate("!document.querySelector('#posb').hidden"):
+        import io, json as _json
+        from urllib.parse import parse_qs
+        from PIL import Image as _Im
+        sent = []
+        p.route('**/formResponse', lambda r: (sent.append([v[0] for v in parse_qs(r.request.post_data or '').values()]), r.fulfill(status=200, body='ok')))
+        buf = io.BytesIO(); _Im.effect_noise((1500, 1100), 40).convert('RGB').save(buf, 'JPEG')
+        pic = {'name': 'a.jpg', 'mimeType': 'image/jpeg', 'buffer': buf.getvalue()}
+        p.locator('nav.tabs a[data-v=hosts]').click(); p.wait_for_timeout(300)
+        p.evaluate("document.querySelector('#haddb').click()"); p.wait_for_timeout(300)
+        p.fill('#hf-name', 'Audit test'); p.fill('#hf-ig', '@audit.test'); p.select_option('#hf-where', index=2); p.set_input_files('#hf-pics', [pic])
+        p.evaluate("document.querySelector('#hff button[type=submit]').click()"); p.wait_for_selector('#hfok', timeout=30000)
+        last = _json.loads(sent[-1][3]) if sent else {}
+        check('a venue can send its page, where it posts its schedule, and pictures', last.get('instagram', '').endswith('/audit.test/') and last.get('schedule') and len(last.get('pics', [])) == 1 and any(x[0].startswith('PICTURE:') for x in sent), last)
+        p.evaluate("document.querySelector('#hfok').click()"); sent.clear()
+        p.locator('nav.tabs a').last.click(); p.wait_for_timeout(300)
+        p.evaluate("document.querySelector('#posb').click()"); p.wait_for_timeout(200); p.set_input_files('#hp-pics', [pic])
+        p.evaluate("document.querySelector('#hfp button[type=submit]').click()"); p.wait_for_selector('#hfok', timeout=30000)
+        check('a photo of a poster can be sent', bool(sent) and sent[-1][0].startswith('POSTER:') and len(_json.loads(sent[-1][3])['pics']) == 1, sent[-1:] )
+        p.evaluate("document.querySelector('#hfok').click()"); sent.clear()
+        for k, v in (('title', 'Audit event'), ('date', (datetime.datetime.now(zoneinfo.ZoneInfo(TZ)).date() + datetime.timedelta(days=5)).isoformat()), ('start', '18:00'), ('place', 'Audit'), ('desc', 'Test'), ('host', 'Audit'), ('wa', '+502 5555 0000')):
+            p.fill('#f-' + k, v)
+        p.evaluate("document.querySelector('#form button[type=submit]').click()"); p.wait_for_timeout(600)
+        check('an event can be sent in, and a blank price stays blank', bool(sent) and sent[-1][0] == 'EVENT: Audit event' and _json.loads(sent[-1][3]).get('price') == '', sent[-1:])
+        p.unroute('**/formResponse')
+        p.locator('nav.tabs a[data-v=hosts]').click(); p.wait_for_timeout(300)
     # Venue pictures: a venue that has pictures shows them, and they load
     pk = p.evaluate("fetch('photos.json',{cache:'no-store'}).then(r=>r.json()).then(j=>Object.keys(j).filter(k=>Array.isArray(j[k])&&j[k].length)).catch(()=>[])")
     shown = [n for n in pk if p.evaluate("n=>[...document.querySelectorAll('#hlist details.host')].some(d=>d.dataset.h===n)", n)]
@@ -373,7 +407,7 @@ with sync_playwright() as pw:
 
         def phone(ua):
             cx = b.new_context(viewport={'width': 390, 'height': 664}, device_scale_factor=2, is_mobile=True, has_touch=True, user_agent=ua,
-                               timezone_id='America/Guatemala', ignore_https_errors=not local, accept_downloads=True)
+                               timezone_id=TZ, ignore_https_errors=not local, accept_downloads=True)
             cx.add_init_script("try{localStorage.setItem('qp-on','1')}catch(e){}")
             q = cx.new_page(); q.on('pageerror', lambda e: errors.append('calendar: ' + str(e)[:200]))
             return cx, q
@@ -418,12 +452,12 @@ with sync_playwright() as pw:
         ca, q = phone(UA_APP); n = fill(q)
         q.locator('#mlist #mics').click(); q.wait_for_timeout(400)
         href = q.evaluate("(document.querySelector('#sheet #calsaf')||document.body).getAttribute('href')") or ''
-        check('My list, Apple Calendar in the home-screen app: a button opens the list in Safari', href.startswith('x-safari-https://quepasaatitlan.com/#my=') and href.endswith('&cal=1') and q.locator('#sheet .glist li').count() == n, href[:80])
+        check('My list, Apple Calendar in the home-screen app: a button opens the list in Safari', href.startswith('x-safari-https://' + DOMAIN + '/#my=') and href.endswith('&cal=1') and q.locator('#sheet .glist li').count() == n, href[:80])
         q.locator('#shx').click(); q.wait_for_timeout(200)
         q.locator('#mlist .mi').first.click(); q.wait_for_timeout(400)
         q.evaluate("document.querySelector('#sheet #pcal').hidden=false"); q.locator('#sheet #ics').click(); q.wait_for_timeout(400)
         href = q.evaluate("(document.querySelector('#sheet #calsaf')||document.body).getAttribute('href')") or ''
-        check('an event page, Apple Calendar in the home-screen app: a button opens that event\'s calendar file in Safari', re.fullmatch(r'x-safari-https://quepasaatitlan\.com/e/[a-z0-9.-]+/event\.ics', href) is not None, href[:90])
+        check('an event page, Apple Calendar in the home-screen app: a button opens that event\'s calendar file in Safari', re.fullmatch(r'x-safari-https://' + re.escape(DOMAIN) + r'/e/[a-z0-9.-]+/event\.ics', href) is not None, href[:90])
         ca.close()
 
         cs, q = phone(UA)

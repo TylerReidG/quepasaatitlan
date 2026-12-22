@@ -5,14 +5,19 @@
 
 Each poster carries the venue's name, a photo from the venue's own page when photos.json has one, colours taken from
 that photo, the kinds of things that happen there, and a large
-QR code that opens the venue's page on quepasaatitlan.com, where the schedule is always current. It prints no dates
+QR code that opens the venue's page on the place's site, where the schedule is always current. It prints no dates
 or times, so it never goes out of date. A venue with no photo in photos.json gets no poster. With --schedule it prints the venue's classes and events for 7 days from
---start (default: tomorrow in Guatemala) instead. No logo is used: a venue can add its own.
+--start (default: tomorrow at the place) instead. No logo is used: a venue can add its own.
 """
 import colorsys, datetime, html, json, os, re, sys, unicodedata, glob
 from PIL import Image
 
-SITE = 'https://quepasaatitlan.com/'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode = True
+from place import load_card
+PLACE = load_card()  # set again in main() from the data folder
+SITE = 'https://' + PLACE['domain'] + '/'
+FOOT = 'All events in ' + ' and '.join(t['name'] for t in PLACE['towns']) + ' · ' + PLACE['domain']
 DOW = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun']
 DAYN = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
@@ -254,7 +259,7 @@ def poster(host, days, h, hosts, photos, folder, qrjs, site, th, k):
 {f'<div class="site">{esc(dom)}</div>' if dom else ''}<div class="name"><h1>{esc(host)}</h1>{f'<p>{esc(tag)}</p>' if tag else ''}</div></div><div class="bar"></div>
 <div class="mid"><div class="wk"><b>{esc(head)}</b><span>{esc(sub)}</span></div>{body}</div>
 <div class="foot"><div class="qr" id="qr"></div><div><h3>Scan for today's schedule</h3><p>Times can change. The code opens our page with the current classes and events.</p>
-<p><i>Escanea para ver las clases y eventos de hoy.</i></p><p class="qp"><b>Qué Pasa</b>All events in San Marcos and Tzununá · quepasaatitlan.com</p></div></div>
+<p><i>Escanea para ver las clases y eventos de hoy.</i></p><p class="qp"><b>Qué Pasa</b>{esc(FOOT)}</p></div></div>
 <script>{qrjs}</script><script>(function(){{var q=qrcode(0,'M');q.addData({json.dumps(link)});q.make();document.getElementById('qr').innerHTML=q.createSvgTag({{cellSize:4,margin:0,scalable:true}})}})()</script>
 </body></html>""", link
 
@@ -313,20 +318,24 @@ def generic(host, h, hosts, photos, folder, qrjs, site, title=None, tagline=None
 <div class="gm"><h2>What is on today?</h2><p class="es">¿Qué hay hoy?</p><div class="gq" id="qr"></div>
 {('<div class="kinds">' + ''.join(f'<span style="--c:{CHIP[k]}">{KIND[k]}</span>' for k in kinds) + '</div>') if kinds else ''}
 <p class="how">Scan the code with your phone camera to see our classes and events, always up to date.<br><i>Escanea el código para ver nuestras clases y eventos, siempre al día.</i></p></div>
-<div class="gf"><b>Qué Pasa</b><span>All events in San Marcos and Tzununá · quepasaatitlan.com</span></div>
+<div class="gf"><b>Qué Pasa</b><span>{esc(FOOT)}</span></div>
 <script>{qrjs}</script><script>(function(){{var q=qrcode(0,'M');q.addData({json.dumps(link)});q.make();document.getElementById('qr').innerHTML=q.createSvgTag({{cellSize:4,margin:0,scalable:true}})}})()</script>
 </body></html>""", link
 
 
 def main():
     folder, out = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2])
+    global PLACE, SITE, FOOT
+    PLACE = load_card(folder)
+    SITE = 'https://' + PLACE['domain'] + '/'
+    FOOT = 'All events in ' + ' and '.join(t['name'] for t in PLACE['towns']) + ' · ' + PLACE['domain']
     only = sys.argv[sys.argv.index('--only') + 1] if '--only' in sys.argv else None
     dated = '--schedule' in sys.argv  # print this week's classes and events on the poster; without it the poster carries no dates and never goes out of date
     forsite = '--site' in sys.argv  # name each file <venue page name>.pdf and write index.json, for the site's print folder
     if '--start' in sys.argv:
         start = datetime.date.fromisoformat(sys.argv[sys.argv.index('--start') + 1])
     else:
-        start = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=6)).date() + datetime.timedelta(days=1)
+        start = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=PLACE['utc_offset_hours'])).date() + datetime.timedelta(days=1)
     days, items, hosts = gather(folder, start)
     photos = load(folder, 'photos.json', {})
     sites = {}

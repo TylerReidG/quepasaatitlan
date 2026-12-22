@@ -1,11 +1,16 @@
 """Builds the public site copy of Qué Pasa from the app folder: python3 -I site.py APP_DIR SITE_DIR"""
 import sys, os, re, shutil, json
 app, site = sys.argv[1], sys.argv[2]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import html as _html
+sys.dont_write_bytecode = True
+from place import load_card, manifest
+PLACE = load_card(app)
 os.makedirs(site + '/posters', exist_ok=True)
 s = open(app + '/index.html', encoding='utf-8').read()
 s, n = re.subn(r'<meta name="claude:search"[^>]*>\n', '', s); assert n == 1
 head = ('<meta name="robots" content="noindex, nofollow">\n'
-        '<meta name="description" content="All events in San Marcos La Laguna and Tzununá, Lake Atitlán, in one calendar.">\n'
+        '<meta name="description" content="' + _html.escape(PLACE['description']) + '">\n'
         '<meta name="theme-color" content="#ead9bd">\n'
         '<link rel="manifest" href="manifest.webmanifest">\n'
         '<link rel="icon" href="icon-192.png">\n'
@@ -23,9 +28,7 @@ if os.path.isdir(app + '/lib'): shutil.copytree(app + '/lib', site + '/lib', dir
 for f in os.listdir(app + '/posters'):
     if re.fullmatch(r'[A-Za-z0-9-]+\.(jpg|png|webp)', f):
         shutil.copyfile(app + '/posters/' + f, site + '/posters/' + f)
-json.dump({"name": "Qué Pasa San Marcos", "short_name": "Qué Pasa", "start_url": "./", "scope": "./", "display": "standalone",
-           "background_color": "#f6f1e7", "theme_color": "#ead9bd",
-           "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]},
+json.dump(manifest(PLACE),
           open(site + '/manifest.webmanifest', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 import subprocess
 subprocess.run([sys.executable, '-I', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sharepages.py'), site], check=True)

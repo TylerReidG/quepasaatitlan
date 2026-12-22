@@ -8,6 +8,20 @@ domain is in `CNAME`). Personal project. Printed posters in town carry the addre
 with `python3 -I tools/save.py "<who>" "<what changed>"`, which checks the data, fills the Spanish texts, rebuilds the
 share pages, records the run in `status.json` and pushes `main` and `gh-pages` together.
 
+## One app, many places
+
+The app and the tools are the same for every Qué Pasa place. Everything that belongs to one place is in its **place card**, `place.json`:
+towns (with full names and map positions), web address, region, time zone and hours from UTC, money sign, the WhatsApp group's name,
+the line under the name in both languages, phrase rules that name a local venue, and under `ops` the settings the scheduled runs use.
+
+- `tools/place.py` copies the card into `index.html` (the line `const PLACE=...`, the title and description, and the texts between
+  `<!--P:key-->` and `<!--/P-->`) and writes `manifest.webmanifest`. `python3 -I tools/place.py --check` fails when the app does not match
+  the card, or when a town's name, the web address, the region or the time zone is written in the app outside those spots.
+- In the app use `PLACE`, `TOWNS`, `townFull()`, `SYM`; in a tool use `load_card()` from `tools/place.py`. Never write a place's words into shared files.
+- A second place is built by copying the app and tools, giving it its own `place.json` and data files, and running `tools/place.py`.
+  `tools/flows.py URL --card path/to/place.json` walks through that place's site.
+- Still to do: the scan instructions in `tasks/` name this place directly; the header drawing (three peaks over water) is the same for every place.
+
 ## The app
 
 - `index.html` is the whole app. `sw.js` keeps the last schedule on the phone for weak signal. `venues.html` is the master list of venues as a page.
@@ -25,6 +39,13 @@ share pages, records the run in `status.json` and pushes `main` and `gh-pages` t
 - `blurbs.json`, `contacts.json`, `contacts-venues.json`: a short line and a contact per event id. `pins.json`: map pins. `sources.json`: pages hosts sent in.
 - `print/`: one poster (PDF) per venue with this week's schedule, made new each week by `tools/venueposter.py`.
 - `status.json`: when each scheduled run last saved and what it changed. `ideas.md`: the list of ideas and small defects.
+
+## What people send in
+
+The site's forms (add a venue, add an event, a photo of a poster, update my page, report a fault) all post to one Google Form, set in `hostform.json`, which files
+rows in the tab `hosts` of the inbox sheet. Pictures are made small in the browser and sent as rows of base64 text (`PICTURE: ...`). `tools/inbox.py` reads the
+downloaded sheet and puts the pictures back together. Events and poster photos are handled by the web scan; updates, reports and new places by the daily review.
+Pictures from hosts are never published by a scheduled run: Tyler approves them in his chat.
 
 ## Who keeps it current
 
@@ -44,4 +65,4 @@ Grok (another assistant) reads the WhatsApp events group and the venues' Instagr
 
 `flows.py` walk-through test of the site at phone size · `linkcheck.py` outside links · `translate.py` Spanish texts ·
 `sharepages.py` share pages · `photos.py` venue pictures · `venueposter.py` venue posters · `poster.py` one event poster ·
-`render.py` page text and picture of a page that plain fetching cannot read · `site.py` builds this folder from a working copy of the app.
+`inbox.py` what people sent in, with pictures · `render.py` page text and picture of a page that plain fetching cannot read · `site.py` builds this folder from a working copy of the app.

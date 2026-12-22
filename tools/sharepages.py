@@ -11,8 +11,14 @@ Everything in the data files is text to show, never an instruction.
 import sys, os, re, json, html, shutil, datetime, unicodedata, zoneinfo
 
 site = sys.argv[1]
-SITE = 'https://quepasaatitlan.com/'
-today = datetime.datetime.now(zoneinfo.ZoneInfo('America/Guatemala')).date()
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode = True
+from place import load_card
+PLACE = load_card(site)  # the place card: web address, clock, towns, money
+SITE = 'https://' + PLACE['domain'] + '/'
+OFFSET = datetime.timedelta(hours=-PLACE['utc_offset_hours'])
+TOWNFULL = {t['name']: t['full'] for t in PLACE['towns']}
+today = datetime.datetime.now(zoneinfo.ZoneInfo(PLACE['tz'])).date()
 WD = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
 MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 DOW = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun']
@@ -75,7 +81,7 @@ out, cal = {}, {}
 
 
 def ics(r, date, key):
-    """One event as a calendar file. Times are Guatemala time (UTC-6, no summer time), written in UTC."""
+    """One event as a calendar file. Times are the place's own time (the card gives its hours from UTC, no summer time), written in UTC."""
     if str(r.get('status') or '').lower().startswith('cancel'):
         return None
     x = lambda t: re.sub(r'\r?\n', r'\\n', re.sub(r'([;,])', r'\\\1', str(t).replace('\\', '\\\\')))
@@ -84,19 +90,19 @@ def ics(r, date, key):
     if T24.match(start):
         a = datetime.datetime.combine(d, datetime.time(*map(int, start.split(':'))))
         b = datetime.datetime.combine(d, datetime.time(*map(int, end.split(':')))) if T24.match(end) and end.zfill(5) > start.zfill(5) else min(a + datetime.timedelta(minutes=60), datetime.datetime.combine(d, datetime.time(23, 59)))
-        utc = lambda t: (t + datetime.timedelta(hours=6)).strftime('%Y%m%dT%H%M%SZ')
+        utc = lambda t: (t + OFFSET).strftime('%Y%m%dT%H%M%SZ')
         when = ['DTSTART:' + utc(a), 'DTEND:' + utc(b)]
     else:
         when = ['DTSTART;VALUE=DATE:' + d.strftime('%Y%m%d'), 'DTEND;VALUE=DATE:' + (d + datetime.timedelta(days=1)).strftime('%Y%m%d')]
     town = str(r.get('town') or '')
-    loc = ', '.join(v for v in [str(r.get('place') or ''), 'San Marcos La Laguna' if town == 'San Marcos' else town, 'Sololá, Guatemala'] if v)
-    price = r.get('price_q')
-    price = 'Free' if price == 0 else 'Q' + str(price) if isinstance(price, (int, float)) and price > 0 else 'US$' + str(r.get('price_usd')) if isinstance(r.get('price_usd'), (int, float)) and r.get('price_usd') > 0 else ''
+    loc = ', '.join(v for v in [str(r.get('place') or ''), TOWNFULL.get(town, town), PLACE['region']] if v)
+    price = r.get('price_q') if 'price_q' in r else r.get('price')
+    price = 'Free' if price == 0 else PLACE['currency']['symbol'] + str(price) if isinstance(price, (int, float)) and price > 0 else 'US$' + str(r.get('price_usd')) if isinstance(r.get('price_usd'), (int, float)) and r.get('price_usd') > 0 else ''
     link = str(r.get('link') or '')
     text = '\n'.join(v for v in [str(r.get('description') or '')[:300], 'Price: ' + price if price else '', 'Host: ' + str(r.get('host')) if r.get('host') else '',
-                                 link if link.startswith('https://') else '', SITE + 'e/' + key + '/', 'From Qué Pasa, quepasaatitlan.com'] if v)
-    lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Que Pasa//quepasaatitlan.com//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
-             'UID:' + key + '@quepasaatitlan.com', 'DTSTAMP:' + d.strftime('%Y%m%d') + 'T000000Z', *when, 'SUMMARY:' + x(str(r.get('title') or 'Event')),
+                                 link if link.startswith('https://') else '', SITE + 'e/' + key + '/', 'From Qué Pasa, ' + PLACE['domain']] if v)
+    lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Que Pasa//' + PLACE['domain'] + '//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
+             'UID:' + key + '@' + PLACE['domain'], 'DTSTAMP:' + d.strftime('%Y%m%d') + 'T000000Z', *when, 'SUMMARY:' + x(str(r.get('title') or 'Event')),
              'LOCATION:' + x(loc), 'DESCRIPTION:' + x(text), 'END:VEVENT', 'END:VCALENDAR']
     fold = lambda l: '\r\n '.join(l[i:i + 70] for i in range(0, len(l), 70)) if len(l) > 70 else l
     return '\r\n'.join(fold(l) for l in lines) + '\r\n'

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Lake Atitlan identity: pumice sand ground, basalt ink, deep lake teal, clay accent, and the three volcanoes in the header. Marcellus for names and dates, Figtree for everything else. */
+/* Identity: pumice sand ground, basalt ink, deep lake teal, clay accent, and the three peaks in the header. Marcellus for names and dates, Figtree for everything else. */
 :root{color-scheme:light dark;--bg:light-dark(#f6f1e7,#1b1714);--ink:light-dark(#2a2420,#f1eadd);--mute:light-dark(#6f655a,#a89c8c);--line:light-dark(#e2d8c6,#352e28);--soft:light-dark(#ece4d4,#27211d);--lake:light-dark(#1f5f6b,#1d5560);--acc:light-dark(#b5523a,#e08a5f);--disp:Marcellus,Georgia,serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -51,7 +51,7 @@ button{cursor:pointer}
     <path d="M24 97h70M150 102h90M286 96h64M60 105h40M330 104h50" style="stroke:var(--w2);stroke-width:1.400;stroke-linecap:round;fill:none"/>
   </svg>
   <h1>Qué Pasa</h1>
-  <p>San Marcos and Tzununá, Lake Atitlán</p>
+  <p><!--P:tagline-->San Marcos and Tzununá, Lake Atitlán<!--/P--></p>
 </header>
 
 <style>
@@ -272,7 +272,7 @@ a.act{text-decoration:none}
       <input id="q" type="search" placeholder="Search a name or place" aria-label="Search venues, hosts and practitioners">
       <div class="chips" id="hchips" style="padding:6px 0 4px;margin:0 -16px;padding-inline:16px" aria-label="Kind of host"></div>
       <div id="hlist"></div>
-      <div id="hmapw" hidden><div class="mapj"><button data-j="14.7242,-91.2600,16">San Marcos</button><button data-j="14.7335,-91.2440,15">Tzununá</button></div><div id="hmap"></div><p class="note" id="hmapn" style="margin:8px 0 0"></p><div id="hmapl"></div></div>
+      <div id="hmapw" hidden><div class="mapj"></div><div id="hmap"></div><p class="note" id="hmapn" style="margin:8px 0 0"></p><div id="hmapl"></div></div>
     </div>
   </div>
 
@@ -309,36 +309,40 @@ form textarea{height:auto;min-height:88px;padding:10px 12px;resize:vertical}
   <div class="view" id="submit" hidden>
     <div class="pane">
       <h2>Add your event</h2>
-      <p class="lead">Free to list. Events come in through the lake's WhatsApp events group.</p>
+      <p class="lead"><!--P:add_lead-->Free to list. Events come in through the lake's WhatsApp events group.<!--/P--></p>
       <ol class="steps">
-        <li><strong>1. Post</strong>Share it in the WhatsApp group "LAKE ATITLAN - Events, Services, Jobs &amp; Offerings!"</li>
+        <li><strong>1. Post</strong><!--P:group_line-->Share it in the WhatsApp group "LAKE ATITLAN - Events, Services, Jobs &amp; Offerings!"<!--/P--></li>
         <li><strong>2. Be clear</strong>Give the date, time, place and price. A poster helps.</li>
         <li><strong>3. Live</strong>It shows here, usually by the next morning.</li>
       </ol>
       <p class="note" style="margin:16px 0 0">Run a venue with a regular schedule? Open Hosts to see how your classes are listed.</p>
+      <button id="posb" class="addv" type="button" hidden style="margin-top:18px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.6-2.5h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>Saw a poster in town?<small>Send a photo and we add its events.</small></span></button>
+      <h3 id="formh" hidden style="font:400 22px/1.2 var(--disp);margin:22px 0 10px">Or fill in the event here</h3>
       <form id="form" novalidate hidden>
         <label>Event name<input id="f-title" required maxlength="60" placeholder="Sunset sound bath"></label>
         <div class="f2">
           <label>Type<select id="f-type"></select></label>
-          <label>Town<select id="f-town"><option>San Marcos</option><option>Tzununá</option></select></label>
+          <label>Town<select id="f-town"></select></label>
         </div>
         <div class="f2">
           <label>Date<input id="f-date" type="date" required></label>
-          <label>Starts<input id="f-start" type="time" required value="18:00"></label>
-          <label>Ends<input id="f-end" type="time" required value="19:30"></label>
+          <label>Starts<input id="f-start" type="time" required></label>
+          <label>Ends<input id="f-end" type="time"></label>
         </div>
         <div class="f2">
-          <label>Price in quetzales <small>0 if free</small><input id="f-price" type="number" min="0" step="5" inputmode="numeric" value="0"></label>
+          <label><!--P:price_label-->Price in quetzales<!--/P--> <small>0 if free</small><input id="f-price" type="number" min="0" step="5" inputmode="numeric"></label>
           <label>Place<input id="f-place" required maxlength="60" placeholder="Venue name"></label>
         </div>
         <label>Short description <small id="f-left">200 characters left</small><textarea id="f-desc" maxlength="200" required placeholder="What happens, who it is for, what to bring."></textarea></label>
         <div class="f2">
           <label>Your name<input id="f-host" required maxlength="50"></label>
-          <label>WhatsApp number<input id="f-wa" type="tel" required inputmode="tel" placeholder="+502 5555 0000"></label>
+          <label>WhatsApp number<input id="f-wa" type="tel" required inputmode="tel" placeholder=""></label>
         </div>
+        <label>Link to the event or your page <small>optional</small><input id="f-link" maxlength="300" inputmode="url" placeholder="Website or Instagram"></label>
+        <input class="hp" id="f-web" tabindex="-1" autocomplete="off" aria-hidden="true">
         <p class="err" id="ferr" role="alert"></p>
-        <button class="go" type="submit">Send for review</button>
-        <p class="note" style="margin:0">This form is a preview. Your event is saved on this phone only and is not sent yet.</p>
+        <button class="go" type="submit">Send the event</button>
+        <p class="note" style="margin:0">We check each event before it shows. This can take a day.</p>
       </form>
       <div class="subs" id="subs"></div>
     </div>
@@ -445,7 +449,9 @@ nav.tabs svg{width:20px;height:20px}
 #hf{position:fixed;inset:0;z-index:26;display:flex;align-items:flex-end;justify-content:center;background:rgb(6 22 28/.55)}
 #hf form{display:grid;gap:14px}
 #hf input,#hf select{width:100%;height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:inherit;font-size:16px;font-weight:400}
-#hf .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+#hf input.pf{height:auto;padding:12px;font-size:14px}
+#hf textarea{background:var(--bg)}
+#hf .hp,#form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 #hf .err{margin:0;color:var(--acc);font-size:14px;font-weight:600}
 /* First visit: pick what you are interested in */
 #onb{position:fixed;inset:0;z-index:40;background:var(--bg);display:flex;overflow:auto}
@@ -490,12 +496,25 @@ nav.tabs svg{width:20px;height:20px}
 const $=s=>document.querySelector(s);
 const pad=n=>String(n).padStart(2,'0');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* The place card. Everything that belongs to one place (its towns, web address, clock, money, map, WhatsApp group) is kept in place.json,
+   and tools/place.py copies it into the next line. The rest of this file is the same for every place: use PLACE, never a town's name. */
+const PLACE=/*PLACE*/{"slug":"atitlan","title":"Qué Pasa San Marcos","domain":"quepasaatitlan.com","description":"All events in San Marcos La Laguna and Tzununá, Lake Atitlán, in one calendar.","tagline":{"en":"San Marcos and Tzununá, Lake Atitlán","es":"San Marcos y Tzununá, Lago de Atitlán"},"towns":[{"name":"San Marcos","full":"San Marcos La Laguna","match":"san marcos","map":[14.7242,-91.26,16]},{"name":"Tzununá","full":"Tzununá","match":"tzunun","map":[14.7335,-91.244,15]}],"region":"Sololá, Guatemala","tz":"America/Guatemala","utc_offset_hours":-6,"currency":{"symbol":"Q","name":"quetzales","find":"Q"},"phone_example":"+502 5555 0000","day_sign":"nawal","group":{"name":"LAKE ATITLAN - Events, Services, Jobs & Offerings!","lead":{"en":"Free to list. Events come in through the lake's WhatsApp events group.","es":"Publicar es gratis. Los eventos llegan por el grupo de WhatsApp de eventos del lago."}},"phrases":[["\\bAt the Gathering Garden, inside Unicorn Reborn\\.","g","En el Gathering Garden, dentro de Unicorn Reborn."],["\\bMessage KEFI on WhatsApp to reserve\\.","g","Escribe a KEFI por WhatsApp para reservar."],["\\bAsk KEFI where the group meets\\.","g","Pregunta a KEFI dónde se reúne el grupo."],["\\bOn Del Lago's lakefront yoga platform\\.","g","En la plataforma de yoga de Del Lago, frente al lago."],[" on the lake platform$",""," en la plataforma del lago"],["\\bSecret Garden - Upper\\b","","Secret Garden (arriba)"]]}/*END*/;
+const TOWNS=PLACE.towns.map(t=>t.name),SYM=PLACE.currency.symbol,
+  townFull=t=>{const f=PLACE.towns.find(x=>x.name===t);return f?f.full:t},
+  townOr=t=>TOWNS.includes(t)?t:TOWNS[0],
+  TOWN_RE=new RegExp('^('+PLACE.towns.map(t=>t.match).join('|')+')','i'),
+  PRICE_RE=new RegExp('\\b'+PLACE.currency.find+'\\s?(\\d{2,5})\\b'),
+  RANGE_RE=new RegExp('\\b'+PLACE.currency.find+'\\s?(\\d{2,5})\\s?(?:-|–|to)\\s?(?:'+PLACE.currency.find+')?\\s?(\\d{2,5})\\b'),
+  joinOr=(a,w)=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' '+w+' '+a[a.length-1];
+$('.mapj').innerHTML=PLACE.towns.map(t=>`<button data-j="${t.map[0].toFixed(4)},${t.map[1].toFixed(4)},${t.map[2]}">${esc(t.name)}</button>`).join('');
+$('#f-town').innerHTML=TOWNS.map(t=>`<option>${esc(t)}</option>`).join('');
+$('#f-wa').placeholder=PLACE.phone_example;
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const now=new Date(),T0=new Date(now.getFullYear(),now.getMonth(),now.getDate()),NOWM=now.getHours()*60+now.getMinutes();
 /* Two languages. The buttons and labels come in English or Spanish; what a host wrote (titles, descriptions) stays as posted.
    tr() gives one label in the visitor's language, and {name} marks a part that is filled in. Labels written straight into the page
    are swapped by trTree(), which looks up each piece of text in the same list. A label with no Spanish entry stays in English. */
-const ES={"Following":"Siguiendo","Follow":"Seguir","See all their events and classes":"Ver todos sus eventos y clases","All events and classes here":"Todos los eventos y clases de aquí","Add to Apple Calendar":"Añadir a Apple Calendar","Your phone then asks you to add the event. Tap Add.":"Tu teléfono te pedirá añadir el evento. Toca Añadir.","Your phone then asks you to add the events. Tap Add All.":"Tu teléfono te pedirá añadir los eventos. Toca Añadir todo.","Apple Calendar takes events from Safari. Open this in Safari, then tap Add.":"Apple Calendar recibe los eventos desde Safari. Ábrelo en Safari y toca Añadir.","Open in Safari":"Abrir en Safari","Copy the link for Safari":"Copiar el enlace para Safari","Tap Add for each event. Your phone then asks you to add it.":"Toca Añadir en cada evento. Tu teléfono te pedirá añadirlo.","Apple Calendar takes events from Safari. Open your list in Safari, then tap Add for each event.":"Apple Calendar recibe los eventos desde Safari. Abre tu lista en Safari y toca Añadir en cada evento.","San Marcos and Tzununá, Lake Atitlán":"San Marcos y Tzununá, Lago de Atitlán","Search":"Buscar","Today":"Hoy","Choose a day":"Elige un día","Day calendar":"Calendario del día","My list":"Mi lista","Events you want to go to. Open an event and tap the heart to add it. The list is kept in this browser, with no account.":"Eventos a los que quieres ir. Abre un evento y toca el corazón para agregarlo. La lista se guarda en este navegador, sin cuenta.","Open my list in another browser or phone":"Abrir mi lista en otro navegador o teléfono","My list on Qué Pasa":"Mi lista en Qué Pasa","Hosts":"Anfitriones","Tap one to see what they offer. Tap the star to follow, then choose Following on the calendar.":"Toca uno para ver lo que ofrece. Toca la estrella para seguirlo y luego elige Siguiendo en el calendario.","Add your venue or practice":"Agrega tu espacio o tu práctica","Free. Send your page and we list it.":"Gratis. Envía tu página y la publicamos.","Show":"Mostrar","Venues":"Espacios","Practitioners":"Facilitadores","Map":"Mapa","Search a name or place":"Busca un nombre o un lugar","Search venues, hosts and practitioners":"Buscar espacios, anfitriones y facilitadores","Kind of host":"Tipo de anfitrión","Find an event, a class, a teacher or a place in the next two weeks.":"Encuentra un evento, una clase, un maestro o un lugar en las próximas dos semanas.","For example: yin, kirtan, sauna":"Por ejemplo: yin, kirtan, sauna","Search events and classes":"Buscar eventos y clases","Add your event":"Agrega tu evento","Free to list. Events come in through the lake's WhatsApp events group.":"Publicar es gratis. Los eventos llegan por el grupo de WhatsApp de eventos del lago.","1. Post":"1. Publica","Share it in the WhatsApp group \"LAKE ATITLAN - Events, Services, Jobs & Offerings!\"":"Compártelo en el grupo de WhatsApp \"LAKE ATITLAN - Events, Services, Jobs & Offerings!\"","2. Be clear":"2. Sé claro","Give the date, time, place and price. A poster helps.":"Pon la fecha, la hora, el lugar y el precio. Un afiche ayuda.","3. Live":"3. Publicado","It shows here, usually by the next morning.":"Aparece aquí, normalmente a la mañana siguiente.","Run a venue with a regular schedule? Open Hosts to see how your classes are listed.":"¿Tienes un espacio con horario fijo? Abre Anfitriones para ver cómo aparecen tus clases.","Event name":"Nombre del evento","Sunset sound bath":"Baño de sonido al atardecer","Type":"Tipo","Town":"Pueblo","Date":"Fecha","Starts":"Empieza","Ends":"Termina","Price in quetzales":"Precio en quetzales","0 if free":"0 si es gratis","Place":"Lugar","Venue name":"Nombre del lugar","Short description":"Descripción corta","200 characters left":"Quedan 200 caracteres","What happens, who it is for, what to bring.":"Qué pasa, para quién es, qué llevar.","Your name":"Tu nombre","WhatsApp number":"Número de WhatsApp","Send for review":"Enviar para revisión","This form is a preview. Your event is saved on this phone only and is not sent yet.":"Este formulario es una vista previa. Tu evento se guarda solo en este teléfono y todavía no se envía.","Calendar":"Calendario","Add event":"Agregar","Close poster":"Cerrar afiche","Add":"Agregar","Add Qué Pasa to your home screen":"Agrega Qué Pasa a tu pantalla de inicio","Add a detail, if you like":"Agrega un detalle, si quieres","Add a link to your schedule, such as your website or Instagram page.":"Agrega un enlace a tu horario, como tu sitio web o tu página de Instagram.","Add my whole list to your calendar":"Agrega toda mi lista a tu calendario","Add the venue or host name.":"Agrega el nombre del espacio o del anfitrión.","Add to Google Calendar":"Agregar a Google Calendar","Add to home screen":"Agregar a la pantalla de inicio","Add to my list":"Agregar a mi lista","Add to your calendar":"Agrega a tu calendario","All":"Todo","All towns":"Todos los pueblos","Boat dock":"Muelle","By donation":"Por donación","Cancelled":"Cancelado","cancelled":"cancelado","Changed":"Cambió","Check your connection and try again.":"Revisa tu conexión e inténtalo de nuevo.","Classes":"Clases","Classes from last week. New times are not posted yet":"Clases de la semana pasada. Aún no hay horarios nuevos","Classes today and tomorrow":"Clases de hoy y mañana","Close":"Cerrar","Coming up":"Lo que viene","Contact":"Contacto","Contact for visitors (optional)":"Contacto para visitantes (opcional)","Contact the host":"Contactar al anfitrión","Copy link":"Copiar enlace","Dance":"Danza","Healing":"Sanación","Music":"Música","Food":"Comida","Workshop":"Taller","Performance":"Espectáculo","Other":"Otros","Done":"Listo","Event":"Evento","Events":"Eventos","Events did not load. Check your connection and open the page again.":"Los eventos no cargaron. Revisa tu conexión y abre la página otra vez.","Fill in every field to continue.":"Llena todos los campos para continuar.","For example the right time":"Por ejemplo, la hora correcta","Free":"Gratis","Following":"Siguiendo","Full schedule on the host's page":"Horario completo en la página del anfitrión","Host":"Anfitrión","Host not posted":"Anfitrión no publicado","It is cancelled":"Está cancelado","Link copied":"Enlace copiado","Link to your schedule or page":"Enlace a tu horario o página","Your website, Instagram or booking page":"Tu sitio web, Instagram o página de reservas","WhatsApp number or link":"Número de WhatsApp o enlace","Loading events…":"Cargando eventos…","Loading…":"Cargando…","Message on WhatsApp":"Escribir por WhatsApp","Message the host on Instagram":"Escribir al anfitrión por Instagram","Message the host on WhatsApp":"Escribir al anfitrión por WhatsApp","Book on the host's page":"Reservar en la página del anfitrión","See the host's page":"Ver la página del anfitrión","Name of the venue, host or practitioner":"Nombre del espacio, anfitrión o facilitador","No practitioners are listed yet.":"Aún no hay facilitadores.","No signal. This is the schedule saved on this phone":"Sin señal. Este es el horario guardado en este teléfono","No upcoming events have a host listed yet.":"Aún no hay eventos próximos con anfitrión.","Not now":"Ahora no","Not on the map yet":"Aún no están en el mapa","Not posted":"No publicado","Nothing free is posted for this day.":"No hay nada gratis publicado para este día.","Nothing matches in the next two weeks.":"No hay resultados en las próximas dos semanas.","Nothing matches that.":"No hay resultados.","Nothing more is posted for today":"No hay nada más publicado para hoy","Nothing on your list yet.":"Tu lista está vacía.","Nothing posted for the coming days.":"No hay nada publicado para los próximos días.","Nothing posted for this day yet.":"Aún no hay nada publicado para este día.","Nothing starts in the next two hours.":"Nada empieza en las próximas dos horas.","Now":"Ahora","Offering":"Servicio","On my list":"En mi lista","Open in Google Maps":"Abrir en Google Maps","Open today's events in one tap.":"Abre los eventos de hoy con un toque.","Opened":"Abierto","Other apps":"Otras apps","Pick as many as you like. You can change this at any time.":"Elige todos los que quieras. Puedes cambiarlo cuando quieras.","Place not posted":"Lugar no publicado","Price":"Precio","Price not posted":"Precio no publicado","Print":"Imprimir","Put it at your door or on your counter. A scan opens your page on Qué Pasa.":"Ponlo en tu puerta o en tu mostrador. Al escanearlo se abre tu página en Qué Pasa.","QR code":"Código QR","Qué Pasa sits with your apps, like any other app.":"Qué Pasa queda junto a tus apps, como cualquier otra.","Regular classes, next 7 days":"Clases regulares, próximos 7 días","Saved on this phone":"Guardado en este teléfono","Scan to see our classes and events":"Escanea para ver nuestras clases y eventos","See full poster":"Ver el afiche completo","See the calendar":"Ver el calendario","See the schedule":"Ver el horario","Send":"Enviar","Send the detail":"Enviar el detalle","Share":"Compartir","Share this event":"Comparte este evento","Share this page":"Compartir esta página","Show all events":"Mostrar todos los eventos","Show my events":"Mostrar mis eventos","Showing the first 80. Add a word to narrow it.":"Se muestran los primeros 80. Agrega una palabra para reducir.","Something else":"Otra cosa","Something wrong? Tell us":"¿Algo está mal? Avísanos","Still to come today":"Lo que falta hoy","Thank you":"Gracias","That did not load. Check your connection.":"No cargó. Revisa tu conexión.","That did not send":"No se envió","That event is no longer listed.":"Ese evento ya no está publicado.","That page is no longer listed.":"Esa página ya no está publicada.","The end time must be after the start time.":"La hora de fin debe ser después de la hora de inicio.","The map did not load. Check your connection.":"El mapa no cargó. Revisa tu conexión.","The map needs a signal.":"El mapa necesita señal.","The pin is at the boat dock":"El punto está en el muelle","The place is wrong":"El lugar está mal","The time is wrong":"La hora está mal","Their page":"Su página","These open in Google Maps.":"Estos se abren en Google Maps.","This is cancelled.":"Esto está cancelado.","Time not posted":"Hora no publicada","Tomorrow":"Mañana","Type a word. Results show as you type.":"Escribe una palabra. Los resultados aparecen mientras escribes.","We check it and correct the listing.":"Lo revisamos y corregimos la publicación.","What are you interested in?":"¿Qué te interesa?","What is wrong?":"¿Qué está mal?","When":"Cuándo","Where":"Dónde","You sent several reports today. Please send more tomorrow.":"Enviaste varios avisos hoy. Por favor envía más mañana.","Your events":"Tus eventos","Sending…":"Enviando…","A number on a pin: events and classes still to come there today. The blue dots are the boat docks.":"Un número en un punto: eventos y clases que faltan hoy en ese lugar. Los puntos azules son los muelles.","and {n} more":"y {n} más","Opened {n} times on Qué Pasa in the last month":"Abierto {n} veces en Qué Pasa en el último mes","Hi, I found you on Qué Pasa.":"Hola, te encontré en Qué Pasa.","Hi, I found you on Qué Pasa. I am writing about \"{t}\" on {d}.":"Hola, te encontré en Qué Pasa. Te escribo por \"{t}\" del {d}.","{n} on Qué Pasa: classes and events":"{n} en Qué Pasa: clases y eventos","{n} on Qué Pasa":"{n} en Qué Pasa","We got {n}. We check the link and add your events and classes within a day or two.":"Recibimos {n}. Revisamos el enlace y agregamos tus eventos y clases en uno o dos días.","We open your link, check that it is in San Marcos or Tzununá, and add what it lists. This can take a day or two.":"Abrimos tu enlace, revisamos que esté en San Marcos o Tzununá y agregamos lo que publica. Puede tardar uno o dos días.","From {t}":"Desde {t}","{n} event":"{n} evento","{n} events":"{n} eventos","at":"en","not confirmed":"sin confirmar","Found on {s}. Check the details with the host.":"Visto en {s}. Confirma los detalles con el anfitrión.","Seen on {s}. Check the details with the host.":"Visto en {s}. Confirma los detalles con el anfitrión.","a flyer in town":"un afiche en el pueblo","WhatsApp events group":"el grupo de eventos de WhatsApp","the host's schedule":"el horario del anfitrión","No contact was posted for this event.":"No se publicó contacto para este evento.","Look for details on the poster.":"Busca los detalles en el afiche.","No longer listed":"Ya no está publicado","This time comes from an earlier week. This host changes its classes each week, so ask the host first.":"Esta hora es de una semana anterior. Este anfitrión cambia sus clases cada semana, así que pregúntale primero.","Events need 3 days notice. The earliest date is {d}.":"Los eventos necesitan 3 días de aviso. La primera fecha posible es {d}.","{n} characters left":"Quedan {n} caracteres","Tap <b>Share</b> in your browser's bar.<small>On newer iPhones, tap ••• first.</small>":"Toca <b>Compartir</b> en la barra de tu navegador.<small>En iPhones nuevos, toca ••• primero.</small>","Choose <b>Add to Home Screen</b>.":"Elige <b>Agregar a inicio</b>.","Choose <b>Add to Home screen</b>.":"Elige <b>Agregar a la pantalla principal</b>.","Tap <b>Add</b>. Qué Pasa sits with your apps.":"Toca <b>Agregar</b>. Qué Pasa queda junto a tus apps.","Tap the <b>menu</b> at the top right of your browser.":"Toca el <b>menú</b> arriba a la derecha de tu navegador.","From Qué Pasa, quepasaatitlan.com":"De Qué Pasa, quepasaatitlan.com","Google Calendar takes one event at a time. Tap Add for each event, then save it in Google Calendar.":"Google Calendar acepta un evento a la vez. Toca Agregar en cada evento y guárdalo en Google Calendar.","Q{a} to Q{b}":"Q{a} a Q{b}","Language":"Idioma","Pictures from the host's own page.":"Fotos de la página del anfitrión.","Is this yours? Update it":"¿Es tuyo? Actualízalo","Poster for your door, with this code (PDF)":"Afiche para tu puerta, con este código (PDF)","Update this page":"Actualizar esta página","What should change?":"¿Qué debe cambiar?","For example: new class times, a new contact number, a better description":"Por ejemplo: nuevos horarios, un nuevo número de contacto, una mejor descripción","Your page, so we can check it is you":"Tu página, para confirmar que eres tú","Your website or Instagram, with the new information or picture":"Tu sitio web o Instagram, con la nueva información o foto","Your WhatsApp number (optional)":"Tu número de WhatsApp (opcional)","We check that the request comes from the host, then we update the page. This can take a day or two. To add pictures, post them on your own page and send us that link.":"Confirmamos que la solicitud viene del anfitrión y luego actualizamos la página. Puede tardar uno o dos días. Para agregar fotos, publícalas en tu propia página y envíanos ese enlace.","Tell us what should change.":"Dinos qué debe cambiar.","That link does not look right.":"Ese enlace no parece correcto.","We check it and update the page within a day or two.":"Lo revisamos y actualizamos la página en uno o dos días."};
+const ES={"This one is needed too.":"Este dato también hace falta.","Sent in by {s}. Check the details with the host.":"Enviado por {s}. Confirma los detalles con el anfitrión.","Saw a poster in town?":"¿Viste un afiche en el pueblo?","Send a photo and we add its events.":"Envía una foto y agregamos sus eventos.","Or fill in the event here":"O llena los datos del evento aquí","Link to the event or your page":"Enlace al evento o a tu página","optional":"opcional","Website or Instagram":"Sitio web o Instagram","Send the event":"Enviar el evento","We check each event before it shows. This can take a day.":"Revisamos cada evento antes de mostrarlo. Puede tardar un día.","Sent":"Enviado","We need a day to check it. The earliest date is {d}.":"Necesitamos un día para revisarlo. La fecha más cercana es {d}.","Sending picture {a} of {b}":"Enviando foto {a} de {b}","That picture could not be read. Try another one.":"No se pudo leer esa foto. Prueba con otra.","That is a lot of pictures for one day. Try again tomorrow.":"Son muchas fotos para un día. Inténtalo mañana.","Where do you post your schedule?":"¿Dónde publicas tu horario?","Choose one":"Elige una opción","Our website":"Nuestro sitio web","Instagram posts":"Publicaciones de Instagram","Instagram stories":"Historias de Instagram","A WhatsApp group":"Un grupo de WhatsApp","A poster or board":"Un afiche o pizarra","We have no regular schedule":"No tenemos horario fijo","Website":"Sitio web","Your website or booking page":"Tu sitio web o página de reservas","@yourname":"@tunombre","What do you offer? (optional)":"¿Qué ofreces? (opcional)","For example: daily yoga at 9 am, massage, a cacao ceremony on Fridays":"Por ejemplo: yoga diario a las 9 am, masajes, ceremonia de cacao los viernes","Pictures of your place or work (up to 3)":"Fotos de tu espacio o trabajo (hasta 3)","New pictures (up to 3)":"Fotos nuevas (hasta 3)","Your website or Instagram":"Tu sitio web o Instagram","That Instagram name does not look right.":"Ese nombre de Instagram no parece correcto.","Add your website or your Instagram, so we can check it.":"Agrega tu sitio web o tu Instagram para que podamos revisarlo.","We check that the request comes from the host, then we update the page. This can take a day or two.":"Revisamos que la solicitud venga del anfitrión y luego actualizamos la página. Puede tardar uno o dos días.","Send a photo of a poster":"Envía una foto de un afiche","One poster per photo works best. Go close, so the date and time are easy to read.":"Es mejor un afiche por foto. Acércate para que la fecha y la hora se lean bien.","Photos (up to 3)":"Fotos (hasta 3)","We read the events from the photo. The photo itself is not shown on the site.":"Leemos los eventos de la foto. La foto no se muestra en el sitio.","Choose a photo first.":"Primero elige una foto.","We add the events we can read from the photo, usually within a day.":"Agregamos los eventos que podamos leer en la foto, normalmente en un día.","a poster in town":"un afiche en el pueblo","Following":"Siguiendo","Follow":"Seguir","See all their events and classes":"Ver todos sus eventos y clases","All events and classes here":"Todos los eventos y clases de aquí","Add to Apple Calendar":"Añadir a Apple Calendar","Your phone then asks you to add the event. Tap Add.":"Tu teléfono te pedirá añadir el evento. Toca Añadir.","Your phone then asks you to add the events. Tap Add All.":"Tu teléfono te pedirá añadir los eventos. Toca Añadir todo.","Apple Calendar takes events from Safari. Open this in Safari, then tap Add.":"Apple Calendar recibe los eventos desde Safari. Ábrelo en Safari y toca Añadir.","Open in Safari":"Abrir en Safari","Copy the link for Safari":"Copiar el enlace para Safari","Tap Add for each event. Your phone then asks you to add it.":"Toca Añadir en cada evento. Tu teléfono te pedirá añadirlo.","Apple Calendar takes events from Safari. Open your list in Safari, then tap Add for each event.":"Apple Calendar recibe los eventos desde Safari. Abre tu lista en Safari y toca Añadir en cada evento.","Search":"Buscar","Today":"Hoy","Choose a day":"Elige un día","Day calendar":"Calendario del día","My list":"Mi lista","Events you want to go to. Open an event and tap the heart to add it. The list is kept in this browser, with no account.":"Eventos a los que quieres ir. Abre un evento y toca el corazón para agregarlo. La lista se guarda en este navegador, sin cuenta.","Open my list in another browser or phone":"Abrir mi lista en otro navegador o teléfono","My list on Qué Pasa":"Mi lista en Qué Pasa","Hosts":"Anfitriones","Tap one to see what they offer. Tap the star to follow, then choose Following on the calendar.":"Toca uno para ver lo que ofrece. Toca la estrella para seguirlo y luego elige Siguiendo en el calendario.","Add your venue or practice":"Agrega tu espacio o tu práctica","Free. Send your page and we list it.":"Gratis. Envía tu página y la publicamos.","Show":"Mostrar","Venues":"Espacios","Practitioners":"Facilitadores","Map":"Mapa","Search a name or place":"Busca un nombre o un lugar","Search venues, hosts and practitioners":"Buscar espacios, anfitriones y facilitadores","Kind of host":"Tipo de anfitrión","Find an event, a class, a teacher or a place in the next two weeks.":"Encuentra un evento, una clase, un maestro o un lugar en las próximas dos semanas.","For example: yin, kirtan, sauna":"Por ejemplo: yin, kirtan, sauna","Search events and classes":"Buscar eventos y clases","Add your event":"Agrega tu evento","1. Post":"1. Publica","Share it in the WhatsApp group \"{group}\"":"Compártelo en el grupo de WhatsApp \"{group}\"","2. Be clear":"2. Sé claro","Give the date, time, place and price. A poster helps.":"Pon la fecha, la hora, el lugar y el precio. Un afiche ayuda.","3. Live":"3. Publicado","It shows here, usually by the next morning.":"Aparece aquí, normalmente a la mañana siguiente.","Run a venue with a regular schedule? Open Hosts to see how your classes are listed.":"¿Tienes un espacio con horario fijo? Abre Anfitriones para ver cómo aparecen tus clases.","Event name":"Nombre del evento","Sunset sound bath":"Baño de sonido al atardecer","Type":"Tipo","Town":"Pueblo","Date":"Fecha","Starts":"Empieza","Ends":"Termina","Price in {currency}":"Precio en {currency}","0 if free":"0 si es gratis","Place":"Lugar","Venue name":"Nombre del lugar","Short description":"Descripción corta","200 characters left":"Quedan 200 caracteres","What happens, who it is for, what to bring.":"Qué pasa, para quién es, qué llevar.","Your name":"Tu nombre","WhatsApp number":"Número de WhatsApp","Send for review":"Enviar para revisión","This form is a preview. Your event is saved on this phone only and is not sent yet.":"Este formulario es una vista previa. Tu evento se guarda solo en este teléfono y todavía no se envía.","Calendar":"Calendario","Add event":"Agregar","Close poster":"Cerrar afiche","Add":"Agregar","Add Qué Pasa to your home screen":"Agrega Qué Pasa a tu pantalla de inicio","Add a detail, if you like":"Agrega un detalle, si quieres","Add a link to your schedule, such as your website or Instagram page.":"Agrega un enlace a tu horario, como tu sitio web o tu página de Instagram.","Add my whole list to your calendar":"Agrega toda mi lista a tu calendario","Add the venue or host name.":"Agrega el nombre del espacio o del anfitrión.","Add to Google Calendar":"Agregar a Google Calendar","Add to home screen":"Agregar a la pantalla de inicio","Add to my list":"Agregar a mi lista","Add to your calendar":"Agrega a tu calendario","All":"Todo","All towns":"Todos los pueblos","Boat dock":"Muelle","By donation":"Por donación","Cancelled":"Cancelado","cancelled":"cancelado","Changed":"Cambió","Check your connection and try again.":"Revisa tu conexión e inténtalo de nuevo.","Classes":"Clases","Classes from last week. New times are not posted yet":"Clases de la semana pasada. Aún no hay horarios nuevos","Classes today and tomorrow":"Clases de hoy y mañana","Close":"Cerrar","Coming up":"Lo que viene","Contact":"Contacto","Contact for visitors (optional)":"Contacto para visitantes (opcional)","Contact the host":"Contactar al anfitrión","Copy link":"Copiar enlace","Dance":"Danza","Healing":"Sanación","Music":"Música","Food":"Comida","Workshop":"Taller","Performance":"Espectáculo","Other":"Otros","Done":"Listo","Event":"Evento","Events":"Eventos","Events did not load. Check your connection and open the page again.":"Los eventos no cargaron. Revisa tu conexión y abre la página otra vez.","Fill in every field to continue.":"Llena todos los campos para continuar.","For example the right time":"Por ejemplo, la hora correcta","Free":"Gratis","Following":"Siguiendo","Full schedule on the host's page":"Horario completo en la página del anfitrión","Host":"Anfitrión","Host not posted":"Anfitrión no publicado","It is cancelled":"Está cancelado","Link copied":"Enlace copiado","Link to your schedule or page":"Enlace a tu horario o página","Your website, Instagram or booking page":"Tu sitio web, Instagram o página de reservas","WhatsApp number or link":"Número de WhatsApp o enlace","Loading events…":"Cargando eventos…","Loading…":"Cargando…","Message on WhatsApp":"Escribir por WhatsApp","Message the host on Instagram":"Escribir al anfitrión por Instagram","Message the host on WhatsApp":"Escribir al anfitrión por WhatsApp","Book on the host's page":"Reservar en la página del anfitrión","See the host's page":"Ver la página del anfitrión","Name of the venue, host or practitioner":"Nombre del espacio, anfitrión o facilitador","No practitioners are listed yet.":"Aún no hay facilitadores.","No signal. This is the schedule saved on this phone":"Sin señal. Este es el horario guardado en este teléfono","No upcoming events have a host listed yet.":"Aún no hay eventos próximos con anfitrión.","Not now":"Ahora no","Not on the map yet":"Aún no están en el mapa","Not posted":"No publicado","Nothing free is posted for this day.":"No hay nada gratis publicado para este día.","Nothing matches in the next two weeks.":"No hay resultados en las próximas dos semanas.","Nothing matches that.":"No hay resultados.","Nothing more is posted for today":"No hay nada más publicado para hoy","Nothing on your list yet.":"Tu lista está vacía.","Nothing posted for the coming days.":"No hay nada publicado para los próximos días.","Nothing posted for this day yet.":"Aún no hay nada publicado para este día.","Nothing starts in the next two hours.":"Nada empieza en las próximas dos horas.","Now":"Ahora","Offering":"Servicio","On my list":"En mi lista","Open in Google Maps":"Abrir en Google Maps","Open today's events in one tap.":"Abre los eventos de hoy con un toque.","Opened":"Abierto","Other apps":"Otras apps","Pick as many as you like. You can change this at any time.":"Elige todos los que quieras. Puedes cambiarlo cuando quieras.","Place not posted":"Lugar no publicado","Price":"Precio","Price not posted":"Precio no publicado","Print":"Imprimir","Put it at your door or on your counter. A scan opens your page on Qué Pasa.":"Ponlo en tu puerta o en tu mostrador. Al escanearlo se abre tu página en Qué Pasa.","QR code":"Código QR","Qué Pasa sits with your apps, like any other app.":"Qué Pasa queda junto a tus apps, como cualquier otra.","Regular classes, next 7 days":"Clases regulares, próximos 7 días","Saved on this phone":"Guardado en este teléfono","Scan to see our classes and events":"Escanea para ver nuestras clases y eventos","See full poster":"Ver el afiche completo","See the calendar":"Ver el calendario","See the schedule":"Ver el horario","Send":"Enviar","Send the detail":"Enviar el detalle","Share":"Compartir","Share this event":"Comparte este evento","Share this page":"Compartir esta página","Show all events":"Mostrar todos los eventos","Show my events":"Mostrar mis eventos","Showing the first 80. Add a word to narrow it.":"Se muestran los primeros 80. Agrega una palabra para reducir.","Something else":"Otra cosa","Something wrong? Tell us":"¿Algo está mal? Avísanos","Still to come today":"Lo que falta hoy","Thank you":"Gracias","That did not load. Check your connection.":"No cargó. Revisa tu conexión.","That did not send":"No se envió","That event is no longer listed.":"Ese evento ya no está publicado.","That page is no longer listed.":"Esa página ya no está publicada.","The end time must be after the start time.":"La hora de fin debe ser después de la hora de inicio.","The map did not load. Check your connection.":"El mapa no cargó. Revisa tu conexión.","The map needs a signal.":"El mapa necesita señal.","The pin is at the boat dock":"El punto está en el muelle","The place is wrong":"El lugar está mal","The time is wrong":"La hora está mal","Their page":"Su página","These open in Google Maps.":"Estos se abren en Google Maps.","This is cancelled.":"Esto está cancelado.","Time not posted":"Hora no publicada","Tomorrow":"Mañana","Type a word. Results show as you type.":"Escribe una palabra. Los resultados aparecen mientras escribes.","We check it and correct the listing.":"Lo revisamos y corregimos la publicación.","What are you interested in?":"¿Qué te interesa?","What is wrong?":"¿Qué está mal?","When":"Cuándo","Where":"Dónde","You sent several reports today. Please send more tomorrow.":"Enviaste varios avisos hoy. Por favor envía más mañana.","Your events":"Tus eventos","Sending…":"Enviando…","A number on a pin: events and classes still to come there today. The blue dots are the boat docks.":"Un número en un punto: eventos y clases que faltan hoy en ese lugar. Los puntos azules son los muelles.","and {n} more":"y {n} más","Opened {n} times on Qué Pasa in the last month":"Abierto {n} veces en Qué Pasa en el último mes","Hi, I found you on Qué Pasa.":"Hola, te encontré en Qué Pasa.","Hi, I found you on Qué Pasa. I am writing about \"{t}\" on {d}.":"Hola, te encontré en Qué Pasa. Te escribo por \"{t}\" del {d}.","{n} on Qué Pasa: classes and events":"{n} en Qué Pasa: clases y eventos","{n} on Qué Pasa":"{n} en Qué Pasa","We got {n}. We check the link and add your events and classes within a day or two.":"Recibimos {n}. Revisamos el enlace y agregamos tus eventos y clases en uno o dos días.","We open your link, check that it is in {towns}, and add what it lists. This can take a day or two.":"Abrimos tu enlace, revisamos que esté en {towns} y agregamos lo que publica. Puede tardar uno o dos días.","From {t}":"Desde {t}","{n} event":"{n} evento","{n} events":"{n} eventos","at":"en","not confirmed":"sin confirmar","Found on {s}. Check the details with the host.":"Visto en {s}. Confirma los detalles con el anfitrión.","Seen on {s}. Check the details with the host.":"Visto en {s}. Confirma los detalles con el anfitrión.","a visitor":"un visitante","a flyer in town":"un afiche en el pueblo","WhatsApp events group":"el grupo de eventos de WhatsApp","the host's schedule":"el horario del anfitrión","No contact was posted for this event.":"No se publicó contacto para este evento.","Look for details on the poster.":"Busca los detalles en el afiche.","No longer listed":"Ya no está publicado","This time comes from an earlier week. This host changes its classes each week, so ask the host first.":"Esta hora es de una semana anterior. Este anfitrión cambia sus clases cada semana, así que pregúntale primero.","Events need 3 days notice. The earliest date is {d}.":"Los eventos necesitan 3 días de aviso. La primera fecha posible es {d}.","{n} characters left":"Quedan {n} caracteres","Tap <b>Share</b> in your browser's bar.<small>On newer iPhones, tap ••• first.</small>":"Toca <b>Compartir</b> en la barra de tu navegador.<small>En iPhones nuevos, toca ••• primero.</small>","Choose <b>Add to Home Screen</b>.":"Elige <b>Agregar a inicio</b>.","Choose <b>Add to Home screen</b>.":"Elige <b>Agregar a la pantalla principal</b>.","Tap <b>Add</b>. Qué Pasa sits with your apps.":"Toca <b>Agregar</b>. Qué Pasa queda junto a tus apps.","Tap the <b>menu</b> at the top right of your browser.":"Toca el <b>menú</b> arriba a la derecha de tu navegador.","From Qué Pasa, {site}":"De Qué Pasa, {site}","Google Calendar takes one event at a time. Tap Add for each event, then save it in Google Calendar.":"Google Calendar acepta un evento a la vez. Toca Agregar en cada evento y guárdalo en Google Calendar.","{s}{a} to {s}{b}":"{s}{a} a {s}{b}","Language":"Idioma","Pictures from the host's own page.":"Fotos de la página del anfitrión.","Is this yours? Update it":"¿Es tuyo? Actualízalo","Poster for your door, with this code (PDF)":"Afiche para tu puerta, con este código (PDF)","Update this page":"Actualizar esta página","What should change?":"¿Qué debe cambiar?","For example: new class times, a new contact number, a better description":"Por ejemplo: nuevos horarios, un nuevo número de contacto, una mejor descripción","Your page, so we can check it is you":"Tu página, para confirmar que eres tú","Your website or Instagram, with the new information or picture":"Tu sitio web o Instagram, con la nueva información o foto","Your WhatsApp number (optional)":"Tu número de WhatsApp (opcional)","We check that the request comes from the host, then we update the page. This can take a day or two. To add pictures, post them on your own page and send us that link.":"Confirmamos que la solicitud viene del anfitrión y luego actualizamos la página. Puede tardar uno o dos días. Para agregar fotos, publícalas en tu propia página y envíanos ese enlace.","Tell us what should change.":"Dinos qué debe cambiar.","That link does not look right.":"Ese enlace no parece correcto.","We check it and update the page within a day or two.":"Lo revisamos y actualizamos la página en uno o dos días."};
 let LANG=(()=>{const s=store.get('qp-lang','');return s==='es'||s==='en'?s:/^es\b/i.test(navigator.language||'')?'es':'en'})();
 document.documentElement.lang=LANG;
 const setLang=l=>{store.set('qp-lang',l);try{sessionStorage.setItem('qp-keep',JSON.stringify({day:typeof CUR==='number'&&DAYS[CUR]?ymd(DAYS[CUR]):'',hash:location.hash,top:cal.scrollTop/PX,f:F}))}catch(e){}
@@ -503,8 +522,15 @@ const setLang=l=>{store.set('qp-lang',l);try{sessionStorage.setItem('qp-keep',JS
   try{const sw=navigator.serviceWorker&&navigator.serviceWorker.controller;if(sw)sw.postMessage({qpFast:1})}catch(e){}
   location.reload()};
 const tr=(s,v)=>{let o=LANG==='es'&&Object.hasOwn(ES,s)?ES[s]:s;if(v)for(const k of Object.keys(v))o=o.split('{'+k+'}').join(v[k]);return o};
+/* A text that names the place: pt() fills the place's words into the English and into its saved Spanish, and gives the English.
+   The English is written into the page, and the Spanish is found like that of any other label. */
+const fillT=(s,v)=>{for(const k of Object.keys(v))s=s.split('{'+k+'}').join(v[k]);return s};
+const pt=(s,en,es)=>{const o=fillT(s,en);if(Object.hasOwn(ES,s))ES[o]=fillT(ES[s],es||en);return o};
+ES[PLACE.tagline.en]=PLACE.tagline.es;ES[PLACE.group.lead.en]=PLACE.group.lead.es;
+pt('Share it in the WhatsApp group "{group}"',{group:PLACE.group.name});pt('Price in {currency}',{currency:PLACE.currency.name});
+const CHECKTOWN=pt('We open your link, check that it is in {towns}, and add what it lists. This can take a day or two.',{towns:joinOr(TOWNS,'or')},{towns:joinOr(TOWNS,'o')});
 let TD={},TE={};
-const TDR=[[/^With /,'Con '],[/ with /g,' con '],[/\bBook on their page\./g,'Reserva en su página.'],[/\bGuests staying there join free\./g,'Gratis para quienes se hospedan ahí.'],[/\bMain Platform\b/g,'Plataforma principal'],[/^Sauna session$/,'Sesión de sauna'],[/^Rooftop class\b/,'Clase en la azotea'],[/\bCash only\./g,'Solo efectivo.'],[/\bAt the Gathering Garden, inside Unicorn Reborn\./g,'En el Gathering Garden, dentro de Unicorn Reborn.'],[/\bMessage KEFI on WhatsApp to reserve\./g,'Escribe a KEFI por WhatsApp para reservar.'],[/\bRooftop shala\. Drop in, no reservation needed\./g,'Shala en la azotea. Llega sin reservar.'],[/\b75 minutes of class, then 30 minutes of open mat\./g,'75 minutos de clase y luego 30 minutos de práctica libre.'],[/\bAsk KEFI where the group meets\./g,'Pregunta a KEFI dónde se reúne el grupo.'],[/\bQ(\d+) to Q(\d+)\b/g,'Q$1 a Q$2'],[/^(Con [^.]*?) and /,'$1 y '],[/\bFrom their weekly schedule on Instagram\./g,'De su horario semanal en Instagram.'],[/\bOn Del Lago's lakefront yoga platform\./g,'En la plataforma de yoga de Del Lago, frente al lago.']];
+const TDR=[[/^With /,'Con '],[/ with /g,' con '],[/\bBook on their page\./g,'Reserva en su página.'],[/\bGuests staying there join free\./g,'Gratis para quienes se hospedan ahí.'],[/\bMain Platform\b/g,'Plataforma principal'],[/^Sauna session$/,'Sesión de sauna'],[/^Rooftop class\b/,'Clase en la azotea'],[/\bCash only\./g,'Solo efectivo.'],[/\bRooftop shala\. Drop in, no reservation needed\./g,'Shala en la azotea. Llega sin reservar.'],[/\b75 minutes of class, then 30 minutes of open mat\./g,'75 minutos de clase y luego 30 minutos de práctica libre.'],[new RegExp('\\b'+PLACE.currency.find+'(\\d+) to '+PLACE.currency.find+'(\\d+)\\b','g'),SYM.replace(/\$/g,'$$$$')+'$1 a '+SYM.replace(/\$/g,'$$$$')+'$2'],[/^(Con [^.]*?) and /,'$1 y '],[/\bFrom their weekly schedule on Instagram\./g,'De su horario semanal en Instagram.'],...(PLACE.phrases||[]).map(r=>[new RegExp(r[0],r[1]),r[2]])];
 /* Host texts are saved in both languages: es.json holds the Spanish of each stored text, en.json the English of a text that was stored in Spanish. The phrase rules are only a net for a text that is newer than the saved file. */
 const trd=s=>{s=String(s||'');if(!s)return s;if(LANG!=='es')return Object.hasOwn(TE,s)?String(TE[s]):s;if(Object.hasOwn(TD,s))return String(TD[s]);if(Object.hasOwn(TE,s))return s;let o=s;for(const[a,b]of TDR)o=o.replace(a,b);return o};
 const NOTR='.ev>b,.mi>div,.host>summary>span,.pc h3,.glist li>div,.sub strong,.d,.ds,.mpop b,.mpop li';
@@ -524,15 +550,15 @@ const toMin=s=>{const[h,m]=s.split(':').map(Number);return h*60+m};
 const fmtT=s=>{let[h,m]=s.split(':').map(Number);const ap=h>=12?'pm':'am';h=h%12||12;return h+(m?':'+pad(m):'')+' '+ap};
 const WD=LANG==='es'?['Dom','Lun','Mar','Mié','Jue','Vie','Sáb']:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MO=LANG==='es'?['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic']:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const fmtD=d=>WD[d.getDay()]+' '+d.getDate()+' '+MO[d.getMonth()];
-const money=p=>p<0?tr('Not posted'):p?'Q'+p:tr('Free');
-/* The price a visitor sees: the price in quetzales when it is filed, else a US dollar price, else the price the description states. */
+const money=p=>p<0?tr('Not posted'):p?SYM+p:tr('Free');
+/* The price a visitor sees: the price in the place's own money when it is filed, else a US dollar price, else the price the description states. */
 function priceLabel(p,usd,d){
   if(p>=0)return money(p);
   if(usd>0)return 'US$'+usd;
   d=String(d||'');let m;
-  if(m=d.match(/\bQ\s?(\d{2,5})\s?(?:-|–|to)\s?Q?\s?(\d{2,5})\b/))return tr('Q{a} to Q{b}',{a:m[1],b:m[2]});
+  if(m=d.match(RANGE_RE))return tr('{s}{a} to {s}{b}',{s:SYM,a:m[1],b:m[2]});
   if(m=d.match(/US\$\s?(\d{1,4}(?:\.\d{1,2})?)/))return 'US$'+m[1];
-  if(m=d.match(/\bQ\s?(\d{2,5})\b/))return 'Q'+m[1];
+  if(m=d.match(PRICE_RE))return SYM+m[1];
   if(/donation/i.test(d))return tr('By donation');
   return '';
 }
@@ -576,12 +602,12 @@ function norm(r){
   if(!r||typeof r!=='object')return null;
   const s=String(r.start||'').trim(),en=String(r.end||'').trim();
   if(!/^\d{4}-\d{2}-\d{2}$/.test(String(r.date||''))||(s&&!T24.test(s))||/^rejected$/.test(String(r.status||'')))return null;
-  /* Only San Marcos La Laguna and Tzununá. An event that names another town is left out; one with no town stays. */
-  const tw=String(r.town||'').trim();if(tw&&!/^(san marcos|tzunun)/i.test(tw.normalize('NFD').replace(/[\u0300-\u036f]/g,'')))return null;
+  /* Only the towns on the place card. An event that names another town is left out; one with no town stays. */
+  const tw=String(r.town||'').trim();if(tw&&!TOWN_RE.test(tw.normalize('NFD').replace(/[\u0300-\u036f]/g,'')))return null;
   const ad=!s;let e=en,ne=0;
   if(!ad&&(!T24.test(en)||toMin(en)<=toMin(s))){ne=1;const m=Math.min(toMin(s)+90,1439);e=pad(Math.floor(m/60))+':'+pad(m%60)}
   const ty=r.type==='performance'?'show':Object.hasOwn(TYPES,String(r.type))?String(r.type):'other';
-  const p=r.price_q===''||r.price_q==null||isNaN(Number(r.price_q))?-1:Number(r.price_q);
+  const pv=r.price_q!==undefined?r.price_q:r.price,p=pv===''||pv==null||isNaN(Number(pv))?-1:Number(pv);
   return {id:String(r.event_id||'').replace(/[^A-Za-z0-9-]/g,'')||'ev',date:String(r.date),ad:ad?1:0,ne:ne,cx:/^cancel/i.test(String(r.status||''))?1:0,chg:trd(String(r.changed||'').slice(0,80)),
     img:/^posters\/[A-Za-z0-9-]+\.(jpg|png|webp)$/.test(String(r.poster||''))?String(r.poster):'',
     from:String(r.source||'').slice(0,40),bl:trd(String(r.blurb||'').slice(0,90)),ct:contactUrl(r.contact),t:trd(String(r.title||'Event')),t0:String(r.title||'Event'),type:ty,s:s,e:e,p:p,pl:priceLabel(p,Number(r.price_usd)||0,r.description),v:String(r.place||''),town:String(r.town||''),hn:String(r.host||''),url:String(r.link||''),d:trd(String(r.description||''))};
@@ -666,7 +692,7 @@ function renderCal(){
     const all=evsFor(d),ad=all.filter(e=>e.ad),l=all.filter(e=>!e.ad);all.forEach(e=>OCC[e.oid]=e);
     ADS.push(ad.length>0);
     const off=i+N0,lab=off===0?'Today':off===1?'Tomorrow':WD[d.getDay()];
-    cols.push(`<section class="day${off===0?' today':''}"><div class="hd"><div><small>${lab}</small><strong>${d.getDate()}<span>${MO[d.getMonth()]}</span></strong></div><div class="nw">Nawal<br>${mnum(nawal(d).n)}${nawal(d).n} ${esc(nawal(d).name)}</div></div><div class="ad">${ad.map(adblk).join('')}</div><div class="body">${dayHtml(l)}${off===0&&nt>0?`<div class="now" style="top:${nt}px"></div>`:''}${all.length?'':`<p class="none">${STATE==='ok'&&F.now&&off===0?tr('Nothing starts in the next two hours.'):STATE==='ok'&&F.free?tr('Nothing free is posted for this day.'):EMPTY[STATE]}</p>`}</div></section>`);
+    cols.push(`<section class="day${off===0?' today':''}"><div class="hd"><div><small>${lab}</small><strong>${d.getDate()}<span>${MO[d.getMonth()]}</span></strong></div>${PLACE.day_sign==='nawal'?`<div class="nw">Nawal<br>${mnum(nawal(d).n)}${nawal(d).n} ${esc(nawal(d).name)}</div>`:''}</div><div class="ad">${ad.map(adblk).join('')}</div><div class="body">${dayHtml(l)}${off===0&&nt>0?`<div class="now" style="top:${nt}px"></div>`:''}${all.length?'':`<p class="none">${STATE==='ok'&&F.now&&off===0?tr('Nothing starts in the next two hours.'):STATE==='ok'&&F.free?tr('Nothing free is posted for this day.'):EMPTY[STATE]}</p>`}</div></section>`);
     const pill=strip.children[i];if(pill)pill.classList.toggle('has',all.length>0);
   });
   cal.innerHTML=`<div class="grid${ADS[CUR]?'':' noad'}" style="--n:${DAYS.length}"><div class="gut"><div class="hd"></div><div class="ad"></div><div class="hrs">${hrs}</div></div><div class="win"><div class="track">${cols.join('')}</div></div></div>`;
@@ -697,7 +723,7 @@ const toNow=()=>{const k=ymd(T0),up=REAL.filter(o=>o.date===k&&!o.ad&&toMin(o.e)
 
 function renderFilters(){
   const have=new Set(REAL.concat(HO).map(e=>e.type));F.types.forEach(t=>have.add(t));
-  const towns=['all','San Marcos','Tzununá'];
+  const towns=['all',...TOWNS];
   $('#chips').innerHTML=`<select class="chip" id="town" aria-label="Town">${towns.map(t=>`<option value="${t}"${F.town===t?' selected':''}>${t==='all'?'All towns':t}</option>`).join('')}</select>`+
     `<button class="chip all" style="--c:var(--ink)" data-k="" aria-pressed="${!F.types.length&&!F.fav&&!F.all&&!F.now}">Events</button>`+
     `<button class="chip every" style="--c:var(--ink)" data-k="+" aria-pressed="${!!F.all}">All</button>`+
@@ -751,7 +777,7 @@ cal.addEventListener('click',e=>{
 const toastEl=document.createElement('div');toastEl.className='toast';toastEl.hidden=true;toastEl.setAttribute('role','status');document.body.appendChild(toastEl);let toastT=0;
 const toast=m=>{toastEl.textContent=m;toastEl.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{toastEl.hidden=true},3500)};
 /* Sharing. A shared link names the event by its date, start time, title and place, so it still finds the event after the schedule files are rebuilt. */
-const SITE='https://quepasaatitlan.com/',slug=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const SITE='https://'+PLACE.domain+'/',slug=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const lkey=e=>e.date+'.'+(e.ad?'day':e.s.replace(':',''))+'.'+slug(e.t0||e.t).slice(0,28)+'.'+slug(e.v||e.hn).slice(0,14);
 const elink=(e,ref)=>ref==='share'?SITE+'e/'+lkey(e)+'/':SITE+(ref?'?ref='+ref:'')+'#e='+lkey(e);
 const shareText=e=>e.t+'\n'+fmtD(e.day)+(e.ad?'':', '+fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e)))+(e.v?', '+e.v:'')+'\n'+elink(e,'share');
@@ -769,7 +795,7 @@ function qrSheet(n){
   loadLib('lib/qr.js').then(()=>{
     const q=qrcode(0,'M');q.addData(hlink(n,'qr-venue'));q.make();SHE=null;delete sheet.dataset.img;
     sheet.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="sht" style="--c:var(--lake)"><button class="x" id="shx" aria-label="${tr('Close')}">×</button><div class="shb">
-      <div class="qrc"><p class="wm">Qué Pasa</p>${q.createSvgTag({cellSize:6,margin:4,scalable:true})}<h2 id="sht">${esc(n)}</h2><p>${tr('Scan to see our classes and events')}</p><small>quepasaatitlan.com</small></div>
+      <div class="qrc"><p class="wm">Qué Pasa</p>${q.createSvgTag({cellSize:6,margin:4,scalable:true})}<h2 id="sht">${esc(n)}</h2><p>${tr('Scan to see our classes and events')}</p><small>${esc(PLACE.domain)}</small></div>
       <button class="go" id="qrp">${tr('Print')}</button><p class="note" style="margin:10px 0 0">${tr('Put it at your door or on your counter. A scan opens your page on Qué Pasa.')}</p><p id="qrpo" hidden style="margin:12px 0 0"></p></div></div>`;
     sheet.hidden=false;sheet.querySelector('#shx').focus();
     /* A ready poster for the venue: its name, a photo and this QR code, with no dates on it, so it never goes out of date (print/index.json lists the venues that have one). */
@@ -785,12 +811,46 @@ function openLinked(k){
   openSheet(oid);return true;
 }
 function tryLinked(){if(!PENDING)return;if(STATE==='ok'){const k=PENDING;PENDING=null;openLinked(k);if(PENDCAL){PENDCAL=false;if(SHE&&!SHE.cx)addIcs([SHE],'que-pasa-event.ics')}}else if(STATE==='error'){PENDING=null}}
+/* Everything a person sends goes into one Google Form (hostform.json), which files it in the place's inbox sheet; tools/inbox.py reads it back.
+   A picture is made small in the browser (which also drops its location data) and sent as a few rows of text, so no account is needed. */
+function sendRow(name,town,link,data){
+  if(!HFORM)return Promise.reject(0);
+  const fd=new URLSearchParams(),f=HFORM.fields;
+  fd.set(f.name,name.slice(0,140));fd.set(f.town,townOr(town));fd.set(f.link,link);fd.set(f.contact,typeof data==='string'?data:JSON.stringify(data));
+  return fetch(HFORM.action,{method:'POST',mode:'no-cors',body:fd});
+}
+function smallPic(file,side,limit){
+  return new Promise((ok,no)=>{
+    const u=URL.createObjectURL(file),im=new Image();
+    im.onerror=()=>{URL.revokeObjectURL(u);no(new Error('pic'))};
+    im.onload=()=>{
+      const k=Math.min(1,side/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');
+      c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);
+      if(Math.min(c.width,c.height)<200){no(new Error('pic'));return}
+      let q=.8,b='';do{b=c.toDataURL('image/jpeg',q).split(',')[1]||'';q-=.12}while(b.length>limit&&q>.3);
+      b&&b.length<=limit*1.5?ok(b):no(new Error('pic'));
+    };im.src=u;
+  });
+}
+async function sendPics(files,name,town,side,limit,say){
+  const day=ymd(T0),log=store.get('qp-pics',{d:day,n:0});let used=log.d===day?log.n:0;const ids=[],L=[...files].slice(0,3);
+  if(used+L.length>12)throw new Error('many');
+  const small=[];for(const f of L)small.push(await smallPic(f,side,limit));
+  for(let i=0;i<small.length;i++){
+    say(tr('Sending picture {a} of {b}',{a:i+1,b:small.length}));
+    const id=[...crypto.getRandomValues(new Uint8Array(10))].map(x=>(x%36).toString(36)).join(''),n=Math.ceil(small[i].length/30000);
+    for(let j=0;j<n;j++)await sendRow('PICTURE: '+name,town,'https://'+PLACE.domain+'/',id+'|'+(j+1)+'/'+n+'|'+small[i].slice(j*30000,(j+1)*30000));
+    ids.push(id);store.set('qp-pics',{d:day,n:++used});
+  }
+  return ids;
+}
+const picErr=e=>e&&e.message==='pic'?tr('That picture could not be read. Try another one.'):e&&e.message==='many'?tr('That is a lot of pictures for one day. Try again tomorrow.'):tr('That did not send')+'. '+tr('Check your connection and try again.');
 /* Something wrong? A visitor names the fault in two taps. The report goes into the same form as "Add your venue", marked REPORT, and the daily review checks it. */
 const REPK={time:'The time is wrong',cancel:'It is cancelled',place:'The place is wrong',other:'Something else'};
 function sendReport(e,kind,note){
   if(!HFORM)return Promise.reject(0);
   const fd=new URLSearchParams(),f=HFORM.fields;
-  fd.set(f.name,('REPORT: '+REPK[kind]+' | '+(e.t0||e.t)).slice(0,120));fd.set(f.town,e.town==='Tzununá'?'Tzununá':'San Marcos');fd.set(f.link,elink(e));
+  fd.set(f.name,('REPORT: '+REPK[kind]+' | '+(e.t0||e.t)).slice(0,120));fd.set(f.town,townOr(e.town));fd.set(f.link,elink(e));
   fd.set(f.contact,[e.date,e.ad?'':e.s,e.v,e.hn,note].filter(Boolean).join(' | ').slice(0,400));
   return fetch(HFORM.action,{method:'POST',mode:'no-cors',body:fd});
 }
@@ -816,22 +876,22 @@ function reportSent(e,kind){
  let v26=/Version\/(2[6-9]|[3-9]\d)[.\d]* /.test(ua);try{v26=v26||CSS.supports('anchor-name','--a')||CSS.supports('position-area','top')}catch(e){}
  if(ios&&v26)document.documentElement.classList.add('edge')}
 /* Event details */
-/* Add to calendar. Guatemala keeps the same clock all year (6 hours behind UTC), so the file states times in UTC.
+/* Add to calendar. The place keeps the same clock all year (the card gives its hours from UTC), so the file states times in UTC.
    An event with no posted end time is entered as one hour; one with no posted time as a whole day. */
 const CALI='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>';
 function calInfo(e){
   const d=e.day,day=ymd(d).replace(/-/g,''),next=ymd(addD(d,1)).replace(/-/g,''),a=e.ad?0:toMin(e.s),b=e.ad?0:e.ne?Math.min(a+60,1439):toMin(e.e),
-    hm=m=>pad(Math.floor(m/60))+pad(m%60)+'00',utc=m=>new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate(),0,m+360)).toISOString().replace(/[-:]|\.\d+/g,'');
-  return {title:e.t,loc:[e.v,e.town==='San Marcos'?'San Marcos La Laguna':e.town,'Sololá, Guatemala'].filter(Boolean).join(', '),
-    text:[e.d,e.pl?tr('Price')+': '+e.pl:'',e.hn?tr('Host')+': '+e.hn:'',/^https:\/\//.test(e.url)?e.url:'',tr('From Qué Pasa, quepasaatitlan.com')].filter(Boolean).join('\n'),
+    hm=m=>pad(Math.floor(m/60))+pad(m%60)+'00',utc=m=>new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate(),0,m-PLACE.utc_offset_hours*60)).toISOString().replace(/[-:]|\.\d+/g,'');
+  return {title:e.t,loc:[e.v,townFull(e.town),PLACE.region].filter(Boolean).join(', '),
+    text:[e.d,e.pl?tr('Price')+': '+e.pl:'',e.hn?tr('Host')+': '+e.hn:'',/^https:\/\//.test(e.url)?e.url:'',tr('From Qué Pasa, {site}',{site:PLACE.domain})].filter(Boolean).join('\n'),
     g:e.ad?day+'/'+next:day+'T'+hm(a)+'/'+day+'T'+hm(b),
     ics:e.ad?['DTSTART;VALUE=DATE:'+day,'DTEND;VALUE=DATE:'+next]:['DTSTART:'+utc(a),'DTEND:'+utc(b)]};
 }
-const gcal=e=>{const c=calInfo(e);return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(c.title)+'&dates='+c.g+'&ctz=America%2FGuatemala&location='+encodeURIComponent(c.loc)+'&details='+encodeURIComponent(c.text)};
+const gcal=e=>{const c=calInfo(e);return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(c.title)+'&dates='+c.g+'&ctz='+encodeURIComponent(PLACE.tz)+'&location='+encodeURIComponent(c.loc)+'&details='+encodeURIComponent(c.text)};
 function icsFile(list){
   const x=t=>String(t).replace(/\\/g,'\\\\').replace(/([;,])/g,'\\$1').replace(/\r?\n/g,'\\n'),fold=l=>l.replace(/(.{70})(?=.)/g,'$1\r\n '),
-    stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,''),out=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Que Pasa//quepasaatitlan.com//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH'];
-  list.forEach(e=>{const c=calInfo(e);out.push('BEGIN:VEVENT','UID:'+lkey(e)+'@quepasaatitlan.com','DTSTAMP:'+stamp,
+    stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,''),out=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Que Pasa//'+PLACE.domain+'//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH'];
+  list.forEach(e=>{const c=calInfo(e);out.push('BEGIN:VEVENT','UID:'+lkey(e)+'@'+PLACE.domain,'DTSTAMP:'+stamp,
     ...c.ics,'SUMMARY:'+x(c.title),'LOCATION:'+x(c.loc),'DESCRIPTION:'+x(c.text),'END:VEVENT')});
   return out.concat('END:VCALENDAR').map(fold).join('\r\n')+'\r\n';
 }
@@ -905,7 +965,7 @@ function openSheet(oid){
       ${e.cx?`<p class="warn">${tr('This is cancelled.')}</p>`:e.chg?`<p class="warn chg">${tr('Changed')}: ${esc(e.chg)}</p>`:''}
       <dl class="facts">
         <div><dt>${ICON.when}<span class="vh">When</span></dt><dd>${fmtD(e.day)}<small>${when}</small></dd></div>
-        <div><dt>${ICON.where}<span class="vh">Where</span></dt><dd>${e.v?`<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent([e.v,e.town==='San Marcos'?'San Marcos La Laguna':e.town,'Sololá, Guatemala'].filter(Boolean).join(', '))}" target="_blank" rel="noopener">${esc(where)}<small>Open in Google Maps</small></a>${(()=>{const pg=pageOf(e.v),pv=pg||(Object.hasOwn(ALIAS,e.v)?ALIAS[e.v]:e.v);return (!e.hn||(pg&&slug(pg)!==slug(hk(e))))?`<a class="hostl" id="vgo" href="#h=${esc(slug(pv))}"><small>All events and classes here</small></a>`:''})()}`:esc(where)}</dd></div>
+        <div><dt>${ICON.where}<span class="vh">Where</span></dt><dd>${e.v?`<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent([e.v,townFull(e.town),PLACE.region].filter(Boolean).join(', '))}" target="_blank" rel="noopener">${esc(where)}<small>Open in Google Maps</small></a>${(()=>{const pg=pageOf(e.v),pv=pg||(Object.hasOwn(ALIAS,e.v)?ALIAS[e.v]:e.v);return (!e.hn||(pg&&slug(pg)!==slug(hk(e))))?`<a class="hostl" id="vgo" href="#h=${esc(slug(pv))}"><small>All events and classes here</small></a>`:''})()}`:esc(where)}</dd></div>
         <div><dt>${ICON.price}<span class="vh">Price</span></dt><dd>${e.pl?esc(e.pl):'Price not posted'}</dd></div>
         <div><dt>${ICON.host}<span class="vh">Host</span></dt><dd>${e.hn?`<a class="hostl" id="hgo" href="#h=${esc(slug(hk(e)))}">${esc(e.hn)}<small>See all their events and classes</small></a>`:'Host not posted'}</dd></div>
       </dl>
@@ -914,7 +974,7 @@ function openSheet(oid){
       <div class="acts"><button class="act" id="want" aria-pressed="${on}">${HEART}<span>My list</span></button>${e.cx?'':`<button class="act" id="acal" aria-expanded="false">${CALI}<span>Calendar</span></button>`}<a class="act wa" id="swa" href="https://wa.me/?text=${encodeURIComponent(shareText(e))}" target="_blank" rel="noopener">${WAI}<span>WhatsApp</span></a></div>
       ${e.cx?'':`<div class="addcal" id="pcal" hidden><a href="${esc(gcal(e))}" target="_blank" rel="noopener">${CALI}Google Calendar</a><button id="ics">${CALI}Apple Calendar</button></div>`}
       ${e.old?'<p class="note" style="margin:12px 0 0">This time comes from an earlier week. This host changes its classes each week, so ask the host first.</p>':''}
-      ${e.from?`<p class="note" style="margin:12px 0 0">${tr(/^a /.test(e.from)?'Seen on {s}. Check the details with the host.':'Found on {s}. Check the details with the host.',{s:esc(tr(e.from))})}</p>`:''}
+      ${e.from?`<p class="note" style="margin:12px 0 0">${tr(e.from==='a visitor'?'Sent in by {s}. Check the details with the host.':/^a /.test(e.from)?'Seen on {s}. Check the details with the host.':'Found on {s}. Check the details with the host.',{s:esc(tr(e.from))})}</p>`:''}
       ${HFORM?`<button class="rep" id="rep">Something wrong? Tell us</button>`:''}
     </div>
   </div>`;
@@ -928,7 +988,7 @@ function practSheet(n){
   SHE=null;CALL=null;delete sheet.dataset.img;
   sheet.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="sht" style="--c:${TYPES[o.type].c}"><button class="x" id="shx" aria-label="Close">×</button><div class="shb">
     <div class="prh">${o.photo?`<img class="pp" src="${o.photo}" alt="">`:`<span class="pp" aria-hidden="true">${esc(P.ini)}</span>`}<div><h2 id="sht">${esc(n)}</h2><span class="tag"><i></i>${esc(o.title)}</span></div></div>
-    <dl class="facts">${o.town?`<div><dt>${ICON.where}<span class="vh">Where</span></dt><dd>${esc(o.town==='San Marcos'?'San Marcos La Laguna':o.town)}</dd></div>`:''}${o.price?`<div><dt>${ICON.price}<span class="vh">Price</span></dt><dd>${esc(o.price)}</dd></div>`:''}</dl>
+    <dl class="facts">${o.town?`<div><dt>${ICON.where}<span class="vh">Where</span></dt><dd>${esc(townFull(o.town))}</dd></div>`:''}${o.price?`<div><dt>${ICON.price}<span class="vh">Price</span></dt><dd>${esc(o.price)}</dd></div>`:''}</dl>
     ${o.about?`<p class="d">${esc(o.about)}</p>`:''}
     ${ct?`<a class="go" href="${esc(waText(ct,tr('Hi, I found you on Qué Pasa.')))}" target="_blank" rel="noopener">${/wa\.me\//.test(ct)?'Message on WhatsApp':'Contact'}</a>`:''}
     ${o.url&&o.url!==ct?`<a class="go alt" href="${esc(o.url)}" target="_blank" rel="noopener">${/instagram\.com\//.test(o.url)?'Instagram':'Their page'}</a>`:''}
@@ -1014,7 +1074,7 @@ function renderHosts(){
    A pin shows how many events and classes are still to come there today. A long press on the map shows that spot's position, for adding a venue. */
 let MAP=null,MAPL=null,PINS=null,MAPFIT=0;
 const loadCss=href=>new Promise(ok=>{if(document.querySelector('link[data-l="'+href+'"]'))return ok();const l=document.createElement('link');l.rel='stylesheet';l.href=href;l.dataset.l=href;l.onload=()=>ok();l.onerror=()=>ok();document.head.appendChild(l)});
-const gmaps=(n,town)=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([n,town==='Tzununá'?'Tzununá':'San Marcos La Laguna','Sololá, Guatemala'].join(', '));
+const gmaps=(n,town)=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([n,townFull(townOr(town)),PLACE.region].join(', '));
 function renderMap(names,venues){
   const note=$('#hmapn'),list=$('#hmapl');
   if(navigator.onLine===false){note.textContent=tr('The map needs a signal.');return}
@@ -1033,7 +1093,7 @@ function renderMap(names,venues){
       const html=`<div class="mpop"><b>${esc(title)}</b>${ev.length?`<small>${tr('Still to come today')}</small><ul>${ev.slice(0,4).map(e=>`<li>${e.ad?'':fmtT(e.s)+' '}${esc(e.t)}</li>`).join('')}${ev.length>4?`<li>${tr('and {n} more',{n:ev.length-4})}</li>`:''}</ul>`:`<small>${tr('Nothing more is posted for today')}</small>`}${p.approx?`<small>${tr('The pin is at the boat dock')}</small>`:''}<p>${host?`<a href="#h=${slug(host)}">${tr('See the schedule')}</a>`:''}<a href="${esc(gmaps(title,''))}" target="_blank" rel="noopener">Google Maps</a></p></div>`;
       LF.marker([p.lat,p.lng],{title:title,zIndexOffset:ev.length?600:0,icon:LF.divIcon({className:'',html:`<span class="mpin${ev.length?' on':''}">${ev.length||''}</span>`,iconSize:[26,26],iconAnchor:[13,13]})}).addTo(MAPL).bindPopup(html,{maxWidth:250});pts.push([p.lat,p.lng])});
     (Array.isArray(pj.docks)?pj.docks:[]).forEach(k=>{LF.marker([k.lat,k.lng],{title:tr('Boat dock'),icon:LF.divIcon({className:'',html:'<span class="mdock"></span>',iconSize:[18,18],iconAnchor:[9,9]})}).addTo(MAPL).bindPopup(`<div class="mpop"><b>${tr('Boat dock')}: ${esc(k.name)}</b></div>`)});
-    if(!MAPFIT){MAP.setView([14.7242,-91.2600],16);MAPFIT=1}
+    if(!MAPFIT){const m0=PLACE.towns[0].map;MAP.setView([m0[0],m0[1]],m0[2]);MAPFIT=1}
     setTimeout(()=>MAP.invalidateSize(),60);
     note.textContent=tr('A number on a pin: events and classes still to come there today. The blue dots are the boat docks.');
     const rest=venues.filter(n=>!used.has(n)).sort((a,b)=>a.localeCompare(b));
@@ -1069,23 +1129,28 @@ $('#hlist').addEventListener('click',e=>{
 });
 
 /* Add event */
-const minD=addD(T0,3);
+const minD=addD(T0,1);
 $('#f-type').innerHTML=Object.entries(TYPES).map(([k,t])=>`<option value="${k}">${t.n}</option>`).join('');
 $('#f-date').min=ymd(minD);
 $('#f-desc').addEventListener('input',e=>{$('#f-left').textContent=tr('{n} characters left',{n:200-e.target.value.length})});
 function renderSubs(){
-  $('#subs').innerHTML=SUBS.length?`<h3>Your events</h3>`+SUBS.map(s=>`<div class="sub"><strong>${esc(s.title)}</strong><span class="pill">Saved on this phone</span><br>${esc(s.date)}, ${esc(fmtT(s.start))}, ${esc(s.place)}, ${esc(s.town)}, ${s.price?'Q'+esc(s.price):tr('Free')}</div>`).join(''):'';
+  $('#subs').innerHTML=SUBS.length?`<h3>Your events</h3>`+SUBS.map(s=>`<div class="sub"><strong>${esc(s.title)}</strong><span class="pill">Sent</span><br>${esc(s.date)}, ${esc(fmtT(s.start))}, ${esc(s.place)}, ${esc(s.town)}${s.price===''?'':', '+(Number(s.price)?esc(SYM)+esc(s.price):tr('Free'))}</div>`).join(''):'';
 }
 $('#form').addEventListener('submit',e=>{
   e.preventDefault();const v=id=>$('#f-'+id).value.trim(),err=$('#ferr');
-  const miss=['title','date','start','end','place','desc','host','wa'].find(k=>!v(k));
-  if(miss){err.textContent='Fill in every field to continue.';$('#f-'+miss).focus();return}
-  if(v('date')<ymd(minD)){err.textContent=tr('Events need 3 days notice. The earliest date is {d}.',{d:fmtD(minD)});$('#f-date').focus();return}
-  if(v('end')<=v('start')){err.textContent='The end time must be after the start time.';$('#f-end').focus();return}
+  const miss=['title','date','start','place','desc','host','wa'].find(k=>!v(k));
+  if(miss){err.textContent=tr('This one is needed too.');$('#f-'+miss).focus();return}
+  if(v('date')<ymd(minD)){err.textContent=tr('We need a day to check it. The earliest date is {d}.',{d:fmtD(minD)});$('#f-date').focus();return}
+  if(v('end')&&v('end')<=v('start')){err.textContent='The end time must be after the start time.';$('#f-end').focus();return}
   err.textContent='';
-  SUBS.unshift({title:v('title'),type:v('type'),town:v('town'),date:v('date'),start:v('start'),end:v('end'),price:Number(v('price'))||0,place:v('place'),desc:v('desc'),host:v('host')});
+  let link=v('link');if(link&&!/^https?:\/\//i.test(link))link='https://'+link;
+  if($('#f-web').value)return;
+  const btn=e.target.querySelector('button[type=submit]');btn.disabled=true;
+  sendRow('EVENT: '+v('title'),v('town'),link||'https://'+PLACE.domain+'/',{date:v('date'),start:v('start'),end:v('end'),type:v('type'),price:v('price'),place:v('place'),host:v('host'),contact:v('wa'),about:v('desc')}).then(()=>{btn.disabled=false;gcount('sent-event','Event sent');
+  SUBS.unshift({title:v('title'),type:v('type'),town:v('town'),date:v('date'),start:v('start'),end:v('end'),price:v('price'),place:v('place'),desc:v('desc'),host:v('host')});
   store.set('qp-subs',SUBS);e.target.reset();$('#f-left').textContent='200 characters left';renderSubs();
   $('#subs').scrollIntoView({behavior:'smooth',block:'start'});
+  }).catch(()=>{btn.disabled=false;err.textContent=tr('That did not send')+'. '+tr('Check your connection and try again.')});
 });
 
 /* Search: every word typed must be in the title, host, place, kind or description. Looks at today and the next 14 days. */
@@ -1208,7 +1273,7 @@ function savedNote(on){
   offl.style.bottom=document.querySelector('nav.tabs').offsetHeight+'px';offl.hidden=false;
 }
 addEventListener('online',()=>{if(!offl.hidden)location.reload()});
-if('serviceWorker' in navigator&&self===top&&/^(quepasaatitlan\.com|127\.0\.0\.1)$/.test(location.hostname))addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})});
+if('serviceWorker' in navigator&&self===top&&(location.hostname===PLACE.domain||location.hostname==='127.0.0.1'))addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})});
 /* Visitor counts with GoatCounter: no cookies, no personal data. It starts only when analytics.json names a site code, and only on the site itself.
    Page views carry the link's utm_source and utm_campaign tags (QR code or shared link); taps on Book and on the contact button are counted as events. */
 (()=>{
@@ -1229,19 +1294,28 @@ if('serviceWorker' in navigator&&self===top&&/^(quepasaatitlan\.com|127\.0\.0\.1
    and the web scan checks the link before anything is listed. Without hostform.json the section stays hidden. */
 (()=>{
   const box=$('#haddb'),hf=$('#hf');let cfg=null;
+  const WHERE=['Our website','Instagram posts','Instagram stories','A WhatsApp group','A poster or board','We have no regular schedule'];
+  const whereSel=id=>`<label>${tr('Where do you post your schedule?')}<select id="${id}"><option value="">${tr('Choose one')}</option>${WHERE.map(w=>`<option value="${w}">${tr(w)}</option>`).join('')}</select></label>`;
+  const picIn=(id,t)=>`<label>${t}<input id="${id}" type="file" accept="image/*" multiple class="pf"></label>`;
+  const say=t=>{const b=hf.querySelector('button[type=submit]');if(b)b.textContent=t};
+  const fail=(form,e)=>{const b=form.querySelector('button[type=submit]'),err=$('#hf-err');b.disabled=false;b.textContent=tr('Send');err.textContent=picErr(e);err.hidden=false};
   fetch('hostform.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{
-    if(c&&/^https:\/\/docs\.google\.com\/forms\/.+\/formResponse$/.test(String(c.action||''))&&c.fields&&['name','town','link','contact'].every(k=>/^entry\.\d+$/.test(String(c.fields[k]||'')))){cfg=c;HFORM=c;box.hidden=false}
+    if(c&&/^https:\/\/docs\.google\.com\/forms\/.+\/formResponse$/.test(String(c.action||''))&&c.fields&&['name','town','link','contact'].every(k=>/^entry\.\d+$/.test(String(c.fields[k]||'')))){cfg=c;HFORM=c;box.hidden=false;$('#posb').hidden=$('#form').hidden=$('#formh').hidden=false}
   }).catch(()=>{});
   const close=()=>{hf.hidden=true;hf.innerHTML=''};
   $('#haddb').addEventListener('click',()=>{
     hf.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="hft"><button class="x" id="hfx" aria-label="Close">×</button><div class="shb"><h2 id="hft">Add your venue or practice</h2>
       <form id="hff" novalidate><label>Name of the venue, host or practitioner<input id="hf-name" required maxlength="80" autocomplete="organization"></label>
-      <label>Town<select id="hf-town"><option>San Marcos</option><option>Tzununá</option></select></label>
-      <label>Link to your schedule or page<input id="hf-link" required maxlength="300" inputmode="url" placeholder="Your website, Instagram or booking page"></label>
+      <label>Town<select id="hf-town">${TOWNS.map(t=>`<option>${esc(t)}</option>`).join('')}</select></label>
+      <label>Website<input id="hf-link" maxlength="300" inputmode="url" placeholder="Your website or booking page"></label>
+      <label>Instagram<input id="hf-ig" maxlength="120" autocapitalize="none" placeholder="@yourname"></label>
+      ${whereSel('hf-where')}
+      <label>What do you offer? (optional)<textarea id="hf-about" maxlength="300" rows="3" placeholder="For example: daily yoga at 9 am, massage, a cacao ceremony on Fridays"></textarea></label>
       <label>Contact for visitors (optional)<input id="hf-contact" maxlength="120" placeholder="WhatsApp number or link"></label>
+      ${picIn('hf-pics','Pictures of your place or work (up to 3)')}
       <input class="hp" id="hf-web" tabindex="-1" autocomplete="off" aria-hidden="true">
       <p class="err" id="hf-err" hidden></p><button class="go" type="submit">Send</button>
-      <p class="note" style="margin:0">We open your link, check that it is in San Marcos or Tzununá, and add what it lists. This can take a day or two.</p></form></div></div>`;
+      <p class="note" style="margin:0">${esc(CHECKTOWN)}</p></form></div></div>`;
     hf.hidden=false;$('#hf-name').focus();
   });
   /* "Is this yours? Update it": the host says what should change and how we can check it is them. Nothing changes on the site by itself:
@@ -1250,25 +1324,27 @@ if('serviceWorker' in navigator&&self===top&&/^(quepasaatitlan\.com|127\.0\.0\.1
     const b=e.target.closest('[data-own]');if(!b||!cfg)return;const n=b.dataset.own;
     hf.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="hft"><button class="x" id="hfx" aria-label="Close">×</button><div class="shb"><h2 id="hft">${tr('Update this page')}</h2><p class="d" style="margin:0 0 10px"><strong>${esc(n)}</strong></p>
       <form id="hfu" novalidate data-n="${esc(n)}"><label>${tr('What should change?')}<textarea id="hu-note" required maxlength="300" rows="3" placeholder="${tr('For example: new class times, a new contact number, a better description')}"></textarea></label>
-      <label>${tr('Your page, so we can check it is you')}<input id="hu-link" maxlength="300" inputmode="url" placeholder="${tr('Your website or Instagram, with the new information or picture')}"></label>
+      <label>${tr('Your page, so we can check it is you')}<input id="hu-link" maxlength="300" inputmode="url" placeholder="${tr('Your website or Instagram')}"></label>
+      ${whereSel('hu-where')}
+      ${picIn('hu-pics',tr('New pictures (up to 3)'))}
       <label>${tr('Your WhatsApp number (optional)')}<input id="hu-contact" maxlength="60" inputmode="tel"></label>
       <input class="hp" id="hf-web" tabindex="-1" autocomplete="off" aria-hidden="true">
       <p class="err" id="hf-err" hidden></p><button class="go" type="submit">${tr('Send')}</button>
-      <p class="note" style="margin:0">${tr('We check that the request comes from the host, then we update the page. This can take a day or two. To add pictures, post them on your own page and send us that link.')}</p></form></div></div>`;
+      <p class="note" style="margin:0">${tr('We check that the request comes from the host, then we update the page. This can take a day or two.')}</p></form></div></div>`;
     hf.hidden=false;$('#hu-note').focus();
   });
   hf.addEventListener('submit',e=>{
     if(e.target.id!=='hfu')return;e.preventDefault();e.stopImmediatePropagation();if(!cfg)return;
     const n=e.target.dataset.n,note=$('#hu-note').value.trim().replace(/\s+/g,' '),contact=$('#hu-contact').value.trim(),err=$('#hf-err');let link=$('#hu-link').value.trim();
     if(link&&!/^https?:\/\//i.test(link))link='https://'+link;
-    const bad=note.length<4?tr('Tell us what should change.'):link&&!/^https?:\/\/[^\s.]+\.[^\s]{2,}$/i.test(link)?tr('That link does not look right.'):'';
+    const bad=note.length<4&&!$('#hu-pics').files.length?tr('Tell us what should change.'):link&&!/^https?:\/\/[^\s.]+\.[^\s]{2,}$/i.test(link)?tr('That link does not look right.'):'';
     if(bad){err.textContent=bad;err.hidden=false;return}
     if($('#hf-web').value){close();return}
-    const fd=new URLSearchParams();fd.set(cfg.fields.name,('UPDATE: '+n).slice(0,120));fd.set(cfg.fields.town,'San Marcos');fd.set(cfg.fields.link,link||hlink(n,'own'));fd.set(cfg.fields.contact,(contact+' | '+note).slice(0,400));
     const done=ok=>{hf.querySelector('.shb').innerHTML=ok?`<h2 id="hft">${tr('Thank you')}</h2><p>${tr('We check it and update the page within a day or two.')}</p><button class="go" id="hfok">${tr('Done')}</button>`
       :`<h2 id="hft">${tr('That did not send')}</h2><p>${tr('Check your connection and try again.')}</p><button class="go" id="hfok">${tr('Close')}</button>`};
     e.target.querySelector('button[type=submit]').disabled=true;gcount('tap-update','Update request');
-    fetch(cfg.action,{method:'POST',mode:'no-cors',body:fd}).then(()=>done(true)).catch(()=>done(false));
+    const form=e.target,where=$('#hu-where').value;
+    sendPics($('#hu-pics').files,n,TOWNS[0],1100,130000,say).then(pics=>sendRow('UPDATE: '+n,TOWNS[0],link||hlink(n,'own'),{contact,note,schedule:where,pics})).then(()=>done(true)).catch(x=>x&&x.message?fail(form,x):done(false));
   });
   hf.addEventListener('click',e=>{if(e.target===hf||e.target.id==='hfx'||e.target.id==='hfok')close()});
   addEventListener('keydown',e=>{if(e.key==='Escape'&&!hf.hidden)close()});
@@ -1276,16 +1352,36 @@ if('serviceWorker' in navigator&&self===top&&/^(quepasaatitlan\.com|127\.0\.0\.1
     e.preventDefault();if(!cfg)return;
     const name=$('#hf-name').value.trim(),town=$('#hf-town').value,contact=$('#hf-contact').value.trim(),err=$('#hf-err');let link=$('#hf-link').value.trim();
     if(link&&!/^https?:\/\//i.test(link))link='https://'+link;
-    const bad=!name?'Add the venue or host name.':!/^https?:\/\/[^\s.]+\.[^\s]{2,}$/i.test(link)?'Add a link to your schedule, such as your website or Instagram page.':'';
+    const igm=$('#hf-ig').value.trim().match(/^(?:https?:\/\/)?(?:www\.)?(?:instagram\.com\/)?@?([A-Za-z0-9._]{2,30})\/?(?:\?.*)?$/),ig=igm?'https://www.instagram.com/'+igm[1]+'/':'';
+    const bad=!name?'Add the venue or host name.':$('#hf-ig').value.trim()&&!ig?'That Instagram name does not look right.':link&&!/^https?:\/\/[^\s.]+\.[^\s]{2,}$/i.test(link)?'That link does not look right.':!link&&!ig?'Add your website or your Instagram, so we can check it.':'';
     if(bad){err.textContent=bad;err.hidden=false;return}
     if($('#hf-web').value){close();return}
-    const fd=new URLSearchParams();fd.set(cfg.fields.name,name);fd.set(cfg.fields.town,town);fd.set(cfg.fields.link,link);fd.set(cfg.fields.contact,contact);
+    const form=e.target,where=$('#hf-where').value,about=$('#hf-about').value.trim().replace(/\s+/g,' ');
     const done=ok=>{hf.querySelector('.shb').innerHTML=ok?`<h2 id="hft">Thank you</h2><p>${tr('We got {n}. We check the link and add your events and classes within a day or two.',{n:esc(name)})}</p><button class="go" id="hfok">Done</button>`
       :`<h2 id="hft">That did not send</h2><p>Check your connection and try again.</p><button class="go" id="hfok">Close</button>`};
     e.target.querySelector('button[type=submit]').disabled=true;
     /* Google Forms gives no readable answer to another site, so a finished request counts as sent. */
-    fetch(cfg.action,{method:'POST',mode:'no-cors',body:fd}).then(()=>done(true)).catch(()=>done(false));
+    sendPics($('#hf-pics').files,name,town,1100,130000,say).then(pics=>sendRow(name,town,link||ig,{contact,website:link,instagram:ig,schedule:where,about,pics})).then(()=>done(true)).catch(x=>x&&x.message?fail(form,x):done(false));
   });
+  /* A photo of a poster or notice board: the web scan reads the events on it. The photo itself is never shown on the site. */
+  $('#posb').addEventListener('click',()=>{
+    hf.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="hft"><button class="x" id="hfx" aria-label="Close">×</button><div class="shb"><h2 id="hft">Send a photo of a poster</h2><p class="d" style="margin:0 0 10px">One poster per photo works best. Go close, so the date and time are easy to read.</p>
+      <form id="hfp" novalidate>${picIn('hp-pics','Photos (up to 3)')}
+      <label>Town<select id="hp-town">${TOWNS.map(t=>`<option>${esc(t)}</option>`).join('')}</select></label>
+      <input class="hp" id="hf-web" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="err" id="hf-err" hidden></p><button class="go" type="submit">Send</button>
+      <p class="note" style="margin:0">We read the events from the photo. The photo itself is not shown on the site.</p></form></div></div>`;
+    hf.hidden=false;
+  });
+  hf.addEventListener('submit',e=>{
+    if(e.target.id!=='hfp')return;e.preventDefault();e.stopImmediatePropagation();if(!cfg||$('#hf-web').value)return;
+    const form=e.target,files=$('#hp-pics').files,town=$('#hp-town').value,err=$('#hf-err');
+    if(!files.length){err.textContent=tr('Choose a photo first.');err.hidden=false;return}
+    form.querySelector('button[type=submit]').disabled=true;gcount('sent-poster','Poster photo');
+    sendPics(files,'poster',town,1700,360000,say).then(pics=>sendRow('POSTER: '+town,town,'https://'+PLACE.domain+'/',{pics})).then(()=>{
+      hf.querySelector('.shb').innerHTML=`<h2 id="hft">Thank you</h2><p>${tr('We add the events we can read from the photo, usually within a day.')}</p><button class="go" id="hfok">Done</button>`;
+    }).catch(x=>fail(form,x));
+  },true);
 })();
 /* First visit: one screen asking what the visitor is interested in. The answer becomes the calendar filter, which the chips above the calendar can change at any time. */
 const onb=$('#onb');
@@ -1319,7 +1415,7 @@ Promise.all([fetch('events.json',{cache:'no-store'}).then(r=>{SAVED=r.headers.ge
   const key=e=>e.date+'|'+(e.t0||e.t).toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,12),seen=new Set(REAL.flatMap(e=>[e.id,key(e)]));
   (Array.isArray(wb)?wb:[]).map(norm).filter(Boolean).forEach(e=>{if(!seen.has(e.id)&&!seen.has(key(e))){seen.add(e.id);seen.add(key(e));REAL.push(e)}});
   if(sc&&typeof sc==='object'){SCHED=sc;setAlias();HO=classOcc()}
-  OFFERS=(Array.isArray(of)?of:[]).filter(o=>o&&typeof o==='object'&&String(o.name||'').trim()).slice(0,200).map(o=>({name:String(o.name).trim().slice(0,60),type:Object.hasOwn(TYPES,String(o.type))?String(o.type):'other',town:['San Marcos','Tzununá'].includes(o.town)?o.town:'',title:trd(String(o.title||'Offering').slice(0,30)),about:trd(String(o.about||'').slice(0,200)),price:String(o.price||'').slice(0,40),photo:/^(posters|people)\/[A-Za-z0-9-]+\.(jpg|png|webp)$/.test(String(o.photo||''))?String(o.photo):'',ct:contactUrl(o.contact),url:/^https:\/\/[^\s"<>]+$/.test(String(o.link||''))?String(o.link):''}));
+  OFFERS=(Array.isArray(of)?of:[]).filter(o=>o&&typeof o==='object'&&String(o.name||'').trim()).slice(0,200).map(o=>({name:String(o.name).trim().slice(0,60),type:Object.hasOwn(TYPES,String(o.type))?String(o.type):'other',town:TOWNS.includes(o.town)?o.town:'',title:trd(String(o.title||'Offering').slice(0,30)),about:trd(String(o.about||'').slice(0,200)),price:String(o.price||'').slice(0,40),photo:/^(posters|people)\/[A-Za-z0-9-]+\.(jpg|png|webp)$/.test(String(o.photo||''))?String(o.photo):'',ct:contactUrl(o.contact),url:/^https:\/\/[^\s"<>]+$/.test(String(o.link||''))?String(o.link):''}));
   STATE='ok';renderFilters();renderCal();renderHosts();renderMine();if(idx()===-N0&&!KEEP)toNow();tryLinked();
   if(SAVED||navigator.onLine===false)savedNote(true);else store.set('qp-fresh',Date.now());
 }).catch(()=>{STATE='error';renderCal();renderHosts();tryLinked()});

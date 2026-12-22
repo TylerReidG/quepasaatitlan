@@ -6,3 +6,5 @@
 - `site.py`: builds the site copy from the app folder (adds the icons' links, the manifest and `noindex`).
 
 Run the audit before every change to `index.html`, and after it is live.
+- `inbox.py`: reads what people sent in through the site from the downloaded inbox sheet, and rebuilds their pictures.
+- `place.py`: copies the place card (`place.json`) into the app and checks that no place words are written in the app outside it. Every other tool reads the card with `load_card()`.

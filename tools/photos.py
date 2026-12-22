@@ -15,7 +15,10 @@ import io, json, os, re, subprocess, sys, unicodedata
 from urllib.parse import urljoin, urlparse
 from PIL import Image
 
-UA = 'Mozilla/5.0 (compatible; QuePasaAtitlan/1.0; +https://quepasaatitlan.com)'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode = True
+from place import load_card
+UA = 'Mozilla/5.0 (compatible; QuePasa/1.0; +https://' + load_card()['domain'] + ')'
 
 
 def get(url, binary=False, limit=6_000_000):

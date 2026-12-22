@@ -3,10 +3,11 @@
 
     python3 -I tools/save.py "<task name>" "<one line: what changed>" [--code] [--dry]
 
-Run it in a clone of TylerReidG/quepasaatitlan after editing the data files in the clone's root folder. It:
-  1. checks that every data file is valid and has not shrunk by accident;
+Run it in a clone of the site's repository after editing the data files in the clone's root folder. It:
+  1. checks that every data file is valid and has not shrunk by accident, that every event is in a town on the place card
+     (place.json), and that the app still matches the card (tools/place.py --check);
   2. checks that only files this kind of run may touch were changed (data, posters, photos, share pages, print files;
-     with --code also index.html, sw.js, venues.html, tools/ and ideas.md);
+     with --code also index.html, sw.js, venues.html, tools/ and ideas.md; place.json and tasks/ only from the chat with Tyler);
   3. sets deep links (tools/deeplinks.py: a class's button opens that exact class on the host's site) and fills the saved Spanish texts (tools/translate.py). If a text still has no Spanish it stops with exit code 2 and
      lists the texts: add each one to es.json (or, for a text that is itself Spanish, its English to en.json), then run again;
   4. rebuilds the share pages (tools/sharepages.py);
@@ -18,6 +19,11 @@ import datetime, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.join(ROOT, 'tools')
+sys.path.insert(0, TOOLS)
+sys.dont_write_bytecode = True
+from place import load_card
+PLACE = load_card(ROOT)
+TOWNS = [t['name'] for t in PLACE['towns']]
 DATA_OK = re.compile(r'^(events|events-web|blurbs|contacts|contacts-venues|schedules|sources|offerings|venues|posters|es|en|photos|pins|status)\.json$'
                      r'|^posters/[A-Za-z0-9-]+\.(jpg|png|webp)$|^photos/[A-Za-z0-9-]+\.(jpg|png|webp)$|^people/[A-Za-z0-9-]+\.(jpg|png|webp)$'
                      r'|^e/|^404\.html$|^print/[a-z0-9-]+\.pdf$|^print/index\.json$')
@@ -86,11 +92,11 @@ def check_data():
             stop(1, f'{name} went from {a} to {b} entries. That looks like lost data, so nothing was saved. If it is right, save in two smaller steps.')
     if len(got['events.json']) < 1:
         stop(1, 'events.json holds no event')
-    towns = {'San Marcos', 'Tzununá', ''}
+    towns = set(TOWNS) | {''}
     bad = [str(e.get('title'))[:40] for e in got['events.json'] + got['events-web.json'] if isinstance(e, dict) and str(e.get('town', '')) not in towns]
-    bad += [str(c.get('title'))[:40] for c in sc['classes'] if isinstance(c, dict) and str(c.get('town', '')) not in ('San Marcos', 'Tzununá')]
+    bad += [str(c.get('title'))[:40] for c in sc['classes'] if isinstance(c, dict) and str(c.get('town', '')) not in TOWNS]
     if bad:
-        stop(1, 'only San Marcos and Tzununá belong on the calendar; fix or remove: ' + '; '.join(bad[:6]))
+        stop(1, 'only ' + ' and '.join(TOWNS) + ' belong on the calendar; fix or remove: ' + '; '.join(bad[:6]))
     for e in got['events.json'] + got['events-web.json']:
         if not isinstance(e, dict) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(e.get('date', ''))) or not str(e.get('title', '')).strip():
             stop(1, 'an event has no title or no YYYY-MM-DD date: ' + json.dumps(e, ensure_ascii=False)[:160])
@@ -108,6 +114,9 @@ def main():
     task, note = args[0][:60], ' '.join(args[1].split())[:300]
     code, dry = '--code' in sys.argv, '--dry' in sys.argv
     check_data()
+    r = subprocess.run([sys.executable, '-I', os.path.join(TOOLS, 'place.py'), ROOT, '--check'], capture_output=True, text=True)
+    if r.returncode != 0:
+        stop(1, (r.stdout or r.stderr).strip()[-400:])
     # buttons open the exact class on the host's site where the host offers that (best effort, never stops a save)
     try:
         d = subprocess.run([sys.executable, '-I', os.path.join(TOOLS, 'deeplinks.py'), ROOT], capture_output=True, text=True, timeout=240)
@@ -128,7 +137,7 @@ def main():
         stop(1, 'the share pages could not be built: ' + (r.stderr or r.stdout).strip()[-300:])
     paths = changed_paths()
     # tasks/ holds Tyler's saved instructions for the scheduled tasks: only the chat with Tyler may change them, never a scheduled run
-    wrong = [p for p in paths if not (DATA_OK.search(p) or (code and CODE_OK.search(p)) or (code and task == 'Claude in chat' and re.search(r'^tasks/[a-z-]+\.md$', p)))]
+    wrong = [p for p in paths if not (DATA_OK.search(p) or (code and CODE_OK.search(p)) or (code and task == 'Claude in chat' and re.search(r'^tasks/[a-z-]+\.md$|^place\.json$|^manifest\.webmanifest$|^tools/README\.md$|^\.gitignore$', p)))]
     if wrong:
         stop(4, 'this run may not change: ' + ', '.join(wrong[:8]) + '. Put those files back (git checkout -- <file>, or delete a new file) and run again.')
     real = [p for p in paths if p != 'status.json' and not p.startswith('e/') and p != '404.html']
@@ -146,7 +155,7 @@ def main():
         return
     try:
         git('add', '-A')
-        local = (now - datetime.timedelta(hours=6)).strftime('%d %b %H:%M')
+        local = (now + datetime.timedelta(hours=PLACE['utc_offset_hours'])).strftime('%d %b %H:%M')
         git('-c', 'user.name=Claude', '-c', 'user.email=noreply@anthropic.com', 'commit', '-q', '-m', f'{task}, {local}: {note}'[:200])
         for attempt in (1, 2):
             a = git('-c', 'push.negotiate=true', 'push', '-q', 'origin', 'HEAD:main', check=False)

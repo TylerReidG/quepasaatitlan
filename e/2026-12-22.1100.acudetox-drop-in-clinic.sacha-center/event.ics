@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-22.1100.acudetox-drop-in-clinic.sacha-center@quepasaatitla
+ n.com
+DTSTAMP:20261222T000000Z
+DTSTART:20261222T170000Z
+DTEND:20261222T190000Z
+SUMMARY:AcuDetox Drop-in Clinic
+LOCATION:Sacha Center\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Weekly ear acupuncture clinic by Ready 4 Change Wellness. 
+ Arrive before 12:30 pm.\nPrice: Q111\nHost: Sacha Center\nhttps://quep
+ asaatitlan.com/e/2026-12-22.1100.acudetox-drop-in-clinic.sacha-center/
+ \nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
