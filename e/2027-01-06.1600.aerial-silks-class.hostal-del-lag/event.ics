@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-06.1600.aerial-silks-class.hostal-del-lag@quepasaatitlan.c
+ om
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T220000Z
+DTEND:20270107T000000Z
+SUMMARY:Aerial Silks Class
+LOCATION:Hostal Del Lago\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:On Del Lago's lakefront yoga platform. Cash only.\nPrice: 
+ Q200\nHost: Hostal Del Lago\nhttps://www.instagram.com/dellagoatitlan/
+ p/DhDpR0wB4MP/\nhttps://quepasaatitlan.com/e/2027-01-06.1600.aerial-si
+ lks-class.hostal-del-lag/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

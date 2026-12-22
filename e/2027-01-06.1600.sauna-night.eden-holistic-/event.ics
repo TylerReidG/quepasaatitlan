@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-06.1600.sauna-night.eden-holistic-@quepasaatitlan.com
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T220000Z
+DTEND:20270107T030000Z
+SUMMARY:Sauna Night
+LOCATION:Eden Holistic Retreat\, San Marcos La Laguna\, Sololá\, Guate
+ mala
+DESCRIPTION:Women's hour 4 pm to 6 pm\, silent hour 6 pm to 7 pm\, ope
+ n to all 7 pm to 9 pm. Towel rental Q15.\nPrice: Q75\nHost: Eden Holis
+ tic Retreat\nhttps://www.instagram.com/edenatitlan/p/DTvPqJ0jqVz/\nhtt
+ ps://quepasaatitlan.com/e/2027-01-06.1600.sauna-night.eden-holistic-/\
+ nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

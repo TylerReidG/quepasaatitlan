@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-06.1500.move-into-being-dance-class.atitlan-eco-re@quepasa
+ atitlan.com
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T210000Z
+DTEND:20270106T230000Z
+SUMMARY:Move Into Being Dance Class
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:With Lia. From their weekly schedule on Instagram.\nPrice:
+  Q120\nHost: Atitlan Eco Retreat\nhttps://www.instagram.com/atitlaneco
+ retreat/\nhttps://quepasaatitlan.com/e/2027-01-06.1500.move-into-being
+ -dance-class.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

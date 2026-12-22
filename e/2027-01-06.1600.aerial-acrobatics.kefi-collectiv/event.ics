@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-06.1600.aerial-acrobatics.kefi-collectiv@quepasaatitlan.co
+ m
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T220000Z
+DTEND:20270106T230000Z
+SUMMARY:Aerial Acrobatics
+LOCATION:KEFI Collective\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Kaleesa. From their weekly schedule on Instagram.\nHo
+ st: KEFI Collective\nhttps://www.unicornreborn.com/kefi\nhttps://quepa
+ saatitlan.com/e/2027-01-06.1600.aerial-acrobatics.kefi-collectiv/\nFro
+ m Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
