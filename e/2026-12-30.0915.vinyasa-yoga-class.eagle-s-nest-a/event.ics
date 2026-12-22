@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30.0915.vinyasa-yoga-class.eagle-s-nest-a@quepasaatitlan.c
+ om
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T151500Z
+DTEND:20261230T161500Z
+SUMMARY:Vinyasa Yoga Class
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Lau Figueiredo. Secret Garden - Upper. US$20. Book on
+  their page. Guests staying there join free.\nPrice: US$20\nHost: Eagl
+ e's Nest Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12
+ -30&session=147072611\nhttps://quepasaatitlan.com/e/2026-12-30.0915.vi
+ nyasa-yoga-class.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30.1130.yin-yoga.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T173000Z
+DTEND:20261230T190000Z
+SUMMARY:Yin Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Lau Figueiredo. Main Platform. US$29. Book on their p
+ age. Guests staying there join free.\nPrice: US$29\nHost: Eagle's Nest
+  Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12-30&sess
+ ion=144085788\nhttps://quepasaatitlan.com/e/2026-12-30.1130.yin-yoga.e
+ agle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

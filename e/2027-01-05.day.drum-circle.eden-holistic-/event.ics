@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-05.day.drum-circle.eden-holistic-@quepasaatitlan.com
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Drum Circle
+LOCATION:Eden Holistic Retreat\, San Marcos La Laguna\, Sololá\, Guate
+ mala
+DESCRIPTION:Weekly Tuesday drum circle at Eden. The time is not posted
+ \, so ask Eden first.\nHost: Eden Holistic Retreat\nhttps://quepasaati
+ tlan.com/e/2027-01-05.day.drum-circle.eden-holistic-/\nFrom Qué Pasa\,
+  quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

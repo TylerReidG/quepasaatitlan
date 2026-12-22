@@ -380,18 +380,6 @@
   "price": ""
  },
  {
-  "name": "Eran (Shamana Ayurvedic Center)",
-  "type": "healing",
-  "town": "San Marcos",
-  "title": "Ayurvedic bodywork",
-  "about": "Shiro Dhara oil pouring with face and head massage, Ayurvedic massage and bodywork, and Ayurvedic consultations with coaching.",
-  "contact": "+502 5731 3686",
-  "link": "https://shamana-atitlan.com",
-  "posted": "2026-12-21",
-  "source": "WhatsApp events group",
-  "price": ""
- },
- {
   "name": "Batya (Shamana)",
   "type": "healing",
   "town": "San Marcos",
@@ -402,5 +390,17 @@
   "posted": "2026-12-21",
   "source": "WhatsApp events group",
   "price": ""
+ },
+ {
+  "name": "Marga Samadhi",
+  "type": "healing",
+  "town": "San Marcos",
+  "title": "Sound healing and readings",
+  "about": "Sound healing journeys of 90 minutes, and I-Ching and divination readings of 60 minutes (US$175), at Lush. She also offers a 60-minute session she calls Cellular Reset (US$288).",
+  "contact": "+1 917 592 7147",
+  "link": "https://margasamadhi.com/menu",
+  "posted": "2026-12-21",
+  "source": "WhatsApp events group",
+  "price": "Sound journey US$140 for 90 minutes"
  }
 ]

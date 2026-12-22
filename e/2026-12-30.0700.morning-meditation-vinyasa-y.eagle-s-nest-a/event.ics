@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30.0700.morning-meditation-vinyasa-y.eagle-s-nest-a@quepas
+ aatitlan.com
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T130000Z
+DTEND:20261230T150000Z
+SUMMARY:Morning Meditation + Vinyasa Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Mahana Cordonnier. Main Platform. US$35. Book on thei
+ r page. Guests staying there join free.\nPrice: US$35\nHost: Eagle's N
+ est Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12-30&s
+ ession=141079722\nhttps://quepasaatitlan.com/e/2026-12-30.0700.morning
+ -meditation-vinyasa-y.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.
+ com
+END:VEVENT
+END:VCALENDAR
