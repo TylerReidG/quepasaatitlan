@@ -292,7 +292,17 @@ with sync_playwright() as pw:
         ok_pic = p.evaluate("n=>{const d=[...document.querySelectorAll('#hlist details.host')].find(d=>d.dataset.h===n),i=[...d.querySelectorAll('.pics img')];return i.length>0&&i[0].naturalWidth>300}", shown[0])
         check('a venue with pictures shows them', ok_pic, shown[0])
     p.locator('#hseg button[data-s=pract]').click(); p.wait_for_timeout(300)
-    check('practitioners show as cards with a way to reach them', p.locator('#hlist .pc').count() == 0 or p.locator('#hlist .pc .hl a').count() > 0)
+    n_pc = p.locator('#hlist .pc').count()
+    check('the practitioner list is plain: no buttons or links on the cards', n_pc == 0 or p.locator('#hlist .pc button, #hlist .pc a').count() == 0, p.locator('#hlist .pc button, #hlist .pc a').count())
+    if n_pc:
+        nm = p.locator('#hlist .pc h3').first.inner_text().strip()
+        p.locator('#hlist .pc').first.click(); p.wait_for_timeout(400)
+        check('tapping a practitioner opens their page with the buttons', p.evaluate("!document.querySelector('#sheet').hidden") and nm.replace('★ ', '') in p.locator('#sheet #sht').inner_text()
+              and p.locator('#sheet #pfav').count() == 1 and p.locator('#sheet [data-own]').count() == 1 and p.locator('#sheet a.act[href^="https://wa.me/?text="]').count() == 1)
+        p.locator('#sheet #pfav').click(); p.wait_for_timeout(400)
+        check('a practitioner can be followed from their page', p.locator('#sheet #pfav[aria-pressed=true]').count() == 1 and p.locator('#hlist .pc .fvm').count() == 1)
+        p.locator('#sheet #pfav').click(); p.wait_for_timeout(300)
+        if p.locator('#shx').count(): p.locator('#shx').click(); p.wait_for_timeout(300)
     p.locator('#hseg button[data-s=map]').click(); p.wait_for_timeout(4000)
     check('the map shows venue pins', p.locator('#hmap .mpin').count() > 5, p.locator('#hmapn').inner_text())
     p.locator('#hseg button[data-s=venue]').click(); p.wait_for_timeout(300)
@@ -330,6 +340,30 @@ with sync_playwright() as pw:
             print('SKIP  weak-signal check: this test browser did not start the helper file')
     except Exception as e:
         print('SKIP  weak-signal check:', str(e)[:80])
+
+    # 8z. From an event page, the host's name opens that host's page with everything they run
+    try:
+        p.goto(BASE, wait_until='networkidle'); p.wait_for_function("document.querySelectorAll('.day .ev').length>0", timeout=15000)
+        p.locator('#chips .chip.all').click(); p.wait_for_timeout(400)
+        oids = p.evaluate("[...new Set([...document.querySelectorAll('.day .ev[data-o]:not(.cx):not(.past)')].map(b=>b.dataset.o))].slice(0,10)")
+        found = False
+        for o in oids:   # the first event that names a host or a place (a few posts name neither)
+            p.evaluate("o=>{const hit=()=>[...document.querySelectorAll('.day .ev[data-o]')].find(x=>x.dataset.o===o).click();hit();if(document.querySelector('#sheet').hidden)hit()}", o); p.wait_for_timeout(400)
+            link = p.locator('#sheet #hgo, #sheet #vgo').first
+            if link.count():
+                found = True
+                want = link.get_attribute('href')[3:]
+                link.click(); p.wait_for_timeout(900)
+                got = p.evaluate("(()=>{const d=[...document.querySelectorAll('#hlist details[open], #hlist article.pc')].map(x=>x.dataset.h);return [document.querySelector('#sheet').hidden, location.hash, d]})()")
+                slugs = p.evaluate("n=>n.map(x=>x.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''))", got[2])
+                check('an event page: the host name opens that host\'s page with its events', got[0] and got[1] == '#hosts' and want in slugs, (want, got[1], slugs[:3]))
+                break
+            if p.locator('#shx').count(): p.locator('#shx').click(); p.wait_for_timeout(200)
+        if not found:
+            check('an event page: the host name opens that host\'s page with its events', False, 'no event with a host link among the first 10')
+        p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(300)
+    except Exception as e:
+        check('the host link could be tested', False, str(e)[:160])
 
     # 9. The calendar buttons do their work, not only show (iPhone Safari, then the home-screen app, then a link opened in Safari)
     try:
