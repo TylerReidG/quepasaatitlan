@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23.1100.pilates.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T170000Z
+DTEND:20261223T180000Z
+SUMMARY:Pilates
+LOCATION:Atitlán Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Pilates class with Erin at Atitlán Eco Retreat\, Tzununá. 
+ Q100. Updated schedule lists it Wednesday Dec 23\, 11:00-12:00.\nPrice
+ : Q100\nHost: Erin\nhttps://quepasaatitlan.com/e/2026-12-23.1100.pilat
+ es.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

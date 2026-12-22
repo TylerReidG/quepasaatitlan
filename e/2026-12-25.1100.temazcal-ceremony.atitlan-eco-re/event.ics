@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.1100.temazcal-ceremony.atitlan-eco-re@quepasaatitlan.co
+ m
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T170000Z
+DTEND:20261225T190000Z
+SUMMARY:Temazcal Ceremony
+LOCATION:Atitlán Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Temazcal ceremony with Rosamaya at Atitlán Eco Retreat\, T
+ zununá. Q250. Updated schedule lists it Friday Dec 25\, 11:00-13:00.\n
+ Price: Q250\nHost: Rosamaya\nhttps://quepasaatitlan.com/e/2026-12-25.1
+ 100.temazcal-ceremony.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.
+ com
+END:VEVENT
+END:VCALENDAR

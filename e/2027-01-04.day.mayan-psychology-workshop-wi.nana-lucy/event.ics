@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-04.day.mayan-psychology-workshop-wi.nana-lucy@quepasaatitl
+ an.com
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Mayan Psychology Workshop with Nana Lucy
+LOCATION:San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Two-day Mayan Psychology and facilitator training workshop
+  with Nana Lucy\, Monday January 4 and Tuesday January 5\, 2027\, in S
+ an Marcos. Q1\,300.\nPrice: Q1300\nHost: Nana Lucy\nhttps://quepasaati
+ tlan.com/e/2027-01-04.day.mayan-psychology-workshop-wi.nana-lucy/\nFro
+ m Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

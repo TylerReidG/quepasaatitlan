@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.1230.christmas-dinner.amo-atitlan@quepasaatitlan.com
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T183000Z
+DTEND:20261226T003000Z
+SUMMARY:Christmas Dinner
+LOCATION:Amo Atitlán\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Christmas dinner at Amo Atitlán\, 12:30-18:30. Reserve a t
+ able through OpenTable. Source: Instagram @amoatitlan.\nHost: Amo Atit
+ lán\nhttps://www.instagram.com/amoatitlan/p/DhGKpUFtdfz/\nhttps://quep
+ asaatitlan.com/e/2026-12-25.1230.christmas-dinner.amo-atitlan/\nFrom Q
+ ué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
