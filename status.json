@@ -1,9 +1,9 @@
 {
  "runs": {
   "Claude in chat": {
-   "at": "2026-12-21T23:59:13Z",
-   "changed": 6,
-   "note": "Events sync by hand: 106 events from the sheet, 34 new, 5 updated, 2 new posters"
+   "at": "2026-12-22T00:03:13Z",
+   "changed": 2,
+   "note": "An event further ahead than the calendar opens from the Hosts page"
   },
   "daily review": {
    "at": "2026-12-21T17:38:44Z",

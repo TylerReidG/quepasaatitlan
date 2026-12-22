@@ -165,7 +165,7 @@ with sync_playwright() as pw:
         if btn.count():
             btn.first.click(); p.wait_for_timeout(700)
             check('tapping a host event opens its details', p.evaluate("!document.querySelector('#sheet').hidden"))
-            p.locator('#shx').click(); p.wait_for_timeout(300)
+            if p.locator('#shx').count(): p.locator('#shx').click(); p.wait_for_timeout(300)
 
     # 8a. Hosts can be narrowed to one kind
     p.locator('nav.tabs a[data-v=hosts]').click(); p.wait_for_timeout(400)

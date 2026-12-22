@@ -946,7 +946,7 @@ function renderHosts(){
   {const at=[];REAL.filter(e=>e.hn&&e.v&&live(e)).forEach(e=>{const pv=Object.hasOwn(ALIAS,e.v)?ALIAS[e.v]:e.v;if(pv!==hk(e)&&by.has(pv))at.push([pv,e])});at.forEach(([pv,e])=>by.get(pv).ev.push(e));if(at.length)by.forEach(g=>g.ev.sort((a,b)=>(a.date+a.s).localeCompare(b.date+b.s)))}
   OFFERS.forEach(o=>{get(o.name).of=o});
   const day=e=>new Date(+e.date.slice(0,4),+e.date.slice(5,7)-1,+e.date.slice(8,10));
-  const row=(e,ho)=>{const oid=e.id+'_'+e.date;if(ho)HOCC[oid]={...e,oid:oid,day:day(e)};return `<li><button ${ho?'data-ho':'data-up'}="${oid}" style="--c:${TYPES[e.type].c}"><i></i><div>${esc(e.t)}<span>${fmtD(day(e))}${e.ad?'':', '+fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e))}${e.v&&e.v!==(e.hn||e.v)&&ALIAS[e.v]!==hk(e)?' '+tr('at')+' '+esc(e.v):''}${e.old&&ho===1?', '+tr('not confirmed'):''}${e.cx?', '+tr('cancelled'):''}</span></div></button></li>`};
+  const row=(e,ho)=>{const oid=e.id+'_'+e.date;HOCC[oid]={...e,oid:oid,day:day(e)};return `<li><button ${ho?'data-ho':'data-up'}="${oid}" style="--c:${TYPES[e.type].c}"><i></i><div>${esc(e.t)}<span>${fmtD(day(e))}${e.ad?'':', '+fmtT(e.s)+(e.ne?'':' – '+fmtT(e.e))}${e.v&&e.v!==(e.hn||e.v)&&ALIAS[e.v]!==hk(e)?' '+tr('at')+' '+esc(e.v):''}${e.old&&ho===1?', '+tr('not confirmed'):''}${e.cx?', '+tr('cancelled'):''}</span></div></button></li>`};
   /* A practitioner is listed for a service to book, and runs no events or classes here. Everyone else is a venue or host. A search looks in both. */
   const isP=(n,g)=>!!g.of&&!g.ev.length&&!g.cl.length&&!Object.hasOwn(info,n);
   const mapOn=HS==='map'&&!PENDH;$('#q').hidden=$('#hlist').hidden=mapOn;$('#hchips').style.display=mapOn?'none':'';$('#hmapw').hidden=!mapOn;
@@ -1031,6 +1031,7 @@ $('#hlist').addEventListener('click',e=>{
   const qb=e.target.closest('[data-qr]');if(qb){qrSheet(qb.dataset.qr);return}
   const c=e.target.closest('[data-ho]');if(c){openSheet(c.dataset.ho);return}
   const b=e.target.closest('[data-up]');if(!b)return;const oid=b.dataset.up,k=oid.slice(-10);
+  if(DAYS.findIndex(d=>ymd(d)===k)<0){openSheet(oid);return}   /* an event further ahead than the calendar shows opens right here */
   if(!OCC[oid]){F={types:[],town:'all',fav:false};store.set('qp-f',F);renderFilters();renderCal()}
   location.hash='calendar';const i=DAYS.findIndex(d=>ymd(d)===k);
   requestAnimationFrame(()=>{if(i>=0)goDay(i);openSheet(oid)});
