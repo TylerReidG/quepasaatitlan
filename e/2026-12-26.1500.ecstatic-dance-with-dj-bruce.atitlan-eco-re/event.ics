@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26.1500.ecstatic-dance-with-dj-bruce.atitlan-eco-re@quepas
+ aatitlan.com
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T210000Z
+DTEND:20261226T230000Z
+SUMMARY:Ecstatic Dance with DJ Bruce Yantra & Sound Journey
+LOCATION:Atitlán Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Ecstatic Dance with DJ Bruce Yantra and a sound journey at
+  Atitlán Eco Retreat\, Tzununá\, Saturday Dec 26\, 15:00-17:00. Donati
+ on based.\nHost: Atitlán Eco Retreat\nhttps://quepasaatitlan.com/e/202
+ 6-12-26.1500.ecstatic-dance-with-dj-bruce.atitlan-eco-re/\nFrom Qué Pa
+ sa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
