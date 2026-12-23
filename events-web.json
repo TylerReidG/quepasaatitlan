@@ -1,23 +1,5 @@
 [
  {
-  "event_id": "2026-12-22-eden-drum-circle",
-  "date": "2026-12-22",
-  "start": "",
-  "end": "",
-  "title": "Drum Circle",
-  "type": "music",
-  "place": "Eden Holistic Retreat",
-  "town": "San Marcos",
-  "price_q": "",
-  "host": "Eden Holistic Retreat",
-  "link": "",
-  "description": "Weekly Tuesday drum circle at Eden. The time is not posted, so ask Eden first.",
-  "status": "new",
-  "source": "Eden's listing on Airbnb",
-  "blurb": "Weekly drum circle, ask for the time",
-  "contact": "https://www.instagram.com/edenatitlan/"
- },
- {
   "event_id": "2026-12-23-1500-community-kirtan-sarnai",
   "date": "2026-12-23",
   "start": "15:00",
@@ -579,6 +561,24 @@
   "source": "Eden's listing on Airbnb",
   "blurb": "Weekly drum circle, ask for the time",
   "contact": "https://www.instagram.com/edenatitlan/"
+ },
+ {
+  "event_id": "2027-01-06-1500-community-kirtan-sarnai",
+  "date": "2027-01-06",
+  "start": "15:00",
+  "end": "17:00",
+  "title": "Community Kirtan",
+  "type": "music",
+  "place": "Sarnai Rooftop Yoga Shala",
+  "town": "San Marcos",
+  "price_q": "",
+  "host": "Sarnai",
+  "link": "https://sarnai.co/yoga",
+  "description": "Weekly community kirtan on the Sarnai rooftop. Drop in.",
+  "status": "new",
+  "source": "sarnai.co",
+  "blurb": "Sing together on the rooftop",
+  "contact": "+502 3634 9385"
  },
  {
   "event_id": "2027-01-07-1300-mushroom-workshop",

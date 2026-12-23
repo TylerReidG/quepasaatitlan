@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.1345.align-and-flow.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T194500Z
+DTEND:20261231T210000Z
+SUMMARY:Align and Flow
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Be Kassel. Main Platform. US$23. Book on their page. 
+ Guests staying there join free.\nPrice: US$23\nHost: Eagle's Nest Atit
+ lán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12-31&session=1
+ 47146554\nhttps://quepasaatitlan.com/e/2026-12-31.1345.align-and-flow.
+ eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

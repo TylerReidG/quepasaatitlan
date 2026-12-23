@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.0915.1hr-ashtanga-yoga.eagle-s-nest-a@quepasaatitlan.co
+ m
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T151500Z
+DTEND:20261231T161500Z
+SUMMARY:1Hr Ashtanga Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Vito Ayerdi. Secret Garden - Upper. US$20. Book on th
+ eir page. Guests staying there join free.\nPrice: US$20\nHost: Eagle's
+  Nest Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2026-12-31
+ &session=129715813\nhttps://quepasaatitlan.com/e/2026-12-31.0915.1hr-a
+ shtanga-yoga.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
