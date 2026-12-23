@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23.day.ayahuasca-ceremony.casa-kula@quepasaatitlan.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ayahuasca Ceremony
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Individual ayahuasca ceremony at Casa Kula on December 23.
+  DM for more information.\nHost: Casa Kula\nhttps://www.instagram.com/
+ casa_kula/p/DhR8i_RgXwW/\nhttps://quepasaatitlan.com/e/2026-12-23.day.
+ ayahuasca-ceremony.casa-kula/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

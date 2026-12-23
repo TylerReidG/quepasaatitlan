@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.day.temazcal-ceremony.casa-kula@quepasaatitlan.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Temazcal Ceremony
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Individual temazcal ceremony at Casa Kula on December 25. 
+ DM for more information.\nHost: Casa Kula\nhttps://www.instagram.com/c
+ asa_kula/p/DhR8i_RgXwW/\nhttps://quepasaatitlan.com/e/2026-12-25.day.t
+ emazcal-ceremony.casa-kula/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

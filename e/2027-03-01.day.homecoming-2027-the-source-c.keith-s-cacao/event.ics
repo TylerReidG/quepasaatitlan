@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-01.day.homecoming-2027-the-source-c.keith-s-cacao@quepasaa
+ titlan.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Homecoming 2027: The Source Certification
+LOCATION:San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Homecoming 2027\, The Source Certification\, March 1-7\, 2
+ 027\, Lake Atitlan\, Guatemala.\nHost: Keith's Cacao\nhttps://www.inst
+ agram.com/keithscacao/p/DehazA_GlT_/\nhttps://quepasaatitlan.com/e/202
+ 7-03-01.day.homecoming-2027-the-source-c.keith-s-cacao/\nFrom Qué Pasa
+ \, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

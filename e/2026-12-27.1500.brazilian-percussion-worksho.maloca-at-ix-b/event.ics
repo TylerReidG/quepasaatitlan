@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-27.1500.brazilian-percussion-worksho.maloca-at-ix-b@quepas
+ aatitlan.com
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T210000Z
+DTEND:20261228T000000Z
+SUMMARY:Brazilian Percussion Workshop
+LOCATION:Maloca at Ix Balam\, San Marcos La Laguna\, Sololá\, Guatemal
+ a
+DESCRIPTION:Brazilian percussion workshop facilitated by Mate Magnabos
+ co at the Maloca at Ix Balam. Suggested donation Q250 to Q400.\nHost: 
+ Ix Balam\nhttps://www.instagram.com/_ixbalam_/\nhttps://quepasaatitlan
+ .com/e/2026-12-27.1500.brazilian-percussion-worksho.maloca-at-ix-b/\nF
+ rom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

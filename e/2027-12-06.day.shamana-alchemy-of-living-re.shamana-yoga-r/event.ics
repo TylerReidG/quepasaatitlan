@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-06.day.shamana-alchemy-of-living-re.shamana-yoga-r@quepasa
+ atitlan.com
+DTSTAMP:20271206T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Shamana Alchemy of Living Retreat
+LOCATION:Shamana Yoga Retreat Center\, San Marcos La Laguna\, Sololá\,
+  Guatemala
+DESCRIPTION:Alchemy of Living retreat\, December 6-12\, 2027\, at Sham
+ ana Atitlan\, Lake Atitlan.\nHost: Shamana\nhttps://www.instagram.com/
+ shamana_atitlan/reel/DhHMYw3RSw7/\nhttps://quepasaatitlan.com/e/2027-1
+ 2-06.day.shamana-alchemy-of-living-re.shamana-yoga-r/\nFrom Qué Pasa\,
+  quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
