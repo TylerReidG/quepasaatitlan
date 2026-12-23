@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.1200.maestro-friendsmas-party.maestro-valley@quepasaati
+ tlan.com
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T180000Z
+DTEND:20261226T040000Z
+SUMMARY:Maestro Friendsmas Party
+LOCATION:Maestro Valley\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Christmas Day party at Maestro Valley\, doors open 12:00 a
+ nd close 22:00. Cacao activation\, movement class\, white elephant gif
+ t exchange\, dinner included\, Mixwell DJ set\, sauna\, and Mystical Y
+ oga Farm experience. Q300\, cash only.\nPrice: Q300\nhttps://quepasaat
+ itlan.com/e/2026-12-25.1200.maestro-friendsmas-party.maestro-valley/\n
+ From Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
