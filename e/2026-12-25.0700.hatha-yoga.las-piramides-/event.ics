@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.0700.hatha-yoga.las-piramides-@quepasaatitlan.com
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T130000Z
+DTEND:20261225T141500Z
+SUMMARY:Hatha Yoga
+LOCATION:Las Pirámides del Ka\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:Morning yoga session of the Moon Course. Drop-in visitors 
+ are welcome\; Q100 for a single class. No classes on Sundays or in the
+  week of silence.\nPrice: Q100\nHost: Las Pirámides del Ka\nhttps://ww
+ w.laspiramidesdelka.com/moon-course\nhttps://quepasaatitlan.com/e/2026
+ -12-25.0700.hatha-yoga.las-piramides-/\nFrom Qué Pasa\, quepasaatitlan
+ .com
+END:VEVENT
+END:VCALENDAR

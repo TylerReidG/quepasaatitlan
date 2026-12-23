@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-14.1000.voice-medicine-community-wor.casa-floresta@quepasa
+ atitlan.com
+DTSTAMP:20270414T000000Z
+DTSTART:20270414T160000Z
+DTEND:20270414T190000Z
+SUMMARY:Voice Medicine Community Workshop
+LOCATION:Casa Floresta\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Community voice workshop with Hayley Saraswati and Ayana. 
+ Q200 if you register first\, Q250 at the door.\nPrice: Q200\nHost: Cas
+ a Floresta\nhttps://www.casaflorestaretreats.com/weekly-offerings\nhtt
+ ps://quepasaatitlan.com/e/2027-04-14.1000.voice-medicine-community-wor
+ .casa-floresta/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

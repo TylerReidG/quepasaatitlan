@@ -11,7 +11,9 @@
    "contact": "+502 3301 1835"
   },
   "Las Pirámides del Ka": {
-   "about": "Meditation centre. Moon Course sessions Monday to Saturday at 7 am, 10 am and 5 pm; you can join for single days. Ask there for the price."
+   "about": "Meditation centre. Moon Course sessions Monday to Saturday: yoga at 7 am (Q100), metaphysics at 10 am (Q150), meditation at 5 pm (Q100). Drop-ins are welcome.",
+   "schedule": "https://www.laspiramidesdelka.com/moon-course",
+   "contact": "https://wa.me/50253184868"
   },
   "KEFI Collective": {
    "about": "Movement classes at the Gathering Garden: yoga, acro, aerials, martial arts and ice baths. Open gym from Q50. The classes change each week.",
@@ -114,6 +116,11 @@
   "Sacha Center": {
    "about": "Retreat centre of One Light Tribe, with a weekly drop-in clinic.",
    "schedule": "https://onelighttribe.com/sacha-center/"
+  },
+  "ColiBrio Music Retreat": {
+   "about": "Music incubator and recording studio in the Tzununá valley. Open music jam every Wednesday from 3 pm to 6 pm; come to play or to listen.",
+   "schedule": "https://www.colibrioatitlan.com/pathway.asp",
+   "contact": "https://www.instagram.com/colibrioatitlan/"
   }
  },
  "classes": [
@@ -655,7 +662,8 @@
    "blurb": "With Katy Lyn",
    "description": "With Katy Lyn. Secret Garden - Upper. US$25. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
-   "price_usd": 25
+   "price_usd": 25,
+   "status": "cancelled"
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -716,26 +724,6 @@
    "description": "With Clara Martinez. Main Platform. US$35. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 35
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Slow Flow Vinyasa Yoga (1 hr)",
-   "type": "yoga",
-   "date": "2026-12-26",
-   "days": [
-    "sat"
-   ],
-   "start": "07:30",
-   "end": "08:30",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-26&session=147147428",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Victoria França",
-   "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -816,26 +804,6 @@
    "description": "With Clara Martinez. Main Platform. US$29. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 29
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Vinyasa Yoga Class",
-   "type": "yoga",
-   "date": "2026-12-26",
-   "days": [
-    "sat"
-   ],
-   "start": "13:15",
-   "end": "14:45",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-26&session=147072205",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Katy Lyn",
-   "description": "With Katy Lyn. Secret Garden - Upper. US$25. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 25
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -935,7 +903,8 @@
    "blurb": "With Victoria França",
    "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
-   "price_usd": 20
+   "price_usd": 20,
+   "status": "cancelled"
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -1097,26 +1066,6 @@
    "description": "With Vito Ayerdi. Main Platform. US$35. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 35
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Vinyasa Yoga Class",
-   "type": "yoga",
-   "date": "2026-12-28",
-   "days": [
-    "mon"
-   ],
-   "start": "07:30",
-   "end": "08:30",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=147069403",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Clara Martinez",
-   "description": "With Clara Martinez. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -1342,26 +1291,6 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
-   "title": "Vinyasa Yoga Class",
-   "type": "yoga",
-   "date": "2026-12-29",
-   "days": [
-    "tue"
-   ],
-   "start": "07:30",
-   "end": "08:30",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-29&session=147072086",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Katy Lyn",
-   "description": "With Katy Lyn. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
    "title": "Hatha-Vinyasa Yoga",
    "type": "yoga",
    "date": "2026-12-29",
@@ -1582,26 +1511,6 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
-   "title": "Slow Flow Vinyasa Yoga (1 hr)",
-   "type": "yoga",
-   "date": "2026-12-30",
-   "days": [
-    "wed"
-   ],
-   "start": "07:30",
-   "end": "08:30",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-30&session=147072474",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Victoria França",
-   "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
    "title": "Vinyasa Yoga Class",
    "type": "yoga",
    "date": "2026-12-30",
@@ -1817,26 +1726,6 @@
    "description": "With Hannah Cunha. Main Platform. US$35. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 35
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Slow Flow Vinyasa Yoga (1 hr)",
-   "type": "yoga",
-   "date": "2026-12-31",
-   "days": [
-    "thu"
-   ],
-   "start": "07:30",
-   "end": "08:30",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-31&session=147145563",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Victoria França",
-   "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -2666,24 +2555,6 @@
    "host": "Hostal Del Lago",
    "place": "Hostal Del Lago",
    "town": "San Marcos",
-   "title": "Skywalker Yoga Flow",
-   "type": "yoga",
-   "days": [
-    "tue"
-   ],
-   "start": "08:30",
-   "end": "",
-   "price_q": 80,
-   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
-   "contact": "",
-   "blurb": "On the lakefront platform",
-   "description": "On Del Lago's lakefront yoga platform. Cash only.",
-   "source": "Instagram @dellagoatitlan"
-  },
-  {
-   "host": "Hostal Del Lago",
-   "place": "Hostal Del Lago",
-   "town": "San Marcos",
    "title": "Vinyasa Yoga",
    "type": "yoga",
    "days": [
@@ -2984,7 +2855,8 @@
    "contact": "https://wa.me/qr/OSA5LS5CKPBQM1?s=r",
    "blurb": "Gentle weekly qi gong, beginners welcome",
    "description": "With Samuel. Weekly Friday group class using the Eight Brocades; beginners welcome.",
-   "source": "WhatsApp events group"
+   "source": "WhatsApp events group",
+   "seen": "2026-12-17"
   },
   {
    "host": "Atitlan Eco Retreat",
@@ -3780,6 +3652,111 @@
    "description": "With Maurits and Sarine. A sound meditation lying down, with Reiki. Sliding scale, Q100 to Q200.",
    "source": "a poster in town",
    "seen": "2026-12-21"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Ashtanga Primary Series",
+   "type": "yoga",
+   "days": [
+    "tue"
+   ],
+   "start": "08:30",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/p/DhQt5iitYg3/",
+   "contact": "",
+   "blurb": "With Elena on the lake platform",
+   "description": "With Elena. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Las Pirámides del Ka",
+   "place": "Las Pirámides del Ka",
+   "town": "San Marcos",
+   "title": "Hatha Yoga",
+   "type": "yoga",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "start": "07:00",
+   "end": "08:15",
+   "price_q": 100,
+   "link": "https://www.laspiramidesdelka.com/moon-course",
+   "contact": "https://wa.me/50253184868",
+   "blurb": "Morning yoga of the Moon Course",
+   "description": "Morning yoga session of the Moon Course. Drop-in visitors are welcome; Q100 for a single class. No classes on Sundays or in the week of silence.",
+   "source": "laspiramidesdelka.com"
+  },
+  {
+   "host": "Las Pirámides del Ka",
+   "place": "Las Pirámides del Ka",
+   "town": "San Marcos",
+   "title": "Metaphysics Class",
+   "type": "workshop",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "start": "10:00",
+   "end": "12:00",
+   "price_q": 150,
+   "link": "https://www.laspiramidesdelka.com/moon-course",
+   "contact": "https://wa.me/50253184868",
+   "blurb": "Daily talk of the Moon Course",
+   "description": "Metaphysics session of the Moon Course. Drop-in visitors are welcome; Q150 for a single class. No classes on Sundays or in the week of silence.",
+   "source": "laspiramidesdelka.com"
+  },
+  {
+   "host": "Las Pirámides del Ka",
+   "place": "Las Pirámides del Ka",
+   "town": "San Marcos",
+   "title": "Evening Meditation",
+   "type": "healing",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "start": "17:00",
+   "end": "18:15",
+   "price_q": 100,
+   "link": "https://www.laspiramidesdelka.com/moon-course",
+   "contact": "https://wa.me/50253184868",
+   "blurb": "Evening meditation of the Moon Course",
+   "description": "Meditation session of the Moon Course. Drop-in visitors are welcome; Q100 for a single class. No classes on Sundays or in the week of silence.",
+   "source": "laspiramidesdelka.com"
+  },
+  {
+   "host": "ColiBrio Music Retreat",
+   "place": "ColiBrio Music Retreat",
+   "town": "Tzununá",
+   "title": "Pathway to the Moon Music Jam",
+   "type": "music",
+   "days": [
+    "wed"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "price_q": "",
+   "link": "https://www.colibrioatitlan.com/pathway.asp",
+   "contact": "https://www.instagram.com/colibrioatitlan/",
+   "blurb": "Open music jam, all levels",
+   "description": "Open jam for musicians of all levels, every Wednesday. Come to play or just to listen; instruments are there. Their page states no price. They send directions in their WhatsApp group.",
+   "source": "colibrioatitlan.com"
   }
  ]
 }

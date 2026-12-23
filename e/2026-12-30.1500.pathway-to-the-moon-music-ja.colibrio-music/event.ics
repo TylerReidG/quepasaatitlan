@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30.1500.pathway-to-the-moon-music-ja.colibrio-music@quepas
+ aatitlan.com
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T210000Z
+DTEND:20261231T000000Z
+SUMMARY:Pathway to the Moon Music Jam
+LOCATION:ColiBrio Music Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Open jam for musicians of all levels\, every Wednesday. Co
+ me to play or just to listen\; instruments are there. Their page state
+ s no price. They send directions in their WhatsApp group.\nHost: ColiB
+ rio Music Retreat\nhttps://www.colibrioatitlan.com/pathway.asp\nhttps:
+ //quepasaatitlan.com/e/2026-12-30.1500.pathway-to-the-moon-music-ja.co
+ librio-music/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

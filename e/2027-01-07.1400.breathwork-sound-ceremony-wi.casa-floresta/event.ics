@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07.1400.breathwork-sound-ceremony-wi.casa-floresta@quepasa
+ atitlan.com
+DTSTAMP:20270107T000000Z
+DTSTART:20270107T200000Z
+DTEND:20270107T213000Z
+SUMMARY:Breathwork & Sound Ceremony with Clara
+LOCATION:Casa Floresta\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Breathwork session followed by a sound ceremony\, with Cla
+ ra. Q200 per person.\nPrice: Q200\nHost: Casa Floresta\nhttps://www.ca
+ saflorestaretreats.com/weekly-offerings\nhttps://quepasaatitlan.com/e/
+ 2027-01-07.1400.breathwork-sound-ceremony-wi.casa-floresta/\nFrom Qué 
+ Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

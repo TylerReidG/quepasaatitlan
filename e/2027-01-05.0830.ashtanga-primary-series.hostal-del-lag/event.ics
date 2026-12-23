@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-05.0830.ashtanga-primary-series.hostal-del-lag@quepasaatit
+ lan.com
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T143000Z
+DTEND:20270105T153000Z
+SUMMARY:Ashtanga Primary Series
+LOCATION:Hostal Del Lago\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Elena. On Del Lago's lakefront yoga platform. Cash on
+ ly.\nPrice: Q80\nHost: Hostal Del Lago\nhttps://www.instagram.com/p/Dh
+ Qt5iitYg3/\nhttps://quepasaatitlan.com/e/2027-01-05.0830.ashtanga-prim
+ ary-series.hostal-del-lag/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

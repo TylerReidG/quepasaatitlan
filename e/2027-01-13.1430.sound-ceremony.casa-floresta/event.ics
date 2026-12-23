@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-13.1430.sound-ceremony.casa-floresta@quepasaatitlan.com
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T203000Z
+DTEND:20270113T223000Z
+SUMMARY:Sound Ceremony
+LOCATION:Casa Floresta\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Two-hour sound bath with facilitators of Sound Ceremony an
+ d Forest Path. Q200 per person\, pay at the door.\nPrice: Q200\nHost: 
+ Casa Floresta\nhttps://www.casaflorestaretreats.com/weekly-offerings\n
+ https://quepasaatitlan.com/e/2027-01-13.1430.sound-ceremony.casa-flore
+ sta/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "venues": [
   {
    "name": "Eagle's Nest Atitlán",
@@ -73,7 +73,7 @@
    "capture": "Instagram: pinned post, weekly post",
    "status": "In the app from Instagram",
    "contact": "",
-   "note": "Also listed as Del Lago Atitlan and Hostel Del Lago. 17 classes from their 17 Dec post.",
+   "note": "Also listed as Del Lago Atitlan and Hostel Del Lago. 17 classes from their weekly posts. Their 23 Dec flyer adds Pranayama with Romano on Fridays but prints the time as 12:00 am, so it is not listed.",
    "checked": "2026-12-20"
   },
   {
@@ -88,8 +88,8 @@
    "capture": "Needs Instagram or a photo of their board",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "No public timetable found.",
-   "checked": "2026-12-20"
+   "note": "Looked on 23 Dec 2026: no public timetable, no Instagram and no working website found. The only class time online is from 2009.",
+   "checked": "2026-12-23"
   },
   {
    "name": "Las Pirámides del Ka",
@@ -99,12 +99,12 @@
    "instagram": "https://www.instagram.com/laspiramidesdelka/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Las%20Pir%C3%A1mides%20del%20Ka%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJOwAAQF20joUR4TvycOpUzyg",
    "maps_verified": true,
-   "schedule": "https://www.laspiramidesdelka.com",
-   "capture": "Instagram: pinned post; also its website",
-   "status": "In the app from Instagram",
-   "contact": "",
-   "note": "Course sessions Monday to Saturday at 7 am, 10 am and 5 pm. Which one is yoga is not stated.",
-   "checked": "2026-12-20"
+   "schedule": "https://www.laspiramidesdelka.com/moon-course",
+   "capture": "Text on its website (Moon Course page)",
+   "status": "In the app, read automatically",
+   "contact": "https://wa.me/50253184868",
+   "note": "Looked on 23 Dec 2026: its Moon Course page states yoga at 7 am, metaphysics at 10 am and meditation at 5 pm, Monday to Saturday, open to drop-ins. It gives no dates for the week of silence.",
+   "checked": "2026-12-23"
   },
   {
    "name": "Eden Holistic Retreat & Event Center",
@@ -125,7 +125,7 @@
    "name": "Starry Mountain / Aerial Atitlan",
    "town": "San Marcos",
    "kind": "Aerial classes, events",
-   "website": "",
+   "website": "https://starrymountainatitlan.com/",
    "instagram": "https://www.instagram.com/starrymountainsanmarcos/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Starry%20Mountain%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJ5xi7gTO1joURc-ooy6jLw54",
    "maps_verified": true,
@@ -133,8 +133,8 @@
    "capture": "WhatsApp group posts",
    "status": "In the app from WhatsApp posts only",
    "contact": "+57 321 4811451",
-   "note": "",
-   "checked": "2026-12-20"
+   "note": "Looked on 23 Dec 2026: its site shows no current timetable; its two class pages look like 2024 or 2025 and were not used. The Friday Tribe Day classes come from WhatsApp posts.",
+   "checked": "2026-12-23"
   },
   {
    "name": "ELOA Atitlán",
@@ -148,8 +148,8 @@
    "capture": "WhatsApp group posts",
    "status": "In the app from WhatsApp posts only",
    "contact": "",
-   "note": "",
-   "checked": "2026-12-20"
+   "note": "Looked on 23 Dec 2026: a hostel on the main street. No own website; no schedule could be read online. Its events come from WhatsApp posts.",
+   "checked": "2026-12-23"
   },
   {
    "name": "La Sagrada",
@@ -163,8 +163,8 @@
    "capture": "WhatsApp group posts",
    "status": "In the app from WhatsApp posts only",
    "contact": "",
-   "note": "",
-   "checked": "2026-12-20"
+   "note": "Looked on 23 Dec 2026: no website, and its Instagram could not be opened. No music night could be confirmed online. Its events come from WhatsApp posts.",
+   "checked": "2026-12-23"
   },
   {
    "name": "Casa Floresta (Sound Ceremony)",
@@ -174,12 +174,12 @@
    "instagram": "https://www.instagram.com/casaflorestaretreats/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Sound%20Ceremony%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJDxPYsha1joUReKQoD1-w7F0",
    "maps_verified": true,
-   "schedule": "",
-   "capture": "WhatsApp group posts",
-   "status": "In the app from WhatsApp posts only",
+   "schedule": "https://www.casaflorestaretreats.com/weekly-offerings",
+   "capture": "Dated lists on its website: weekly offerings page and calendar",
+   "status": "In the app, read automatically",
    "contact": "",
-   "note": "",
-   "checked": "2026-12-20"
+   "note": "Looked on 23 Dec 2026: its site lists dated sound ceremonies, chanting concerts, voice workshops and breathwork for 2027. These are in the app. Retreats with lodging are left out.",
+   "checked": "2026-12-23"
   },
   {
    "name": "Maestro Valley",
@@ -193,8 +193,8 @@
    "capture": "Instagram: highlight, stories; also WhatsApp group posts",
    "status": "In the app from Instagram",
    "contact": "",
-   "note": "",
-   "checked": "2026-12-20"
+   "note": "Looked on 23 Dec 2026: its site has no classes or calendar page, only a retreat on 8 to 13 March 2027. The yoga master class comes from an older Instagram highlight and is not confirmed on the site.",
+   "checked": "2026-12-23"
   },
   {
    "name": "Santé Atitlán",
@@ -756,7 +756,7 @@
    "town": "Tzununá",
    "kind": "Rental house, spa days",
    "website": "https://www.suryaflow.com/casa-surya",
-   "instagram": "",
+   "instagram": "https://www.instagram.com/casa_surya/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Casa%20Surya%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "",
@@ -810,6 +810,81 @@
    "contact": "",
    "note": "Looked on 22 Dec 2026: a cafe on the main street. Posters name it as the meeting point for Spanish classes.",
    "checked": "2026-12-22"
+  },
+  {
+   "name": "Love - Sound Temple, Healing, Events & Training",
+   "town": "San Marcos",
+   "kind": "Sound healing",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Love%20-%20Sound%20Temple%2C%20Healing%2C%20Events%20%26%20Training%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
+   "capture": "No schedule posted online",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "From the Instagram scan, which found it on Google Maps. Looked on 23 Dec 2026: no own page and no listing found under this name. Town not confirmed.",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Magic Beans House",
+   "town": "San Marcos",
+   "kind": "Healing and ceremony house",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Magic%20Beans%20House%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
+   "capture": "No schedule posted online; sessions by arrangement",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "From the Instagram scan, which found it on Google Maps. Looked on 23 Dec 2026: travel listings place it in San Marcos and describe fire ceremonies and private sessions by arrangement. No own website found.",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Ixb'alamkej Center",
+   "town": "San Marcos",
+   "kind": "Centre",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ixb%27alamkej%20Center%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
+   "capture": "No schedule posted online",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "From the Instagram scan, which found it on Google Maps. Looked on 23 Dec 2026: nothing found online under this name. It may or may not be the same place as Ix Balam.",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "Alma Atitlan",
+   "town": "Tzununá",
+   "kind": "Retreat host",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Alma%20Atitlan%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
+   "capture": "No schedule found; a retreat is sold on a booking site",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "From the Instagram scan, which found it on Google Maps and names the site almaatitlan.com. Looked on 23 Dec 2026: that site could not be opened. A booking site lists one retreat with lodging in May 2027. Town not confirmed.",
+   "checked": "2026-12-23"
+  },
+  {
+   "name": "ColiBrio Music Retreat",
+   "town": "Tzununá",
+   "kind": "Music retreat, recording studio",
+   "website": "https://www.colibrioatitlan.com/",
+   "instagram": "https://www.instagram.com/colibrioatitlan/",
+   "maps": "https://www.google.com/maps/search/?api=1&query=ColiBrio%20Music%20Retreat%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "https://www.colibrioatitlan.com/pathway.asp",
+   "capture": "Text on its website: open music jam on Wednesdays",
+   "status": "In the app, read automatically",
+   "contact": "",
+   "note": "From the Instagram scan, which found it on Google Maps. Looked on 23 Dec 2026: its site states an open jam every Wednesday from 3 pm to 6 pm, now in the app. It also hosts rooftop concerts, with no dates posted.",
+   "checked": "2026-12-23"
   }
  ]
 }

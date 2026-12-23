@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-26.1430.shivaratri-chanting-concert.casa-floresta@quepasaa
+ titlan.com
+DTSTAMP:20270226T000000Z
+DTSTART:20270226T203000Z
+DTEND:20270226T230000Z
+SUMMARY:Shivaratri Chanting Concert
+LOCATION:Casa Floresta\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Charity chanting concert with Jaya and Hayley Saraswati. R
+ ecommended donation Q100\, for the Water for Life project.\nHost: Casa
+  Floresta\nhttps://www.casaflorestaretreats.com/weekly-offerings\nhttp
+ s://quepasaatitlan.com/e/2027-02-26.1430.shivaratri-chanting-concert.c
+ asa-floresta/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

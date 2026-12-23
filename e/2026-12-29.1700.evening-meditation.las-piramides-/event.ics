@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-29.1700.evening-meditation.las-piramides-@quepasaatitlan.c
+ om
+DTSTAMP:20261229T000000Z
+DTSTART:20261229T230000Z
+DTEND:20261230T001500Z
+SUMMARY:Evening Meditation
+LOCATION:Las Pirámides del Ka\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:Meditation session of the Moon Course. Drop-in visitors ar
+ e welcome\; Q100 for a single class. No classes on Sundays or in the w
+ eek of silence.\nPrice: Q100\nHost: Las Pirámides del Ka\nhttps://www.
+ laspiramidesdelka.com/moon-course\nhttps://quepasaatitlan.com/e/2026-1
+ 2-29.1700.evening-meditation.las-piramides-/\nFrom Qué Pasa\, quepasaa
+ titlan.com
+END:VEVENT
+END:VCALENDAR
