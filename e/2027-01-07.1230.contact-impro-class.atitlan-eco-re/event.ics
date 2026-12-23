@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07.1230.contact-impro-class.atitlan-eco-re@quepasaatitlan.
+ com
+DTSTAMP:20270107T000000Z
+DTSTART:20270107T183000Z
+DTEND:20270107T200000Z
+SUMMARY:Contact Impro Class
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:With Paris. From their weekly schedule on Instagram.\nPric
+ e: Q70\nHost: Atitlan Eco Retreat\nhttps://www.instagram.com/atitlanec
+ oretreat/\nhttps://quepasaatitlan.com/e/2027-01-07.1230.contact-impro-
+ class.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
