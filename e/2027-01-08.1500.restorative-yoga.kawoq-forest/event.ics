@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08.1500.restorative-yoga.kawoq-forest@quepasaatitlan.com
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T210000Z
+DTEND:20270108T223000Z
+SUMMARY:Restorative Yoga
+LOCATION:Kawoq Forest\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Daily afternoon restorative yoga at Kawoq Forest (The Yoga
+  Forest)\, drop-ins welcome. About 20 minutes on foot above San Marcos
+ .\nPrice: Q190\nHost: Kawoq Forest\nhttps://kawoqforest.com/yoga-class
+ es\nhttps://quepasaatitlan.com/e/2027-01-08.1500.restorative-yoga.kawo
+ q-forest/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

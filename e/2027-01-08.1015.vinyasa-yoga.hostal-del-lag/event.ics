@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08.1015.vinyasa-yoga.hostal-del-lag@quepasaatitlan.com
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T161500Z
+DTEND:20270108T171500Z
+SUMMARY:Vinyasa Yoga
+LOCATION:Hostal Del Lago\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Victoria. On Del Lago's lakefront yoga platform. Cash
+  only.\nPrice: Q80\nHost: Hostal Del Lago\nhttps://www.instagram.com/d
+ ellagoatitlan/p/DhDpR0wB4MP/\nhttps://quepasaatitlan.com/e/2027-01-08.
+ 1015.vinyasa-yoga.hostal-del-lag/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
