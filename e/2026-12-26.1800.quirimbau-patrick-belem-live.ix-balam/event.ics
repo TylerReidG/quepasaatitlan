@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26.1800.quirimbau-patrick-belem-live.ix-balam@quepasaatitl
+ an.com
+DTSTAMP:20261226T000000Z
+DTSTART:20261227T000000Z
+DTEND:20261227T010000Z
+SUMMARY:Quirimbau: Patrick Belem Live
+LOCATION:Ix Balam\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Live concert by Patrick Belem with Mate Magnabosco and El 
+ Suchi at Ix Balam. Saturday Dec 26\, 18:00. Q100.\nPrice: Q100\nHost: 
+ Ix Balam\nhttps://www.instagram.com/_ixbalam_/\nhttps://quepasaatitlan
+ .com/e/2026-12-26.1800.quirimbau-patrick-belem-live.ix-balam/\nFrom Qu
+ é Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
