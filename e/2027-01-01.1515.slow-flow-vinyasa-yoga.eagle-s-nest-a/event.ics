@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.1515.slow-flow-vinyasa-yoga.eagle-s-nest-a@quepasaatitl
+ an.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T211500Z
+DTEND:20270101T223000Z
+SUMMARY:Slow Flow Vinyasa Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Victoria França. Secret Garden - Upper. US$23. Book o
+ n their page. Guests staying there join free.\nPrice: US$23\nHost: Eag
+ le's Nest Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2027-0
+ 1-01&session=147271240\nhttps://quepasaatitlan.com/e/2027-01-01.1515.s
+ low-flow-vinyasa-yoga.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.
+ com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.1400.acro-yoga.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000Z
+DTEND:20270101T213000Z
+SUMMARY:Acro Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Hannah Cunha & Ale Sandoval. Main Platform. US$30. Bo
+ ok on their page. Guests staying there join free.\nPrice: US$30\nHost:
+  Eagle's Nest Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=20
+ 27-01-01&session=145183873\nhttps://quepasaatitlan.com/e/2027-01-01.14
+ 00.acro-yoga.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
