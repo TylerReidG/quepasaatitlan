@@ -1,4 +1,8 @@
 {
+ "Arco Isis Sanctuary": [
+  "photos/arco-isis-sanctuary-2.jpg",
+  "photos/arco-isis-sanctuary.jpg"
+ ],
  "Atitlan Eco Retreat": [
   "photos/atitlan-eco-retreat-2.jpg"
  ],
@@ -14,10 +18,25 @@
   "photos/casa-curativa-3.jpg",
   "photos/casa-curativa.jpg"
  ],
+ "Casa Surya": [
+  "photos/casa-surya.jpg",
+  "photos/casa-surya-2.jpg",
+  "photos/casa-surya-3.jpg"
+ ],
+ "ColiBrio Music Retreat": [
+  "photos/colibrio-music-retreat.jpg"
+ ],
  "Eagle's Nest Atitlán": [
   "photos/eagle-s-nest-atitlan.jpg",
   "photos/eagle-s-nest-atitlan-2.jpg",
   "photos/eagle-s-nest-atitlan-3.jpg"
+ ],
+ "Echo Sanctuary": [
+  "photos/echo-sanctuary-3.jpg",
+  "photos/echo-sanctuary-2.jpg"
+ ],
+ "El Dragón / Amo Atitlán": [
+  "photos/el-dragon-amo-atitlan.jpg"
  ],
  "El Picnic": [
   "photos/el-picnic.jpg",
@@ -31,6 +50,7 @@
   "photos/gaia-dance-temple.jpg",
   "photos/gaia-dance-temple-2.jpg"
  ],
+ "Granja Tz'ikin": [],
  "Hostal Del Lago": [
   "photos/hostal-del-lago.jpg",
   "photos/hostal-del-lago-3.jpg"
@@ -63,9 +83,17 @@
   "photos/lavalove-cacao.jpg",
   "photos/lavalove-cacao-2.jpg"
  ],
+ "Lomas de Tzununá": [
+  "photos/lomas-de-tzununa-2.jpg",
+  "photos/lomas-de-tzununa-3.jpg",
+  "photos/lomas-de-tzununa.jpg"
+ ],
  "Love Probiotics": [
   "photos/love-probiotics.jpg",
   "photos/love-probiotics-2.jpg"
+ ],
+ "Maestro Valley": [
+  "photos/maestro-valley-2.jpg"
  ],
  "Sacha Center": [
   "photos/sacha-center.jpg"
@@ -73,6 +101,7 @@
  "Sarnai": [
   "photos/sarnai-rooftop-yoga.jpg"
  ],
+ "Starry Mountain / Aerial Atitlan": [],
  "The Seed Habitat": [
   "photos/the-seed-habitat.jpg",
   "photos/the-seed-habitat-2.jpg"

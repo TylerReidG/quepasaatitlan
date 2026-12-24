@@ -1383,7 +1383,7 @@ if('serviceWorker' in navigator&&self===top&&(location.hostname===PLACE.domain||
   });
   /* A photo of a poster or notice board: the web scan reads the events on it. The photo itself is never shown on the site. */
   $('#posb').addEventListener('click',()=>{
-    hf.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="hft"><button class="x" id="hfx" aria-label="Close">×</button><div class="shb"><h2 id="hft">Send a photo of a poster</h2><p class="d" style="margin:0 0 10px">One poster per photo works best. Go close, so the date and time are easy to read.</p>
+    hf.innerHTML=`<div class="sh" role="dialog" aria-modal="true" aria-labelledby="hft"><button class="x" id="hfx" aria-label="Close">×</button><div class="shb"><h2 id="hft">Send a photo of a poster</h2><p class="d" style="margin:0 0 10px">${tr('One poster per photo works best. Go close, so the date and time are easy to read.')}</p>
       <form id="hfp" novalidate>${picIn('hp-pics','Photos (up to 3)')}
       <label>Town<select id="hp-town">${TOWNS.map(t=>`<option>${esc(t)}</option>`).join('')}</select></label>
       <input class="hp" id="hf-web" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -1433,7 +1433,7 @@ Promise.all([fetch('events.json',{cache:'no-store'}).then(r=>{SAVED=r.headers.ge
   const key=e=>e.date+'|'+(e.t0||e.t).toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,12),seen=new Set(REAL.flatMap(e=>[e.id,key(e)]));
   (Array.isArray(wb)?wb:[]).map(norm).filter(Boolean).forEach(e=>{if(!seen.has(e.id)&&!seen.has(key(e))){seen.add(e.id);seen.add(key(e));REAL.push(e)}});
   if(sc&&typeof sc==='object'){SCHED=sc;setAlias();HO=classOcc()}
-  OFFERS=(Array.isArray(of)?of:[]).filter(o=>o&&typeof o==='object'&&String(o.name||'').trim()).slice(0,200).map(o=>({name:String(o.name).trim().slice(0,60),type:Object.hasOwn(TYPES,String(o.type))?String(o.type):'other',town:TOWNS.includes(o.town)?o.town:'',title:trd(String(o.title||'Offering').slice(0,30)),about:trd(String(o.about||'').slice(0,200)),price:String(o.price||'').slice(0,40),photo:/^(posters|people)\/[A-Za-z0-9-]+\.(jpg|png|webp)$/.test(String(o.photo||''))?String(o.photo):'',ct:contactUrl(o.contact),url:/^https:\/\/[^\s"<>]+$/.test(String(o.link||''))?String(o.link):''}));
+  OFFERS=(Array.isArray(of)?of:[]).filter(o=>o&&typeof o==='object'&&String(o.name||'').trim()).slice(0,200).map(o=>({name:String(o.name).trim().slice(0,60),type:Object.hasOwn(TYPES,String(o.type))?String(o.type):'other',town:TOWNS.includes(o.town)?o.town:'',title:trd(String(o.title||'Offering').slice(0,30)),about:trd(String(o.about||'').slice(0,200)),price:trd(String(o.price||'').trim()).slice(0,60),photo:/^(posters|people)\/[A-Za-z0-9-]+\.(jpg|png|webp)$/.test(String(o.photo||''))?String(o.photo):'',ct:contactUrl(o.contact),url:/^https:\/\/[^\s"<>]+$/.test(String(o.link||''))?String(o.link):''}));
   STATE='ok';renderFilters();renderCal();renderHosts();renderMine();if(idx()===-N0&&!KEEP)toNow();tryLinked();
   if(SAVED||navigator.onLine===false)savedNote(true);else store.set('qp-fresh',Date.now());
 }).catch(()=>{STATE='error';renderCal();renderHosts();tryLinked()});

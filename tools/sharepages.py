@@ -52,6 +52,7 @@ def page(r, date, poster=''):
     key = f"{date}.{start.replace(':', '') if start else 'day'}.{slug(title)[:28]}.{slug(place or host)[:14]}"
     if not re.fullmatch(r'[a-z0-9.-]{12,90}', key):
         return None
+    title = str(EN.get(title) or title)  # the page is in English: a title stored in Spanish shows its saved English, as in the app
     d = datetime.date.fromisoformat(date)
     when = f"{WD[d.weekday()]} {d.day} {MO[d.month - 1]}"
     if start:
@@ -77,6 +78,8 @@ def page(r, date, poster=''):
 
 posters = load('posters.json', {})
 posters = posters if isinstance(posters, dict) else {}
+EN = load('en.json', {})
+EN = EN if isinstance(EN, dict) else {}
 out, cal = {}, {}
 
 

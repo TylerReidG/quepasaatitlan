@@ -58,7 +58,7 @@ def texts(folder):
             out.append(h.get('about'))
     for o in load('offerings.json', []):
         if isinstance(o, dict):
-            out += [o.get('title'), o.get('about')]
+            out += [o.get('title'), o.get('about'), o.get('price')]
     clean = lambda xs: sorted({str(x).strip() for x in xs if isinstance(x, str) and x.strip()})
     return clean(out), clean(titles)
 
@@ -67,12 +67,14 @@ def by_rule(s):
     o = s
     for a, b in RULES:
         o = re.sub(a, b, o)
-    if o == s:
+    if o == s or o == s.replace(' with ', ' con '):  # the word "with" alone does not make a text Spanish: a person translates it
         return None
-    rest = re.sub(r'(Con|y|a) [A-ZÀ-Ý][\wÀ-ÿ\'’]*( [A-ZÀ-Ý][\wÀ-ÿ\'’]*)*', '', o)  # teachers' names
+    rest = o
     for _, b in RULES:
-        rest = rest.replace(re.sub(r'\\\d', '', b), '')
-    return None if LEFT.search(rest) else o
+        rest = rest.replace(re.sub(r'\\\d', '', b), ' ')
+    rest = re.sub(r'(Con|y|a) [A-ZÀ-Ý][\wÀ-ÿ\'’]*( [A-ZÀ-Ý][\wÀ-ÿ\'’]*)*', '', rest)  # teachers' names
+    # a plain lowercase word that no fixed phrase produced is English that is left over
+    return None if LEFT.search(rest) or re.search(r"(?<![\w$@.'’-])[a-zà-ÿ]{3,}", rest) else o
 
 
 def main():

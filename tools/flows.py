@@ -278,6 +278,15 @@ with sync_playwright() as pw:
         p.locator('#sheet #rep').click(); p.wait_for_timeout(300)
         check('the report screen offers four choices (none is sent by this audit)', p.locator('#sheet [data-r]').count() == 4)
         p.locator('#shx').click(); p.wait_for_timeout(300)
+        # A title stored in Spanish: the preview page carries the English title that the visitor sees (en.json)
+        en = p.evaluate("""fetch('en.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{const v=new Set(Object.values(j)),sh=document.querySelector('#sheet'),
+          b=[...document.querySelectorAll('.day .ev[data-o]:not(.cx)')].find(x=>x.querySelector('b')&&v.has(x.querySelector('b').textContent.trim()));if(!b)return null;
+          b.click();if(sh.hidden)b.click();if(sh.hidden)return null;const o=[sh.querySelector('h2').textContent,(sh.querySelector('#sfr')||{}).href||''];sh.querySelector('#shx').click();return o}).catch(()=>null)""")
+        mk = en and _re.search(_re.escape(DOMAIN) + r'/e/([a-z0-9.-]+)/', unquote(en[1]))
+        if mk:
+            sp = p.request.get(BASE + 'e/' + mk.group(1) + '/')
+            check('an event with a Spanish name shows its English name in the WhatsApp preview too', sp.status == 200 and 'og:title" content="' + en[0].replace('&', '&amp;').replace("'", '&#x27;') + '"' in sp.text(), (en[0], sp.status))
+        p.wait_for_timeout(300)
         if key:
             p.goto('about:blank'); p.goto(BASE + 'e/' + key + '/', wait_until='networkidle'); p.wait_for_timeout(1800)
             got = p.evaluate("document.querySelector('#sheet').hidden?'':document.querySelector('#sheet h2').textContent")
@@ -368,6 +377,24 @@ with sync_playwright() as pw:
     check('the language switch turns the labels to Spanish', p.evaluate("document.querySelector('nav.tabs a').textContent.trim()") == 'Calendario' and p.evaluate("document.querySelector('#today').textContent") == 'Hoy')
     es_titles = p.evaluate("fetch('es.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{const v=new Set(Object.values(j));const t=[...document.querySelectorAll('.day .ev>b')].map(b=>b.textContent);return [t.filter(x=>v.has(x)).length,t.length]}).catch(()=>[0,0])")
     check('in Spanish, event titles come from the saved Spanish texts', es_titles[1] > 0 and es_titles[0] >= es_titles[1] * 0.9, es_titles)
+    # Spanish screens carry no English: a practitioner's price, the hint on the poster photo form, and the saved texts
+    p.locator('nav.tabs a[data-v=hosts]').click(); p.wait_for_timeout(300)
+    p.locator('#hseg button[data-s=pract]').click(); p.wait_for_timeout(400)
+    pr = p.evaluate("""Promise.all([fetch('offerings.json',{cache:'no-store'}).then(r=>r.json()),fetch('es.json',{cache:'no-store'}).then(r=>r.json())]).then(([o,j])=>{
+      const t=[...document.querySelectorAll('#hlist .pc .pt')].map(x=>x.textContent),s=[...new Set(o.map(x=>String(x&&x.price||'').trim()).filter(Boolean))];
+      return [s.length,s.filter(x=>!(Object.hasOwn(j,x)&&t.some(y=>y.includes(j[x])))).slice(0,3)]}).catch(()=>[0,['?']])""")
+    check("in Spanish, a practitioner's price is shown in Spanish", not pr[1], pr)
+    p.locator('#hseg button[data-s=venue]').click(); p.wait_for_timeout(300)
+    if p.evaluate("!document.querySelector('#posb').hidden"):
+        p.locator('nav.tabs a').last.click(); p.wait_for_timeout(300)
+        p.evaluate("document.querySelector('#posb').click()"); p.wait_for_timeout(300)
+        hint = p.evaluate("(document.querySelector('#hf p.d')||{}).textContent||''")
+        check('in Spanish, the poster photo form explains itself in Spanish (nothing is sent by this audit)', 'afiche' in hint and 'poster' not in hint.lower(), hint[:70])
+        p.evaluate("document.querySelector('#hfx')&&document.querySelector('#hfx').click()"); p.wait_for_timeout(300)
+    half = p.evaluate("""fetch('es.json',{cache:'no-store'}).then(r=>r.json()).then(j=>Object.entries(j).filter(([k,v])=>k.includes(' with ')&&v===k.replace(/ with /g,' con ')&&
+      /\\b(the|and|as|made|done|sessions?|ceremony|circle|movement|slowly|founders)\\b/i.test(v)).map(e=>e[0]).slice(0,3)).catch(()=>['?'])""")
+    check('no saved Spanish text is the English text with only "with" changed to "con"', not half, half)
+    p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(300)
     p.locator('#lang').click(); p.wait_for_function("document.documentElement.lang==='en'&&document.querySelectorAll('.day .ev').length>0", timeout=8000)
     p.wait_for_timeout(1500)
     check('and back to English', p.evaluate("document.querySelector('nav.tabs a').textContent.trim()") == 'Calendar')
