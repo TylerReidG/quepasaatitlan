@@ -121,6 +121,15 @@
    "about": "Music incubator and recording studio in the Tzununá valley. Open music jam every Wednesday from 3 pm to 6 pm; come to play or to listen.",
    "schedule": "https://www.colibrioatitlan.com/pathway.asp",
    "contact": "https://www.instagram.com/colibrioatitlan/"
+  },
+  "Starry Mountain": {
+   "about": "Open-air aerial and circus training space. Friday Tribe Day with yoga, conditioning, aerial, acro and a fire circle, all by donation.",
+   "schedule": "https://www.instagram.com/starrymountainsanmarcos/",
+   "contact": "https://www.instagram.com/starrymountainsanmarcos/",
+   "places": [
+    "Above Starry Mountain",
+    "Starry Mountain / Aerial Atitlan"
+   ]
   }
  },
  "classes": [
@@ -2910,10 +2919,7 @@
    "contact": "+502 4101 6627",
    "blurb": "With Luiz",
    "description": "With Luiz. From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat",
-   "cancelled": [
-    "2026-12-23"
-   ]
+   "source": "Instagram @atitlanecoretreat"
   },
   {
    "host": "Atitlan Eco Retreat",
@@ -3738,6 +3744,126 @@
    "blurb": "Open music jam, all levels",
    "description": "Open jam for musicians of all levels, every Wednesday. Come to play or just to listen; instruments are there. Their page states no price. They send directions in their WhatsApp group.",
    "source": "colibrioatitlan.com"
+  },
+  {
+   "host": "Starry Mountain",
+   "place": "Starry Mountain",
+   "town": "San Marcos",
+   "title": "Morning Yoga Flow",
+   "type": "yoga",
+   "days": [
+    "fri"
+   ],
+   "start": "09:00",
+   "end": "10:00",
+   "price_q": "",
+   "link": "",
+   "contact": "+1 212 365 4516",
+   "blurb": "With Tana",
+   "description": "With Tana. Part of the Friday Tribe Day. By donation.",
+   "source": "WhatsApp events group",
+   "seen": "2026-12-18",
+   "valid_from": "2026-12-26"
+  },
+  {
+   "host": "Starry Mountain",
+   "place": "Starry Mountain",
+   "town": "San Marcos",
+   "title": "Strength & Flex Conditioning",
+   "type": "other",
+   "days": [
+    "fri"
+   ],
+   "start": "10:15",
+   "end": "11:30",
+   "price_q": "",
+   "link": "",
+   "contact": "+1 212 365 4516",
+   "blurb": "With Louise",
+   "description": "With Louise. Strength and flexibility training, part of the Friday Tribe Day. By donation.",
+   "source": "WhatsApp events group",
+   "seen": "2026-12-18",
+   "valid_from": "2026-12-26"
+  },
+  {
+   "host": "Starry Mountain",
+   "place": "Starry Mountain",
+   "town": "San Marcos",
+   "title": "Aerial for All",
+   "type": "other",
+   "days": [
+    "fri"
+   ],
+   "start": "14:00",
+   "end": "15:00",
+   "price_q": "",
+   "link": "",
+   "contact": "+1 212 365 4516",
+   "blurb": "Silks, cloud swing and lyra, all levels",
+   "description": "An aerial session on silks, cloud swing and lyra for all levels, part of the Friday Tribe Day. By donation.",
+   "source": "WhatsApp events group",
+   "seen": "2026-12-18",
+   "valid_from": "2026-12-26"
+  },
+  {
+   "host": "Starry Mountain",
+   "place": "Starry Mountain",
+   "town": "San Marcos",
+   "title": "Acro for All",
+   "type": "other",
+   "days": [
+    "fri"
+   ],
+   "start": "15:30",
+   "end": "16:30",
+   "price_q": "",
+   "link": "",
+   "contact": "+1 212 365 4516",
+   "blurb": "Acro yoga and human pyramids",
+   "description": "Acro yoga, acro dance and human pyramids for all levels, part of the Friday Tribe Day. By donation.",
+   "source": "WhatsApp events group",
+   "seen": "2026-12-18",
+   "valid_from": "2026-12-26"
+  },
+  {
+   "host": "Starry Mountain",
+   "place": "Starry Mountain",
+   "town": "San Marcos",
+   "title": "Tribe Day Open-Air Jam & Training",
+   "type": "other",
+   "days": [
+    "fri"
+   ],
+   "start": "14:00",
+   "end": "18:00",
+   "price_q": "",
+   "link": "",
+   "contact": "+1 212 365 4516",
+   "blurb": "Open training, chess and movement",
+   "description": "Open-air community jam and training, with a chess club and movement. Free, donations welcome. Children and families are welcome.",
+   "source": "WhatsApp events group",
+   "seen": "2026-12-18",
+   "valid_from": "2026-12-26"
+  },
+  {
+   "host": "Starry Mountain",
+   "place": "Above Starry Mountain",
+   "town": "San Marcos",
+   "title": "Tribal Fire",
+   "type": "cultural",
+   "days": [
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "20:00",
+   "price_q": "",
+   "link": "",
+   "contact": "+1 212 365 4516",
+   "blurb": "Community fire circle",
+   "description": "A community fire circle above Starry Mountain, part of the Friday Tribe Day. By donation.",
+   "source": "WhatsApp events group",
+   "seen": "2026-12-18",
+   "valid_from": "2026-12-26"
   }
  ]
 }

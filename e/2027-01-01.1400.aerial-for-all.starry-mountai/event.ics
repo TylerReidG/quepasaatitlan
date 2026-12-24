@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.1400.aerial-for-all.starry-mountai@quepasaatitlan.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000Z
+DTEND:20270101T210000Z
+SUMMARY:Aerial for All
+LOCATION:Starry Mountain\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:An aerial session on silks\, cloud swing and lyra for all 
+ levels\, part of the Friday Tribe Day. By donation.\nHost: Starry Moun
+ tain\nhttps://quepasaatitlan.com/e/2027-01-01.1400.aerial-for-all.star
+ ry-mountai/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

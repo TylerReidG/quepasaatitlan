@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08.1600.tribal-fire.above-starry-m@quepasaatitlan.com
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T220000Z
+DTEND:20270109T020000Z
+SUMMARY:Tribal Fire
+LOCATION:Above Starry Mountain\, San Marcos La Laguna\, Sololá\, Guate
+ mala
+DESCRIPTION:A community fire circle above Starry Mountain\, part of th
+ e Friday Tribe Day. By donation.\nHost: Starry Mountain\nhttps://quepa
+ saatitlan.com/e/2027-01-08.1600.tribal-fire.above-starry-m/\nFrom Qué 
+ Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

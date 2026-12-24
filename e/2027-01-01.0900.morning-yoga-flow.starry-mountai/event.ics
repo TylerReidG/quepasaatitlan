@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.0900.morning-yoga-flow.starry-mountai@quepasaatitlan.co
+ m
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T150000Z
+DTEND:20270101T160000Z
+SUMMARY:Morning Yoga Flow
+LOCATION:Starry Mountain\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Tana. Part of the Friday Tribe Day. By donation.\nHos
+ t: Starry Mountain\nhttps://quepasaatitlan.com/e/2027-01-01.0900.morni
+ ng-yoga-flow.starry-mountai/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

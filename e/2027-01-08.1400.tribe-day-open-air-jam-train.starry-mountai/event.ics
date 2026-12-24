@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08.1400.tribe-day-open-air-jam-train.starry-mountai@quepas
+ aatitlan.com
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T200000Z
+DTEND:20270109T000000Z
+SUMMARY:Tribe Day Open-Air Jam & Training
+LOCATION:Starry Mountain\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Open-air community jam and training\, with a chess club an
+ d movement. Free\, donations welcome. Children and families are welcom
+ e.\nHost: Starry Mountain\nhttps://quepasaatitlan.com/e/2027-01-08.140
+ 0.tribe-day-open-air-jam-train.starry-mountai/\nFrom Qué Pasa\, quepas
+ aatitlan.com
+END:VEVENT
+END:VCALENDAR
