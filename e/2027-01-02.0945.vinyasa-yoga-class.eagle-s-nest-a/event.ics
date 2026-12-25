@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02.0945.vinyasa-yoga-class.eagle-s-nest-a@quepasaatitlan.c
+ om
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T154500Z
+DTEND:20270102T164500Z
+SUMMARY:Vinyasa Yoga Class
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Victoria França. Main Platform. US$29. Book on their 
+ page. Guests staying there join free.\nPrice: US$29\nHost: Eagle's Nes
+ t Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2027-01-02&ses
+ sion=141930296\nhttps://quepasaatitlan.com/e/2027-01-02.0945.vinyasa-y
+ oga-class.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

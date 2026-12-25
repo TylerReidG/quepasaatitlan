@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02.1345.hatha-yoga.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T194500Z
+DTEND:20270102T204500Z
+SUMMARY:Hatha Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Satya Yoga. Main Platform. US$29. Book on their page.
+  Guests staying there join free.\nPrice: US$29\nHost: Eagle's Nest Ati
+ tlán\nhttps://eaglesnestatitlan.com/en/classes?day=2027-01-02&session=
+ 141936511\nhttps://quepasaatitlan.com/e/2027-01-02.1345.hatha-yoga.eag
+ le-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

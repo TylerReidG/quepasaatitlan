@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02.1130.yin-yoga.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T173000Z
+DTEND:20270102T190000Z
+SUMMARY:Yin Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Clara Martinez. Main Platform. US$29. Book on their p
+ age. Guests staying there join free.\nPrice: US$29\nHost: Eagle's Nest
+  Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2027-01-02&sess
+ ion=142856033\nhttps://quepasaatitlan.com/e/2027-01-02.1130.yin-yoga.e
+ agle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
