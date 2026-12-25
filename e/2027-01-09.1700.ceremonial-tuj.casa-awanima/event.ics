@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09.1700.ceremonial-tuj.casa-awanima@quepasaatitlan.com
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T230000Z
+DTEND:20270110T000000Z
+SUMMARY:Ceremonial Tüj
+LOCATION:Casa Awänímä\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Tüj (Maya sweat lodge) ceremony with Cheyo Perez\, guided 
+ in Spanish. Lasts 2 to 3 hours. Q325 per person. Profits go to a fund 
+ for community elders.\nPrice: Q325\nHost: Casa Awänímä\nhttps://casaaw
+ anima.com/activities\nhttps://quepasaatitlan.com/e/2027-01-09.1700.cer
+ emonial-tuj.casa-awanima/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
