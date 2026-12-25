@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.1930.christmas-extravaganza-art-j.trece-cielos@quepasaa
+ titlan.com
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T013000Z
+DTEND:20261226T023000Z
+SUMMARY:Christmas Extravaganza Art Jam
+LOCATION:Trece Cielos\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Christmas Extravaganza art jam at 7:30 PM: experimental au
+ dio visual and short films with live instrumental music. Double featur
+ e: Christmas on Earth (1963) and The Insects Christmas (1913). 21+.\nH
+ ost: Trece Cielos\nhttps://www.instagram.com/trececielos.atitlan/\nhtt
+ ps://quepasaatitlan.com/e/2026-12-25.1930.christmas-extravaganza-art-j
+ .trece-cielos/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
