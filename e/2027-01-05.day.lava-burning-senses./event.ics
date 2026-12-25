@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-05.day.lava-burning-senses.@quepasaatitlan.com
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Lava Burning Senses
+LOCATION:Sololá\, Guatemala
+DESCRIPTION:Lava Burning Senses on Tuesday January 5\, announced as La
+ ke Atitlán. The story does not name the town or venue.\nhttps://www.in
+ stagram.com/maestrovalley/\nhttps://quepasaatitlan.com/e/2027-01-05.da
+ y.lava-burning-senses./\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

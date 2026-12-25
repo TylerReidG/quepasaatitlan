@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25.1000.lavalove-cacao-ceremony.lavalove-cacao@quepasaatit
+ lan.com
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T160000Z
+DTEND:20261225T190000Z
+SUMMARY:LavaLove Cacao Ceremony
+LOCATION:LavaLove Cacao\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:The shop is closed on December 25 except during the ceremo
+ ny\, from 10:00 AM to 1:00 PM. No reservation is needed.\nHost: LavaLo
+ ve Cacao\nhttps://www.instagram.com/lavalovecacao/p/DhV1uVdS4fl/\nhttp
+ s://quepasaatitlan.com/e/2026-12-25.1000.lavalove-cacao-ceremony.laval
+ ove-cacao/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

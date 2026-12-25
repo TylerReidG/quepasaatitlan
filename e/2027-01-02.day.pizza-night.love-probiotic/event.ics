@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02.day.pizza-night.love-probiotic@quepasaatitlan.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Pizza Night
+LOCATION:Love Probiotics\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Pizza Night moves to Saturday January 2\, not Friday Janua
+ ry 1. The story does not give a start time.\nHost: Love Probiotics\nht
+ tps://www.instagram.com/loveprobiotics/\nhttps://quepasaatitlan.com/e/
+ 2027-01-02.day.pizza-night.love-probiotic/\nFrom Qué Pasa\, quepasaati
+ tlan.com
+END:VEVENT
+END:VCALENDAR
