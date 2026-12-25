@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30.1400.kaqchikel-tz-utujil-language.trece-cielos@quepasaa
+ titlan.com
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T200000Z
+DTEND:20261230T220000Z
+SUMMARY:Kaqchikel & Tz'utujil Language Lessons
+LOCATION:Trece Cielos\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Lessons in Kaqchikel and Tz'utujil\, one to one or in smal
+ l groups. Q100 an hour. Book on Tuesday for the Wednesday lesson.\nPri
+ ce: Q100\nHost: Trece Cielos\nhttps://www.instagram.com/trececielos.at
+ itlan/p/Dg-XnF8BIZg/\nhttps://quepasaatitlan.com/e/2026-12-30.1400.kaq
+ chikel-tz-utujil-language.trece-cielos/\nFrom Qué Pasa\, quepasaatitla
+ n.com
+END:VEVENT
+END:VCALENDAR

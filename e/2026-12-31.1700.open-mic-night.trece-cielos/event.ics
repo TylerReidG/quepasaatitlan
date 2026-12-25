@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.1700.open-mic-night.trece-cielos@quepasaatitlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T230000Z
+DTEND:20270101T013000Z
+SUMMARY:Open Mic Night
+LOCATION:Trece Cielos\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Hosted by Walking Francis. Slam poetry\, live music and st
+ and-up comedy.\nHost: Trece Cielos\nhttps://www.instagram.com/trececie
+ los.atitlan/p/DhV0MCHhvUB/\nhttps://quepasaatitlan.com/e/2026-12-31.17
+ 00.open-mic-night.trece-cielos/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

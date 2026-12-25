@@ -24,7 +24,7 @@
    ]
   },
   "Hostal Del Lago": {
-   "about": "Lakeside hostel with a yoga platform over the water. Yoga every day at 8:30 am and 10:15 am, Q80, cash only. Also aerial silks and workshops.",
+   "about": "Lakeside hostel with a yoga platform over the water. Yoga every day at 8:30 am and 10:15 am, Q80, cash only. Also pranayama, aerial silks and workshops.",
    "schedule": "https://www.instagram.com/dellagoatitlan/",
    "places": [
     "Del Lago",
@@ -70,7 +70,7 @@
    ]
   },
   "Trece Cielos": {
-   "about": "Cafe and gathering place in Tzununá. Xibalba Art Studio runs printmaking, painting and zine sessions here from Wednesday to Sunday.",
+   "about": "Cafe and gathering place in Tzununá. Xibalba Art Studio runs art sessions Wednesday to Sunday. Maya language lessons on Wednesdays, open mic on Thursdays.",
    "schedule": "https://www.instagram.com/trececielos.atitlan/"
   },
   "Love Probiotics": {
@@ -3824,6 +3824,60 @@
    "source": "WhatsApp events group",
    "seen": "2026-12-18",
    "valid_from": "2026-12-26"
+  },
+  {
+   "host": "Hostal Del Lago",
+   "place": "Hostal Del Lago",
+   "town": "San Marcos",
+   "title": "Pranayama",
+   "type": "yoga",
+   "days": [
+    "fri"
+   ],
+   "start": "12:00",
+   "end": "",
+   "price_q": 80,
+   "link": "https://www.instagram.com/p/DhQt5iitYg3/",
+   "contact": "",
+   "blurb": "With Romano on the lake platform",
+   "description": "With Romano. On Del Lago's lakefront yoga platform. Cash only.",
+   "source": "Instagram @dellagoatitlan"
+  },
+  {
+   "host": "Trece Cielos",
+   "place": "Trece Cielos",
+   "town": "Tzununá",
+   "title": "Kaqchikel & Tz'utujil Language Lessons",
+   "type": "cultural",
+   "days": [
+    "wed"
+   ],
+   "start": "14:00",
+   "end": "16:00",
+   "price_q": 100,
+   "link": "https://www.instagram.com/trececielos.atitlan/p/Dg-XnF8BIZg/",
+   "contact": "",
+   "blurb": "Maya language lessons, book ahead",
+   "description": "Lessons in Kaqchikel and Tz'utujil, one to one or in small groups. Q100 an hour. Book on Tuesday for the Wednesday lesson.",
+   "source": "Instagram @trececielos.atitlan"
+  },
+  {
+   "host": "Trece Cielos",
+   "place": "Trece Cielos",
+   "town": "Tzununá",
+   "title": "Open Mic Night",
+   "type": "music",
+   "days": [
+    "thu"
+   ],
+   "start": "17:00",
+   "end": "19:30",
+   "price_q": "",
+   "link": "https://www.instagram.com/trececielos.atitlan/p/DhV0MCHhvUB/",
+   "contact": "",
+   "blurb": "Poetry, live music and comedy",
+   "description": "Hosted by Walking Francis. Slam poetry, live music and stand-up comedy.",
+   "source": "Instagram @trececielos.atitlan"
   }
  ]
 }
