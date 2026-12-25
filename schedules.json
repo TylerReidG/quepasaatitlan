@@ -2187,7 +2187,10 @@
    "description": "With Unicorn Experiences and iTravel. Ask KEFI where the group meets. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
    "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_to": "2026-12-27",
+   "cancelled": [
+    "2026-12-25"
+   ]
   },
   {
    "host": "KEFI Collective",
