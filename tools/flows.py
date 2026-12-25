@@ -283,7 +283,7 @@ with sync_playwright() as pw:
           b=[...document.querySelectorAll('.day .ev[data-o]:not(.cx)')].find(x=>x.querySelector('b')&&v.has(x.querySelector('b').textContent.trim()));if(!b)return null;
           b.click();if(sh.hidden)b.click();if(sh.hidden)return null;const o=[sh.querySelector('h2').textContent,(sh.querySelector('#sfr')||{}).href||''];sh.querySelector('#shx').click();return o}).catch(()=>null)""")
         mk = en and _re.search(_re.escape(DOMAIN) + r'/e/([a-z0-9.-]+)/', unquote(en[1]))
-        if mk:
+        if mk and mk.group(1)[:10] >= today.date().isoformat():   # a past event no longer has a share page
             sp = p.request.get(BASE + 'e/' + mk.group(1) + '/')
             check('an event with a Spanish name shows its English name in the WhatsApp preview too', sp.status == 200 and 'og:title" content="' + en[0].replace('&', '&amp;').replace("'", '&#x27;') + '"' in sp.text(), (en[0], sp.status))
         p.wait_for_timeout(300)
@@ -372,6 +372,23 @@ with sync_playwright() as pw:
         p.locator('#sres .mi').first.click(); p.wait_for_timeout(400)
         check('a search result opens its details', p.evaluate("!document.querySelector('#sheet').hidden"))
         p.locator('#shx').click(); p.wait_for_timeout(300)
+    # Give: fundraisers link straight to the project's own page, name who receives the money, and a new one can be sent in
+    n_c = p.evaluate("fetch('causes.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(j=>j.length).catch(()=>0)")
+    tab = p.locator('nav.tabs a[data-v=give]')
+    if n_c:
+        tab.click(); p.wait_for_timeout(300)
+        cs = p.evaluate("[...document.querySelectorAll('#clist li')].map(l=>[l.querySelector('a.go').href.startsWith('https://'),l.querySelector('.cr').textContent.length>20])")
+        check('Give lists fundraisers with a donation link and who receives the money', len(cs) > 0 and all(a and b for a, b in cs), cs)
+        if p.locator('#cform').is_visible():
+            got = []
+            p.route('**/formResponse', lambda r: (got.append(r.request.post_data or ''), r.fulfill(status=200, body='ok')))
+            p.fill('#c-name', 'Audit'); p.fill('#c-link', 'nolink'); p.locator('#cform button').click(); p.wait_for_timeout(200)
+            bad = len(got)
+            p.fill('#c-link', 'https://example.org/a'); p.locator('#cform button').click(); p.wait_for_timeout(500)
+            check('a fundraiser can be suggested, only with a full link (nothing is sent by this audit)', bad == 0 and len(got) == 1 and 'CAUSE' in got[0], (bad, got))
+            p.unroute('**/formResponse')
+    else:
+        check('the Give tab stays hidden while no fundraiser is listed', not tab.is_visible())
     p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(300)
     p.locator('#lang').click(); p.wait_for_timeout(1500)
     check('the language switch turns the labels to Spanish', p.evaluate("document.querySelector('nav.tabs a').textContent.trim()") == 'Calendario' and p.evaluate("document.querySelector('#today').textContent") == 'Hoy')

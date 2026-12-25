@@ -59,6 +59,9 @@ def texts(folder):
     for o in load('offerings.json', []):
         if isinstance(o, dict):
             out += [o.get('title'), o.get('about'), o.get('price')]
+    for c in load('causes.json', []):
+        if isinstance(c, dict):
+            out.append(c.get('about'))
     clean = lambda xs: sorted({str(x).strip() for x in xs if isinstance(x, str) and x.strip()})
     return clean(out), clean(titles)
 

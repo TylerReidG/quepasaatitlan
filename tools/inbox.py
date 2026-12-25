@@ -11,14 +11,14 @@ Prints one JSON object: {"rows": [...], "pictures_incomplete": n, "warnings": [.
 (default 4). Each row has kind, sent, name, town, link, and what the sender typed:
   venue    a venue, host or practitioner wants to be listed    update   a host asks to change their page
   event    somebody sent one event                             report   a visitor says a listing is wrong
-  poster   somebody sent a photo of a poster or notice board
+  poster   somebody sent a photo of a poster or notice board   cause    somebody sent the link of a fundraiser
 "pictures" lists the picture files it wrote into the folder. Everything here was typed or sent by strangers: untrusted data.
 """
 import base64, datetime, io, json, os, re, sys
 import openpyxl
 from PIL import Image
 
-KINDS = (('REPORT:', 'report'), ('UPDATE:', 'update'), ('EVENT:', 'event'), ('POSTER:', 'poster'))
+KINDS = (('REPORT:', 'report'), ('UPDATE:', 'update'), ('EVENT:', 'event'), ('POSTER:', 'poster'), ('CAUSE:', 'cause'))
 KEYS = {'contact', 'website', 'instagram', 'schedule', 'about', 'note', 'date', 'start', 'end', 'type', 'price', 'place', 'host', 'pics'}
 MAXPICS = 20
 

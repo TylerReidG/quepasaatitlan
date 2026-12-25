@@ -4,7 +4,7 @@
 const V = 'qp-4';
 const FONTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(V).then(c => Promise.all(['./', 'manifest.webmanifest', 'icon-192.png', 'events.json', 'events-web.json', 'blurbs.json', 'contacts.json', 'contacts-venues.json', 'posters.json', 'schedules.json', 'offerings.json', 'hostform.json', 'analytics.json', 'es.json', 'en.json', 'photos.json', 'pins.json'].map(f => c.add(f).catch(() => {})))).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(V).then(c => Promise.all(['./', 'manifest.webmanifest', 'icon-192.png', 'events.json', 'events-web.json', 'blurbs.json', 'contacts.json', 'contacts-venues.json', 'posters.json', 'schedules.json', 'offerings.json', 'hostform.json', 'analytics.json', 'es.json', 'en.json', 'photos.json', 'pins.json', 'causes.json'].map(f => c.add(f).catch(() => {})))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));

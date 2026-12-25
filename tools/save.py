@@ -25,7 +25,7 @@ sys.dont_write_bytecode = True
 from place import load_card
 PLACE = load_card(ROOT)
 TOWNS = [t['name'] for t in PLACE['towns']]
-DATA_OK = re.compile(r'^(events|events-web|blurbs|contacts|contacts-venues|schedules|sources|offerings|venues|posters|es|en|photos|pins|status)\.json$'
+DATA_OK = re.compile(r'^(events|events-web|blurbs|contacts|contacts-venues|schedules|sources|offerings|venues|posters|es|en|photos|pins|causes|status)\.json$'
                      r'|^posters/[A-Za-z0-9-]+\.(jpg|png|webp)$|^photos/[A-Za-z0-9-]+\.(jpg|png|webp)$|^people/[A-Za-z0-9-]+\.(jpg|png|webp)$'
                      r'|^e/|^404\.html$|^print/[a-z0-9-]+\.pdf$|^print/index\.json$')
 CODE_OK = re.compile(r'^(index\.html|sw\.js|venues\.html|ideas\.md|README\.md)$|^tools/[A-Za-z0-9_.-]+\.py$')
@@ -59,11 +59,11 @@ def head(name):
 def check_data():
     shapes = {'events.json': list, 'events-web.json': list, 'offerings.json': list, 'blurbs.json': dict, 'contacts.json': dict,
               'contacts-venues.json': dict, 'schedules.json': dict, 'venues.json': dict, 'posters.json': dict, 'es.json': dict,
-              'en.json': dict, 'photos.json': dict, 'sources.json': dict}
+              'en.json': dict, 'causes.json': list, 'photos.json': dict, 'sources.json': dict}
     got = {}
     for name, kind in shapes.items():
         if not os.path.exists(os.path.join(ROOT, name)):
-            if name in ('sources.json', 'en.json'):
+            if name in ('sources.json', 'en.json', 'causes.json'):
                 continue
             stop(1, name + ' is missing')
         try:
@@ -93,6 +93,13 @@ def check_data():
             stop(1, f'{name} went from {a} to {b} entries. That looks like lost data, so nothing was saved. If it is right, save in two smaller steps.')
     if len(got['events.json']) < 1 and head('events.json'):
         stop(1, 'events.json holds no event')
+    # a fundraiser shows only with a real page, a named receiver and the day its page was last looked at; Tyler approves each new one
+    old = {str(c.get('id')): (c.get('url'), c.get('receiver')) for c in head('causes.json') or [] if isinstance(c, dict)}
+    for c in got.get('causes.json', []):
+        if not isinstance(c, dict) or not all(str(c.get(k, '')).strip() for k in ('id', 'name', 'about', 'receiver')) or not re.fullmatch(r'https://[^\s"<>]+', str(c.get('url', ''))) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(c.get('checked', ''))):
+            stop(1, 'a fundraiser in causes.json needs id, name, about, receiver, an https url and a checked date: ' + json.dumps(c, ensure_ascii=False)[:160])
+        if old.get(str(c['id'])) != (c['url'], c['receiver']) and sys.argv[1] != 'Claude in chat':
+            stop(4, 'only Tyler approves a new fundraiser or a new donation link: take out ' + str(c['name'])[:60] + ' and name it in the report')
     towns = set(TOWNS) | {''}
     bad = [str(e.get('title'))[:40] for e in got['events.json'] + got['events-web.json'] if isinstance(e, dict) and str(e.get('town', '')) not in towns]
     bad += [str(c.get('title'))[:40] for c in sc['classes'] if isinstance(c, dict) and str(c.get('town', '')) not in TOWNS]

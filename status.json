@@ -1,9 +1,9 @@
 {
  "runs": {
   "Claude in chat": {
-   "at": "2026-12-24T13:25:53Z",
-   "changed": 1,
-   "note": "A check that every scheduled job saved since its planned time"
+   "at": "2026-12-25T13:37:22Z",
+   "changed": 9,
+   "note": "New page Give: fundraisers for local projects (Escuelita Rixin Ya', Konojel); weekly page check; only Tyler approves new ones"
   },
   "daily review": {
    "at": "2026-12-24T17:30:50Z",
