@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-06.day.samadhi-sistarhood-women-s-r.casa-awanima@quepasaat
+ itlan.com
+DTSTAMP:20271106T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Samadhi siSTARhood Women's Retreat
+LOCATION:Casa Awänímä\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Women's wellness and adventure retreat\, November 6-11\, 2
+ 027\, at Casa Awänímä in Tzununá. Six days of movement\, breath and a 
+ women's circle.\nHost: Samadhi siSTARhood\nhttps://www.instagram.com/s
+ amadhi.sistarhood/p/DhGOaSHGiPq/\nhttps://quepasaatitlan.com/e/2027-11
+ -06.day.samadhi-sistarhood-women-s-r.casa-awanima/\nFrom Qué Pasa\, qu
+ epasaatitlan.com
+END:VEVENT
+END:VCALENDAR
