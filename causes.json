@@ -20,5 +20,71 @@
   "page": "https://konojel.org/",
   "until": "",
   "checked": "2026-12-25"
+ },
+ {
+  "id": "escuela-caracol",
+  "name": "Escuela Caracol",
+  "town": "San Marcos",
+  "about": "The first Waldorf school in Guatemala. Most of its students come from Maya families. Donations pay for scholarships, so children can attend when their families cannot pay the fees.",
+  "receiver": "United Charitable / Freunde Waldorf",
+  "url": "https://escuelacaracol.org/en/make-a-one-time-donation/",
+  "page": "https://escuelacaracol.org/en/faqs/",
+  "until": "",
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "perros-libres",
+  "name": "Perros Libres",
+  "town": "Tzununá",
+  "about": "A dog rescue in Tzununá. Donations pay for food, vet care, medicine and shelter for street dogs, and for free sterilization and vaccination clinics.",
+  "receiver": "Perros Libres, Inc.",
+  "url": "https://www.perroslibres.info/support-us",
+  "page": "https://www.perroslibres.info/",
+  "until": "",
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "amigos-de-santa-cruz",
+  "name": "Amigos de Santa Cruz",
+  "town": "Santa Cruz La Laguna",
+  "about": "Education and job training for people in Santa Cruz and the villages near it. Donations pay for school scholarships, vocational training and children's books.",
+  "receiver": "Amigos de Santa Cruz Foundation",
+  "url": "https://amigosdesantacruz.org/donate/",
+  "page": "https://amigosdesantacruz.org/",
+  "until": "",
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "odim",
+  "name": "ODIM Guatemala",
+  "town": "San Juan La Laguna",
+  "about": "Two health clinics, in San Juan and San Pablo. Donations pay for medicine, clinic visits, care for mothers and babies, dental care and student scholarships.",
+  "receiver": "ODIM Guatemala",
+  "url": "https://odimguatemala.networkforgood.com/",
+  "page": "https://www.odimguatemala.org/",
+  "until": "",
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "children-of-lake-atitlan",
+  "name": "Children of Lake Atitlan",
+  "town": "San Juan La Laguna",
+  "about": "Supports a Christian school in San Juan. Donations pay for teachers' salaries, school supplies and school events.",
+  "receiver": "Children of Lake Atitlan",
+  "url": "https://www.childrenoflakeatitlan.org/donate",
+  "page": "https://www.childrenoflakeatitlan.org/",
+  "until": "",
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "natun",
+  "name": "Natün Guatemala",
+  "town": "Panajachel",
+  "about": "Works with Maya communities around the lake on education, nutrition, health and small businesses. It was called Mayan Families before.",
+  "receiver": "Natün Guatemala",
+  "url": "https://natunguatemala.org/partner-with-us/",
+  "page": "https://natunguatemala.org/",
+  "until": "",
+  "checked": "2026-12-26"
  }
 ]

@@ -379,6 +379,12 @@ with sync_playwright() as pw:
         tab.click(); p.wait_for_timeout(300)
         cs = p.evaluate("[...document.querySelectorAll('#clist li')].map(l=>[l.querySelector('a.go').href.startsWith('https://'),l.querySelector('.cr').textContent.length>20])")
         check('Give lists fundraisers with a donation link and who receives the money', len(cs) > 0 and all(a and b for a, b in cs), cs)
+        n_t = p.locator('#cchips button').count()
+        if n_t:
+            p.locator('#cchips button').nth(1).click(); p.wait_for_timeout(200)
+            towns = p.evaluate("[...new Set([...document.querySelectorAll('#clist .ct')].map(x=>x.textContent))]")
+            p.locator('#cchips button').first.click(); p.wait_for_timeout(200)
+            check('Give can be narrowed to one town, and All shows every project again', len(towns) == 1 and p.locator('#clist li').count() == len(cs), towns)
         if p.locator('#cform').is_visible():
             got = []
             p.route('**/formResponse', lambda r: (got.append(r.request.post_data or ''), r.fulfill(status=200, body='ok')))
@@ -516,6 +522,47 @@ with sync_playwright() as pw:
     except Exception as e:
         check('the calendar buttons could be tested', False, str(e)[:160])
 
+    # Pinch: two fingers apart make the hours taller, together make them shorter, and the size is kept
+    try:
+        cp = b.new_context(viewport={'width': 390, 'height': 664}, is_mobile=True, has_touch=True, user_agent=UA, timezone_id=TZ, ignore_https_errors=not local)
+        q = cp.new_page(); q.on('pageerror', lambda e: errors.append(str(e)[:200]))
+        q.add_init_script("localStorage.setItem('qp-on','1')")
+        q.goto(BASE, wait_until='networkidle'); q.wait_for_timeout(1000)
+        q.evaluate("document.querySelector('#cal').scrollTop=250"); q.wait_for_timeout(200)
+        z = cp.new_cdp_session(q)
+        HR = "(()=>{const c=document.querySelector('#cal'),b=document.querySelector('.day.today .body'),px=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--px'));return [px,(430-b.getBoundingClientRect().top)/px,document.querySelector('#strip .dp.first').textContent]})()"
+
+        def pinch(a, e):
+            pts = lambda g: [{'x': 200, 'y': 430 - g, 'id': 0}, {'x': 200, 'y': 430 + g, 'id': 1}]
+            z.send('Input.dispatchTouchEvent', {'type': 'touchStart', 'touchPoints': pts(a)})
+            for i in range(1, 9):
+                z.send('Input.dispatchTouchEvent', {'type': 'touchMove', 'touchPoints': pts(a + (e - a) * i / 8)}); q.wait_for_timeout(20)
+            z.send('Input.dispatchTouchEvent', {'type': 'touchEnd', 'touchPoints': []}); q.wait_for_timeout(500)
+        h0 = q.evaluate(HR); pinch(50, 90); h1 = q.evaluate(HR)
+        check('pinching out makes the hours taller, and the time under the fingers stays', h1[0] > h0[0] * 1.5 and abs(h1[1] - h0[1]) < .15 and h1[2] == h0[2], (h0, h1))
+        off2 = q.evaluate("(()=>{const px=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--px'));return [...document.querySelectorAll('.day.today .body .ev')].filter(e=>Math.abs(parseFloat(e.style.top)-1-Math.max(0,(+e.dataset.a-360)/60*px))>1.5).length})()")
+        check('after a pinch every event still sits at its own time', off2 == 0, off2)
+        q.reload(wait_until='networkidle'); q.wait_for_timeout(800); h2 = q.evaluate(HR)
+        check('the size is kept for the next visit', abs(h2[0] - h1[0]) <= 2, (h1, h2))
+        q.screenshot(path='/tmp/zoom-in.png')
+        pinch(120, 30); h3 = q.evaluate(HR); q.screenshot(path='/tmp/zoom-out.png')
+        check('pinching in makes the hours shorter', h3[0] < h2[0] * .6, (h2, h3))
+        cp.close()
+    except Exception as e:
+        check('the pinch could be tested', False, str(e)[:160])
+    # The time line follows the clock while the app stays open, and ended events turn grey without a reload
+    try:
+        ct = b.new_context(viewport={'width': 390, 'height': 664}, is_mobile=True, has_touch=True, user_agent=UA, timezone_id=TZ, ignore_https_errors=not local)
+        q = ct.new_page()
+        q.add_init_script("localStorage.setItem('qp-on','1')")
+        q.clock.install(time=today.replace(hour=9, minute=51, second=0, microsecond=0))
+        q.goto(BASE, wait_until='networkidle'); q.wait_for_timeout(1000)
+        AT = "(()=>{const l=document.querySelector('.day.today .now');return l?parseFloat(l.style.top)/parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--px')||0):null})()"
+        t1 = q.evaluate(AT); q.clock.fast_forward('52:00'); q.wait_for_timeout(300); t2 = q.evaluate(AT)
+        check('the time line moves with the clock while the app stays open', t1 is not None and t2 is not None and abs((t2 - t1) * 60 - 52) <= 1, (t1, t2))
+        ct.close()
+    except Exception as e:
+        check('the time line could be tested', False, str(e)[:160])
     check('no script errors', not errors, errors[:3])
     check('no missing files', not failed, failed[:5])
     p.screenshot(path='/tmp/flows-last.png')

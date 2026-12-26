@@ -303,6 +303,7 @@ form textarea{height:auto;min-height:88px;padding:10px 12px;resize:vertical}
       <h2>Give to a local project</h2>
       <p class="lead">Fundraisers for communities in the area.</p>
       <p class="note" style="margin:0">You give on the project's own page. Qué Pasa takes no money and earns nothing from this.</p>
+      <div class="chips" id="cchips" style="padding:14px 16px 0;margin:0 -16px" role="group" aria-label="Town" hidden></div>
       <ul class="cz" id="clist"></ul>
       <form id="cform" novalidate hidden>
         <div><h3>Know a fundraiser for a local project?</h3><p class="note" style="margin:4px 0 0">Send us its link. We check every one before it shows.</p></div>
@@ -544,7 +545,8 @@ $('.mapj').innerHTML=PLACE.towns.map(t=>`<button data-j="${t.map[0].toFixed(4)},
 $('#f-town').innerHTML=TOWNS.map(t=>`<option>${esc(t)}</option>`).join('');
 $('#f-wa').placeholder=PLACE.phone_example;
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const now=new Date(),T0=new Date(now.getFullYear(),now.getMonth(),now.getDate()),NOWM=now.getHours()*60+now.getMinutes();
+const now=new Date(),T0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+let NOWM=now.getHours()*60+now.getMinutes();   /* minutes since midnight; tickNow() keeps it right while the app stays open */
 /* Two languages. The buttons and labels come in English or Spanish; what a host wrote (titles, descriptions) stays as posted.
    tr() gives one label in the visitor's language, and {name} marks a part that is filled in. Labels written straight into the page
    are swapped by trTree(), which looks up each piece of text in the same list. A label with no Spanish entry stays in English. */
@@ -609,7 +611,7 @@ const nawal=d=>{const n=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getD
 /* Maya numeral: a bar is five, a dot is one. */
 const mnum=n=>{const bars=Math.floor(n/5),dots=n%5;let g='';for(let i=0;i<bars;i++)g+=`<rect x="1" y="${12.4-5*i}" width="14" height="3.4" rx="1.2"/>`;for(let j=0;j<dots;j++)g+=`<circle cx="${8+(j-(dots-1)/2)*4}" cy="${13.6-5*bars}" r="1.7"/>`;return `<svg viewBox="0 0 16 16" role="img" aria-label="${n}">${g}</svg>`};
 
-const H0=6,N0=-3,N1=45,GUT=40,DAYS=[];let PX=72,BASE=72;
+const H0=6,N0=-3,N1=45,GUT=40,DAYS=[];let PX=72,BASE=72,ZOOM=Math.min(2.5,Math.max(.55,+store.get('qp-zoom',1)||1)),PZ=null;   /* ZOOM: how much a pinch made the hours taller or shorter */
 for(let i=N0;i<=N1;i++)DAYS.push(addD(T0,i));
 const cal=$('#cal'),strip=$('#strip'),sheet=$('#sheet'),zoom=$('#zoom');
 let ST={},FRONT=null,PHOTOS={};
@@ -649,7 +651,9 @@ function norm(r){
 /* Free: no charge, or by donation. Now: starts within two hours, or started in the last quarter of an hour. */
 const isFree=e=>e.p===0||/donation|donaci|free\b|gratis/i.test(e.pl||'');
 const soon=e=>e.date===ymd(T0)&&!e.ad&&!e.cx&&toMin(e.s)>=NOWM-15&&toMin(e.s)<=NOWM+120;
-const pass=e=>(!F.types.length||F.types.includes(e.type))&&(F.town==='all'||e.town===F.town)&&(!F.fav||FAV.has(hk(e)))&&(!F.free||isFree(e))&&(!F.now||soon(e));
+/* Following a venue shows everything held there, also when somebody else hosts it, the same as the venue's own page does. */
+const favHit=e=>{if(FAV.has(hk(e)))return true;if(!e.v)return false;const k=slug(Object.hasOwn(ALIAS,e.v)?ALIAS[e.v]:e.v);return !!k&&[...FAV].some(n=>slug(n)===k)};
+const pass=e=>(!F.types.length||F.types.includes(e.type))&&(F.town==='all'||e.town===F.town)&&(!F.fav||favHit(e))&&(!F.free||isFree(e))&&(!F.now||soon(e));
 function evsFor(d){const k=ymd(d);return (F.types.length||F.fav||F.all||F.now?REAL.concat(HO):REAL).filter(o=>o.date===k&&pass(o)).map(t=>({...t,oid:t.id+'_'+k,day:d}))}
 /* A class with a date runs on that one day only (a host that posts a dated timetable). A class can carry valid_from and valid_to (a host that changes its timetable each week). It shows from valid_from; for 7 days after valid_to it still shows, marked as not confirmed; then it is hidden. */
 function classOcc(){const out=[],iso=x=>/^\d{4}-\d{2}-\d{2}$/.test(String(x||''))?String(x):'';(Array.isArray(SCHED.classes)?SCHED.classes:[]).forEach((c,ci)=>{if(!c)return;const on=iso(c.date);if(on){const e=norm({...c,event_id:'class-'+ci,date:on,source:c.source||'the host\'s schedule'});if(e&&on>=ymd(addD(T0,N0))&&on<=ymd(addD(T0,N1))){e.ho=1;out.push(e)}return}if(!Array.isArray(c.days))return;const vf=iso(c.valid_from),vt=iso(c.valid_to),lim=vt?ymd(addD(new Date(+vt.slice(0,4),+vt.slice(5,7)-1,+vt.slice(8,10)),7)):'';for(let n=N0;n<=N1;n++){const d=addD(T0,n),k=ymd(d);if(!c.days.includes(DOW[d.getDay()])||(vf&&k<vf)||(lim&&k>lim))continue;const e=norm({...c,event_id:'class-'+ci,date:k,status:Array.isArray(c.cancelled)&&c.cancelled.includes(k)?'cancelled':c.status,source:c.source||'the host\'s schedule'});if(e){e.ho=1;if(vt&&k>vt)e.old=1;out.push(e)}}});return out}
@@ -717,7 +721,7 @@ const EMPTY={loading:'Loading events…',error:'Events did not load. Check your 
 function renderCal(){
   /* Hour height. With classes in view a day holds far more, so an hour gets more room: 72px,
      enough for a title, a time and a place in a one-hour class. The same hour stays at the top of the screen. */
-  const want=F.types.length||F.all||F.fav||F.now?72:BASE,hrsTop=cal.scrollTop/PX;
+  const want=Math.round((F.types.length||F.all||F.fav||F.now?72:BASE)*ZOOM),hrsTop=cal.scrollTop/PX;
   if(want!==PX){PX=want;document.documentElement.style.setProperty('--px',PX+'px')}
   const st=hrsTop*PX;OCC={};ST={};FRONT=null;
   let hrs='';for(let h=H0+1;h<24;h++)hrs+=`<span style="top:${(h-H0)*PX}px">${h%12||12}${h<12?'am':'pm'}</span>`;
@@ -755,6 +759,22 @@ const goDay=i=>{CUR=Math.max(0,Math.min(i,DAYS.length-1));if(F.now&&CUR!==-N0){F
 /* Open on what is on now: an hour back, or just above today's next event if that is later. */
 const toNow=()=>{const k=ymd(T0),up=REAL.filter(o=>o.date===k&&!o.ad&&toMin(o.e)>NOWM).map(o=>toMin(o.s)),top=up.length?Math.max(NOWM-60,Math.min(...up)-30):NOWM-60;cal.scrollTop=Math.max(0,(top/60-H0)*PX)};
 
+/* The app can stay open for hours, or sleep in the background. Every 15 seconds, and each time it comes back to the screen, the clock is read again:
+   the time line moves, ended events turn grey, and on a new day the app loads again (not while somebody is typing or has a page open). */
+let AWAY=0;
+function tickNow(){
+  const n=new Date(),m=n.getHours()*60+n.getMinutes();
+  if(ymd(n)!==ymd(T0)){const a=document.activeElement;if(sheet.hidden&&$('#hf').hidden&&!(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))&&navigator.onLine!==false&&document.visibilityState==='visible')location.reload();return}
+  if(m===NOWM||PZ)return;
+  const past=()=>Object.values(OCC).filter(isPast).length,was=past();NOWM=m;
+  const line=document.querySelector('.day.today .now');
+  if(F.now||past()!==was||(!line&&NOWM>H0*60))renderCal();else if(line)line.style.top=(NOWM-H0*60)/60*PX+'px';
+}
+setInterval(tickNow,15000);
+const wake=()=>{const long=AWAY&&Date.now()-AWAY>30*6e4;AWAY=0;tickNow();if(long&&sheet.hidden&&!cal.hidden&&CUR===-N0)toNow()};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')AWAY=Date.now();else wake()});
+addEventListener('pageshow',e=>{if(e.persisted)wake()});
+
 function renderFilters(){
   const have=new Set(REAL.concat(HO).map(e=>e.type));F.types.forEach(t=>have.add(t));
   const towns=['all',...TOWNS];
@@ -777,6 +797,32 @@ $('#chips').addEventListener('click',e=>{
 $('#chips').addEventListener('change',e=>{if(e.target.id==='town'){F.town=e.target.value;store.set('qp-f',F);renderCal()}});
 strip.addEventListener('click',e=>{const b=e.target.closest('.dp');if(b)goDay(+b.dataset.i)});
 $('#today').addEventListener('click',()=>{goDay(-N0);toNow()});
+/* Pinch: two fingers make the hours taller or shorter, and the time between the fingers stays in place. While the fingers move, the cards
+   already on the screen are only stretched (a redraw would remove the card under a finger and end the touch); lifting a finger draws them again,
+   with more or fewer details to fit. The size is kept for the next visit. On a computer, the same with a trackpad pinch or Ctrl and the wheel. */
+function pinchStart(y){
+  const day=document.querySelectorAll('#cal .day')[CUR],body=day&&day.querySelector('.body');if(!body)return;
+  PZ={px:PX,base:PX/ZOOM,hh:body.getBoundingClientRect().top-cal.getBoundingClientRect().top+cal.scrollTop,y:0,hr:0,
+    ev:[...body.querySelectorAll('.ev')].map(el=>({el:el,t:parseFloat(el.style.top),h:parseFloat(el.style.height)})),now:body.querySelector('.now'),hrs:[...cal.querySelectorAll('.hrs span')]};
+  PZ.hr=(cal.scrollTop+y-PZ.hh)/PX;
+}
+function pinchTo(k,y){
+  if(!PZ)return;PX=Math.min(2.5,Math.max(.55,k*PZ.px/PZ.base))*PZ.base;const r=PX/PZ.px;
+  document.documentElement.style.setProperty('--px',PX+'px');
+  PZ.ev.forEach(o=>{o.el.style.top=(o.t-1)*r+1+'px';o.el.style.height=Math.max(38,(o.h+2)*r-2)+'px'});
+  PZ.hrs.forEach((el,i)=>{el.style.top=(i+1)*PX+'px'});
+  if(PZ.now)PZ.now.style.top=(NOWM-H0*60)/60*PX+'px';
+  cal.scrollTop=PZ.hr*PX-y+PZ.hh;
+}
+function pinchEnd(){
+  if(!PZ)return;ZOOM=PX/PZ.base;if(Math.abs(ZOOM-1)<.06)ZOOM=1;PZ=null;store.set('qp-zoom',Math.round(ZOOM*100)/100);renderCal();gcount('zoom');
+}
+{const two=e=>{const a=e.touches[0],b=e.touches[1];return {d:Math.max(30,Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)),y:(a.clientY+b.clientY)/2-cal.getBoundingClientRect().top}};let d0=0;
+cal.addEventListener('touchstart',e=>{if(e.touches.length===2){if(e.cancelable)e.preventDefault();const p=two(e);d0=p.d;pinchStart(p.y)}else if(PZ)pinchEnd()},{passive:false});
+cal.addEventListener('touchmove',e=>{if(PZ&&e.touches.length===2){if(e.cancelable)e.preventDefault();const p=two(e);pinchTo(p.d/d0,p.y)}},{passive:false});
+['touchend','touchcancel'].forEach(t=>cal.addEventListener(t,()=>pinchEnd(),{passive:true}));
+cal.addEventListener('gesturestart',e=>e.preventDefault());
+let wk0=1,wkt=0;cal.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();const y=e.clientY-cal.getBoundingClientRect().top;if(!PZ){wk0=1;pinchStart(y)}wk0*=Math.exp(-Math.max(-40,Math.min(40,e.deltaY))/120);pinchTo(wk0,y);clearTimeout(wkt);wkt=setTimeout(pinchEnd,180)},{passive:false})}
 /* A sideways two-finger scroll on a trackpad also changes the day. */
 let wx=0,wt=0;cal.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)<=Math.abs(e.deltaY))return;const t=Date.now();if(t-wt>400)wx=0;wx+=e.deltaX;if(Math.abs(wx)>60&&t-wt>400){wt=t;goDay(idx()+(wx>0?1:-1));wx=0}},{passive:true});
 cal.addEventListener('scroll',()=>{if(cal.scrollLeft)cal.scrollLeft=0},{passive:true});
@@ -1252,11 +1298,15 @@ $('#mlist').addEventListener('click',e=>{
 
 /* Give: fundraisers for local projects (causes.json). The app only links to the project's own donation page and never handles money.
    Tyler approves each one. An entry hides itself after its end date, and when nobody has checked its page for 45 days. With no entry the tab stays hidden. */
-let CAUSES=[];
+let CAUSES=[],GT='';
 const site=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return ''}},okUrl=u=>/^https:\/\/[^\s"<>]+$/.test(String(u||''))?String(u):'';
 function renderGive(){
   $('nav.tabs a[data-v=give]').hidden=!CAUSES.length;$('#cform').hidden=!HFORM;
-  $('#clist').innerHTML=CAUSES.map((c,i)=>`<li><h3>${esc(c.name)}</h3><p class="ct">${esc(townFull(c.town))}</p><p>${esc(trd(c.about))}</p><p class="cr">${tr('The money goes to {n}',{n:esc(c.receiver)})}</p>
+  /* One button per town, this place's own towns first. The projects follow the same order. */
+  const ts=[...new Set(CAUSES.map(c=>c.town))].filter(Boolean);if(!ts.includes(GT))GT='';
+  $('#cchips').hidden=ts.length<2;
+  $('#cchips').innerHTML=`<button class="chip all" data-t="" aria-pressed="${!GT}">All</button>`+ts.map(t=>`<button class="chip all" data-t="${esc(t)}" aria-pressed="${GT===t}">${esc(t.replace(/ La Laguna$/,''))}</button>`).join('');
+  $('#clist').innerHTML=CAUSES.map((c,i)=>GT&&c.town!==GT?'':`<li><h3>${esc(c.name)}</h3><p class="ct">${esc(townFull(c.town))}</p><p>${esc(trd(c.about))}</p><p class="cr">${tr('The money goes to {n}',{n:esc(c.receiver)})}</p>
     <a class="go" data-c="${i}" href="${esc(c.url)}" target="_blank" rel="noopener">${tr('Donate on {s}',{s:esc(site(c.url))})}</a>
     <div class="hl">${c.page?`<a href="${esc(c.page)}" target="_blank" rel="noopener">About the project</a>`:''}<a href="https://wa.me/?text=${encodeURIComponent(tr('{n}, a local project you can support',{n:c.name})+'\n'+c.url)}" target="_blank" rel="noopener">Share on WhatsApp</a></div>
     <p class="ck">${tr('Page checked {d}',{d:fmtD(new Date(+c.checked.slice(0,4),+c.checked.slice(5,7)-1,+c.checked.slice(8,10)))})}</p></li>`).join('');
@@ -1265,7 +1315,9 @@ const loadGive=()=>fetch('causes.json',{cache:'no-store'}).then(r=>r.ok?r.json()
   const day=/^\d{4}-\d{2}-\d{2}$/,today=ymd(T0),old=ymd(addD(T0,-45));
   CAUSES=(Array.isArray(a)?a:[]).filter(c=>c&&typeof c==='object'&&c.name&&c.receiver&&okUrl(c.url)&&day.test(c.checked)&&c.checked>=old&&!(day.test(c.until)&&c.until<today)).slice(0,40)
     .map(c=>({name:String(c.name).slice(0,80),town:String(c.town||'').slice(0,40),about:String(c.about||'').slice(0,300),receiver:String(c.receiver).slice(0,80),url:okUrl(c.url),page:okUrl(c.page),checked:c.checked}));
+  const rank=t=>TOWNS.includes(t)?TOWNS.indexOf(t):99;CAUSES.sort((a,b)=>rank(a.town)-rank(b.town)||a.town.localeCompare(b.town)||a.name.localeCompare(b.name));
   renderGive()}).catch(()=>{});
+$('#cchips').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(b){GT=b.dataset.t;renderGive()}});
 $('#clist').addEventListener('click',e=>{const a=e.target.closest('a[data-c]');if(a)gcount('tap-donate',CAUSES[+a.dataset.c].name)});
 $('#cform').addEventListener('submit',e=>{
   e.preventDefault();const f=e.target,n=$('#c-name').value.trim(),l=$('#c-link').value.trim(),err=$('#cerr'),b=f.querySelector('button');
