@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03.1130.primary-series-ashtanga-yoga.eagle-s-nest-a@quepas
+ aatitlan.com
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T173000Z
+DTEND:20270103T190000Z
+SUMMARY:Primary Series Ashtanga Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Vito Ayerdi. Main Platform. US$29. Book on their page
+ . Guests staying there join free.\nPrice: US$29\nHost: Eagle's Nest At
+ itlán\nhttps://eaglesnestatitlan.com/en/classes?day=2027-01-03&session
+ =144027340\nhttps://quepasaatitlan.com/e/2027-01-03.1130.primary-serie
+ s-ashtanga-yoga.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03.1545.sauna.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T214500Z
+DTEND:20270103T234500Z
+SUMMARY:Sauna
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:Sauna. US$20. Book on their page. Guests staying there joi
+ n free.\nPrice: US$20\nHost: Eagle's Nest Atitlán\nhttps://eaglesnesta
+ titlan.com/en/classes?day=2027-01-03&session=147692139\nhttps://quepas
+ aatitlan.com/e/2027-01-03.1545.sauna.eagle-s-nest-a/\nFrom Qué Pasa\, 
+ quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

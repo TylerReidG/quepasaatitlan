@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03.0945.athletic-yoga.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T154500Z
+DTEND:20270103T164500Z
+SUMMARY:Athletic Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Katy Lyn. Main Platform. US$29. Book on their page. G
+ uests staying there join free.\nPrice: US$29\nHost: Eagle's Nest Atitl
+ án\nhttps://eaglesnestatitlan.com/en/classes?day=2027-01-03&session=14
+ 1959341\nhttps://quepasaatitlan.com/e/2027-01-03.0945.athletic-yoga.ea
+ gle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
