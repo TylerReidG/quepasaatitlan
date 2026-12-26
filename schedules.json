@@ -348,6 +348,26 @@
    "days": [
     "sun"
    ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=149547404",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Victoria França",
+   "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Vinyasa Yoga Class",
+   "type": "yoga",
+   "date": "2026-12-27",
+   "days": [
+    "sun"
+   ],
    "start": "09:15",
    "end": "10:15",
    "price_q": "",
@@ -498,6 +518,26 @@
    "description": "With Vito Ayerdi. Main Platform. US$35. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 35
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Vinyasa Yoga Class",
+   "type": "yoga",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=149547237",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Clara Martinez",
+   "description": "With Clara Martinez. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -938,6 +978,26 @@
    "description": "With Mahana Cordonnier. Main Platform. US$35. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 35
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Vinyasa Yoga Class",
+   "type": "yoga",
+   "date": "2026-12-30",
+   "days": [
+    "wed"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-30&session=149547405",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Victoria França",
+   "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
   },
   {
    "host": "Eagle's Nest Atitlán",
