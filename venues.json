@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "venues": [
   {
    "name": "Eagle's Nest Atitlán",
@@ -24,12 +24,12 @@
    "instagram": "https://www.instagram.com/kawoqforest/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Kawoq%20Forest%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJAy6np120joURVVJe0aBi7EQ",
    "maps_verified": true,
-   "schedule": "https://kawoqforest.com",
-   "capture": "Their web page",
+   "schedule": "https://kawoqforest.com/yoga-classes",
+   "capture": "Daily schedule as text on its yoga classes page",
    "status": "In the app, read automatically",
    "contact": "+502 3301 1835",
    "note": "Three daily classes.",
-   "checked": "2026-12-20"
+   "checked": "2026-12-26"
   },
   {
    "name": "Sarnai Rooftop Yoga",

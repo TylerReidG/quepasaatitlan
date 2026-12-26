@@ -130,6 +130,10 @@
     "Above Starry Mountain",
     "Starry Mountain / Aerial Atitlan"
    ]
+  },
+  "Maltiox Arts and Healing Center": {
+   "about": "Arts and healing centre in Tzununá. Slow vinyasa yoga on Saturdays at 8:30 am, Q100. Its Instagram announces ecstatic dances and other events.",
+   "schedule": "https://www.instagram.com/maltiox_arts_healing_center/"
   }
  },
  "classes": [
@@ -2965,10 +2969,7 @@
    "contact": "+502 4101 6627",
    "blurb": "With Livvy",
    "description": "With Livvy. From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat",
-   "cancelled": [
-    "2026-12-25"
-   ]
+   "source": "Instagram @atitlanecoretreat"
   },
   {
    "host": "Atitlan Eco Retreat",
@@ -3853,6 +3854,24 @@
    "blurb": "Poetry, live music and comedy",
    "description": "Hosted by Walking Francis. Slam poetry, live music and stand-up comedy.",
    "source": "Instagram @trececielos.atitlan"
+  },
+  {
+   "host": "Maltiox Arts and Healing Center",
+   "place": "Maltiox Arts and Healing Center",
+   "town": "Tzununá",
+   "title": "Slow Vinyasa with Lau",
+   "type": "yoga",
+   "days": [
+    "sat"
+   ],
+   "start": "08:30",
+   "end": "10:00",
+   "price_q": 100,
+   "link": "https://www.instagram.com/maltiox_arts_healing_center/",
+   "contact": "",
+   "blurb": "With Lau",
+   "description": "With Lau. From their weekly schedule on Instagram.",
+   "source": "Instagram @maltiox_arts_healing_center"
   }
  ]
 }

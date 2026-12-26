@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26.0830.slow-vinyasa-with-lau.maltiox-arts-a@quepasaatitla
+ n.com
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T143000Z
+DTEND:20261226T160000Z
+SUMMARY:Slow Vinyasa with Lau
+LOCATION:Maltiox Arts and Healing Center\, Tzununá\, Sololá\, Guatemal
+ a
+DESCRIPTION:With Lau. From their weekly schedule on Instagram.\nPrice:
+  Q100\nHost: Maltiox Arts and Healing Center\nhttps://www.instagram.co
+ m/maltiox_arts_healing_center/\nhttps://quepasaatitlan.com/e/2026-12-2
+ 6.0830.slow-vinyasa-with-lau.maltiox-arts-a/\nFrom Qué Pasa\, quepasaa
+ titlan.com
+END:VEVENT
+END:VCALENDAR
