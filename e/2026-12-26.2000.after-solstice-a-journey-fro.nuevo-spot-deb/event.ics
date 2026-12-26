@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26.2000.after-solstice-a-journey-fro.nuevo-spot-deb@quepas
+ aatitlan.com
+DTSTAMP:20261226T000000Z
+DTSTART:20261227T020000Z
+DTEND:20261227T030000Z
+SUMMARY:After Solstice: A Journey from Darkness into the Light
+LOCATION:Nuevo Spot - Debajo de Eloa\, San Marcos La Laguna\, Sololá\,
+  Guatemala
+DESCRIPTION:Progressive psytrance night with DJ Borizfonck and DJ IMS 
+ Health\, with Octli stage design. Cover plus a drink is GTQ 50.\nPrice
+ : Q50\nhttps://quepasaatitlan.com/e/2026-12-26.2000.after-solstice-a-j
+ ourney-fro.nuevo-spot-deb/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
