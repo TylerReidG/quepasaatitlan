@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10.1400.handstand-workshop.hostal-del-lag@quepasaatitlan.c
+ om
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T200000Z
+DTEND:20270110T210000Z
+SUMMARY:Handstand Workshop
+LOCATION:Hostal Del Lago\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Louis. On Del Lago's lakefront yoga platform. Cash on
+ ly.\nPrice: Q150\nHost: Hostal Del Lago\nhttps://www.instagram.com/del
+ lagoatitlan/p/Dgn8JX6t1mY/\nhttps://quepasaatitlan.com/e/2027-01-10.14
+ 00.handstand-workshop.hostal-del-lag/\nFrom Qué Pasa\, quepasaatitlan.
+ com
+END:VEVENT
+END:VCALENDAR
