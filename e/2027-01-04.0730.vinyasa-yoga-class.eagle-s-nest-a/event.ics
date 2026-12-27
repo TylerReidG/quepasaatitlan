@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-04.0730.vinyasa-yoga-class.eagle-s-nest-a@quepasaatitlan.c
+ om
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T133000Z
+DTEND:20270104T143000Z
+SUMMARY:Vinyasa Yoga Class
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Clara Martinez. Secret Garden - Upper. US$20. Book on
+  their page. Guests staying there join free.\nPrice: US$20\nHost: Eagl
+ e's Nest Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2027-01
+ -04&session=147069407\nhttps://quepasaatitlan.com/e/2027-01-04.0730.vi
+ nyasa-yoga-class.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

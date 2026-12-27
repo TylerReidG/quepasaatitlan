@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-04.1515.yin-yoga.eagle-s-nest-a@quepasaatitlan.com
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T211500Z
+DTEND:20270104T224500Z
+SUMMARY:Yin Yoga
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Hannah Cunha. Secret Garden - Upper. US$25. Book on t
+ heir page. Guests staying there join free.\nPrice: US$25\nHost: Eagle'
+ s Nest Atitlán\nhttps://eaglesnestatitlan.com/en/classes?day=2027-01-0
+ 4&session=147070585\nhttps://quepasaatitlan.com/e/2027-01-04.1515.yin-
+ yoga.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
