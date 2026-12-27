@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "venues": [
   {
    "name": "Eagle's Nest Atitlán",
@@ -14,7 +14,7 @@
    "status": "In the app, read automatically",
    "contact": "+1 737 383 1831",
    "note": "Every class and evening event for the next 8 days.",
-   "checked": "2026-12-20"
+   "checked": "2026-12-27"
   },
   {
    "name": "Kawoq Forest",
@@ -44,7 +44,7 @@
    "status": "In the app, read automatically",
    "contact": "+502 3634 9385",
    "note": "Daily 9 am class, afternoon classes and workshops.",
-   "checked": "2026-12-20"
+   "checked": "2026-12-27"
   },
   {
    "name": "KEFI Collective (Gathering Garden, Unicorn Reborn)",
@@ -59,7 +59,7 @@
    "status": "In the app, read automatically",
    "contact": "+502 4571 9999",
    "note": "A new picture each week.",
-   "checked": "2026-12-20"
+   "checked": "2026-12-27"
   },
   {
    "name": "Hostal Del Lago",
@@ -221,9 +221,9 @@
    "maps_verified": false,
    "schedule": "",
    "capture": "WhatsApp group posts",
-   "status": "In the app from WhatsApp posts only",
+   "status": "Missing: schedule is not online",
    "contact": "+502 3719 5722",
-   "note": "Checked 22 Dec 2026: hotel listings that carry its own phone number give its address as San Pedro La Laguna. That is outside this calendar's area.",
+   "note": "Checked 22 Dec 2026: hotel listings that carry its own phone number give its address as San Pedro La Laguna. That is outside this calendar's area. Its New Year's Eve party was taken off the calendar on 27 Dec 2026.",
    "checked": "2026-12-20"
   },
   {
@@ -885,6 +885,51 @@
    "contact": "",
    "note": "From the Instagram scan, which found it on Google Maps. Looked on 23 Dec 2026: its site states an open jam every Wednesday from 3 pm to 6 pm, now in the app. It also hosts rooftop concerts, with no dates posted.",
    "checked": "2026-12-23"
+  },
+  {
+   "name": "SELVA",
+   "town": "San Marcos",
+   "kind": "Music nights, parties",
+   "website": "",
+   "instagram": "https://www.instagram.com/selvaatitlan/",
+   "maps": "https://www.google.com/maps/search/?api=1&query=SELVA%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "https://www.instagram.com/selvaatitlan/",
+   "capture": "Instagram: posts, stories",
+   "status": "In the app from Instagram",
+   "contact": "",
+   "note": "From the Instagram scan on 26 Dec 2026. A collective that runs music nights, not a hall of its own: its Subselva nights are held at OMOM. Looked on 27 Dec 2026: no website found by search.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "OMOM",
+   "town": "San Marcos",
+   "kind": "Events, music nights",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=OMOM%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
+   "capture": "No schedule posted online; SELVA announces its nights here on Instagram",
+   "status": "In the app from Instagram",
+   "contact": "",
+   "note": "Looked on 27 Dec 2026: no own page found by search. SELVA holds its Subselva music nights here.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "San Marcos Spanish School",
+   "town": "San Marcos",
+   "kind": "Language school",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=San%20Marcos%20Spanish%20School%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
+   "capture": "",
+   "status": "Not checked yet",
+   "contact": "",
+   "note": "Found by search on 2026-12-27. A study-abroad listing places it in San Marcos La Laguna: one-to-one Spanish classes in the morning or afternoon, in packages of 15, 20 or 25 hours. A travel guide names its site as sanmarcosspanishschool.com; that page could not be opened in this run.",
+   "checked": ""
   }
  ]
 }
