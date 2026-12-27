@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.1200.rebirth-nye-mini-festival.gathering-gard@quepasaat
+ itlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T180000Z
+DTEND:20270101T030000Z
+SUMMARY:Rebirth NYE Mini Festival
+LOCATION:Gathering Garden\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:NYE mini festival from 12:00 to 21:00: workshops 12:00-16:
+ 00\, sacred fire circle 16:00-17:00\, then DJ party and performances. 
+ Earlybird full-day pass Q150 until Dec 28\; presale Q300.\nPrice: Q300
+ \nHost: Free Life Festivals\, Global Dreams & Shivalien\nhttps://quepa
+ saatitlan.com/e/2026-12-31.1200.rebirth-nye-mini-festival.gathering-ga
+ rd/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-27.0830.satyananda-yoga-class.maltiox-arts-a@quepasaatitla
+ n.com
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T143000Z
+DTEND:20261227T160000Z
+SUMMARY:Satyananda Yoga Class
+LOCATION:Maltiox Arts and Healing Center\, Tzununá\, Sololá\, Guatemal
+ a
+DESCRIPTION:Slow\, meditative Satyananda yoga with mindful movement\, 
+ conscious breathing and awareness\, closing with a guided meditation. 
+ All levels welcome.\nPrice: Q100\nHost: Eli Setterwall\nhttps://quepas
+ aatitlan.com/e/2026-12-27.0830.satyananda-yoga-class.maltiox-arts-a/\n
+ From Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
