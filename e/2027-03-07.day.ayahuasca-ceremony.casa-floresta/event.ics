@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-07.day.ayahuasca-ceremony.casa-floresta@quepasaatitlan.com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Ayahuasca Ceremony
+LOCATION:Casa Floresta\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Ayahuasca ceremony on March 7 at Casa Floresta\, listed on
+  the Casa Kula calendar.\nHost: Casa Kula\nhttps://www.instagram.com/c
+ asa_kula/p/DhbylDoDoo_/\nhttps://quepasaatitlan.com/e/2027-03-07.day.a
+ yahuasca-ceremony.casa-floresta/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

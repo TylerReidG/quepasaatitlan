@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-13.day.ayahuasca-ceremony.casa-kula@quepasaatitlan.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Ayahuasca Ceremony
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Ayahuasca ceremony on May 13 at Casa Kula.\nHost: Casa Kul
+ a\nhttps://www.instagram.com/casa_kula/p/DhbylDoDoo_/\nhttps://quepasa
+ atitlan.com/e/2027-05-13.day.ayahuasca-ceremony.casa-kula/\nFrom Qué P
+ asa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

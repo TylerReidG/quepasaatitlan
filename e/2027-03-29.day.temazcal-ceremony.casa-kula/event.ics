@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-29.day.temazcal-ceremony.casa-kula@quepasaatitlan.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Temazcal Ceremony
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Temazcal ceremony on March 29\, listed on the Casa Kula ev
+ ent and retreat calendar.\nHost: Casa Kula\nhttps://www.instagram.com/
+ casa_kula/p/DhbylDoDoo_/\nhttps://quepasaatitlan.com/e/2027-03-29.day.
+ temazcal-ceremony.casa-kula/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

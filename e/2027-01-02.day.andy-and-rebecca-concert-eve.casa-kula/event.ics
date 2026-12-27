@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02.day.andy-and-rebecca-concert-eve.casa-kula@quepasaatitl
+ an.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Andy and Rebecca Concert Evening
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Concert evening with Andy and Rebecca at Casa Kula\, liste
+ d on the event and retreat calendar. Start time not posted.\nHost: Cas
+ a Kula\nhttps://www.instagram.com/casa_kula/p/DhbylDoDoo_/\nhttps://qu
+ epasaatitlan.com/e/2027-01-02.day.andy-and-rebecca-concert-eve.casa-ku
+ la/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

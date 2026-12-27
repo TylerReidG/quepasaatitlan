@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-21.day.heart-medicine-journey.casa-kula@quepasaatitlan.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Heart Medicine Journey
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Heart Medicine Journey with VJ and Steph\, February 21-28\
+ , at Casa Kula.\nHost: VJ & Steph\nhttps://www.instagram.com/casa_kula
+ /p/DhbylDoDoo_/\nhttps://quepasaatitlan.com/e/2027-02-21.day.heart-med
+ icine-journey.casa-kula/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

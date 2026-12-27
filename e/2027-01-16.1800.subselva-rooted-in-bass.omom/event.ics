@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16.1800.subselva-rooted-in-bass.omom@quepasaatitlan.com
+DTSTAMP:20270116T000000Z
+DTSTART:20270117T000000Z
+DTEND:20270117T040000Z
+SUMMARY:Subselva: Rooted in Bass
+LOCATION:OMOM\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Subselva chapter 02 with Mixwell\, Där and Osiah at OMOM\,
+  San Marcos La Laguna\, 18:00-22:00. Q50 before 19:00\, Q100 after.\nP
+ rice: Q50\nHost: SELVA\nhttps://www.instagram.com/selvaatitlan/p/DhJRD
+ tnoFQO/\nhttps://quepasaatitlan.com/e/2027-01-16.1800.subselva-rooted-
+ in-bass.omom/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

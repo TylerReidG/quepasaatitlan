@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-30.day.washuma-ceremony.casa-kula@quepasaatitlan.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Washuma Ceremony
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Washuma ceremony on March 30\, listed on the Casa Kula eve
+ nt and retreat calendar.\nHost: Casa Kula\nhttps://www.instagram.com/c
+ asa_kula/p/DhbylDoDoo_/\nhttps://quepasaatitlan.com/e/2027-03-30.day.w
+ ashuma-ceremony.casa-kula/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

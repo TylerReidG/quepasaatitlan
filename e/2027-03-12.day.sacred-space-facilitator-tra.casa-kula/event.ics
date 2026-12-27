@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-12.day.sacred-space-facilitator-tra.casa-kula@quepasaatitl
+ an.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Sacred Space Facilitator Training
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Sacred Space facilitator training with Ananda\, Coby and J
+ iya Julia\, March 12-17\, at Casa Kula.\nHost: Ananda\, Coby & Jiya Ju
+ lia\nhttps://www.instagram.com/casa_kula/p/DhbylDoDoo_/\nhttps://quepa
+ saatitlan.com/e/2027-03-12.day.sacred-space-facilitator-tra.casa-kula/
+ \nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

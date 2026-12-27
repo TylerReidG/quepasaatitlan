@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-11.day.dieta-plant-study.casa-kula@quepasaatitlan.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Dieta Plant Study
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Dieta plant study with Ananda\, Coby and Emma\, May 11-19\
+ , at Casa Kula.\nHost: Ananda\, Coby & Emma\nhttps://www.instagram.com
+ /casa_kula/p/DhbylDoDoo_/\nhttps://quepasaatitlan.com/e/2027-05-11.day
+ .dieta-plant-study.casa-kula/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

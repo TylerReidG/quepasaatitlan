@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-28.day.casa-kula-garden-party.casa-kula@quepasaatitlan.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Casa Kula Garden Party
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Casa Kula garden party with cacao\, concert and song circl
+ e. Start time and price not posted.\nHost: Casa Kula\nhttps://www.inst
+ agram.com/casa_kula/p/DhbylDoDoo_/\nhttps://quepasaatitlan.com/e/2027-
+ 04-28.day.casa-kula-garden-party.casa-kula/\nFrom Qué Pasa\, quepasaat
+ itlan.com
+END:VEVENT
+END:VCALENDAR

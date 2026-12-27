@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-31.day.ayahuasca-ceremony.casa-kula@quepasaatitlan.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Ayahuasca Ceremony
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Ayahuasca ceremony on March 31 at Casa Kula.\nHost: Casa K
+ ula\nhttps://www.instagram.com/casa_kula/p/DhbylDoDoo_/\nhttps://quepa
+ saatitlan.com/e/2027-03-31.day.ayahuasca-ceremony.casa-kula/\nFrom Qué
+  Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

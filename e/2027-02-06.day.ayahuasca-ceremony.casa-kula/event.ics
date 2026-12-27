@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-06.day.ayahuasca-ceremony.casa-kula@quepasaatitlan.com
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Ayahuasca Ceremony
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Ayahuasca ceremony on February 6 at Casa Kula.\nHost: Casa
+  Kula\nhttps://www.instagram.com/casa_kula/p/DhbylDoDoo_/\nhttps://que
+ pasaatitlan.com/e/2027-02-06.day.ayahuasca-ceremony.casa-kula/\nFrom Q
+ ué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
