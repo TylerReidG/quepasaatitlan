@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.1400.sky-awakening-aerial-dance-p.gathering-gard@quepas
+ aatitlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T200000Z
+DTEND:20261231T213000Z
+SUMMARY:Sky Awakening: Aerial\, Dance & Pole
+LOCATION:Gathering Garden\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Kaleesa and Karla. At the Gathering Garden\, inside U
+ nicorn Reborn. Message KEFI on WhatsApp to reserve.\nPrice: Q200\nHost
+ : KEFI Collective\nhttps://www.unicornreborn.com/kefi\nhttps://quepasa
+ atitlan.com/e/2026-12-31.1400.sky-awakening-aerial-dance-p.gathering-g
+ ard/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

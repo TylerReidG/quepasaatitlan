@@ -1154,8 +1154,8 @@
    "price_q": "",
    "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-31&session=147145692",
    "contact": "+1 737 383 1831",
-   "blurb": "With Be Kassel",
-   "description": "With Be Kassel. Secret Garden - Upper. US$25. Book on their page. Guests staying there join free.",
+   "blurb": "With Lau Figueiredo",
+   "description": "With Lau Figueiredo. Secret Garden - Upper. US$25. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 25
   },
@@ -1183,7 +1183,7 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
-   "title": "Align and Flow",
+   "title": "Vinyasa Yoga Class",
    "type": "yoga",
    "date": "2026-12-31",
    "days": [
@@ -1194,10 +1194,10 @@
    "price_q": "",
    "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-31&session=147146554",
    "contact": "+1 737 383 1831",
-   "blurb": "With Be Kassel",
-   "description": "With Be Kassel. Main Platform. US$23. Book on their page. Guests staying there join free.",
+   "blurb": "With Lau Figueiredo",
+   "description": "With Lau Figueiredo. Main Platform. US$27. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
-   "price_usd": 23
+   "price_usd": 27
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -2070,14 +2070,14 @@
    "blurb": "Slow, gentle yin with Giovanni",
    "description": "With Giovanni. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
    "place": "Gathering Garden",
    "town": "San Marcos",
-   "title": "Fit Circuit & Calisthenics",
+   "title": "Fit Circuit: Full Body Workout",
    "type": "other",
    "days": [
     "mon"
@@ -2087,11 +2087,11 @@
    "price_q": 130,
    "link": "https://www.unicornreborn.com/kefi",
    "contact": "+502 4571 9999",
-   "blurb": "Circuit training with Jonathan",
+   "blurb": "Full body circuit with Jonathan",
    "description": "With Jonathan. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2110,8 +2110,8 @@
    "blurb": "Dance in the air with Kaleesa",
    "description": "With Kaleesa. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2130,8 +2130,8 @@
    "blurb": "Aerial acrobatics with Kaleesa",
    "description": "With Kaleesa. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2150,8 +2150,8 @@
    "blurb": "Classic Sivananda class with Romano",
    "description": "With Romano. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2170,8 +2170,8 @@
    "blurb": "Jiu-jitsu class, then open mat",
    "description": "With Tom and Jonathan. 75 minutes of class, then 30 minutes of open mat. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2190,8 +2190,8 @@
    "blurb": "Guided ice bath",
    "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2210,8 +2210,8 @@
    "blurb": "Two hours of sauna",
    "description": "With Unicorn Experiences. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2230,8 +2230,8 @@
    "blurb": "Restful yin with Giovanni",
    "description": "With Giovanni. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2250,8 +2250,8 @@
    "blurb": "Partner acro with Jonathan and Karla",
    "description": "With Jonathan and Karla. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2270,8 +2270,8 @@
    "blurb": "Open jam for acro and circus play",
    "description": "With KEFI and Atitlán Circus. Q20 to Q50. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2290,8 +2290,48 @@
    "blurb": "Muay Thai class, then open mat",
    "description": "With Timo. 75 minutes of class, then 30 minutes of open mat. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Sun Awakening: Calisthenics Workshop",
+   "type": "other",
+   "days": [
+    "thu"
+   ],
+   "start": "12:00",
+   "end": "13:30",
+   "price_q": 200,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Calisthenics workshop with Jonathan",
+   "description": "With Jonathan. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Sky Awakening: Aerial, Dance & Pole",
+   "type": "dance",
+   "days": [
+    "thu"
+   ],
+   "start": "14:00",
+   "end": "15:30",
+   "price_q": 200,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Aerial, dance and pole with Kaleesa and Karla",
+   "description": "With Kaleesa and Karla. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2310,8 +2350,8 @@
    "blurb": "Stretch and strength with Romano",
    "description": "With Romano. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2330,28 +2370,8 @@
    "blurb": "Four-hour group outing",
    "description": "With Unicorn Experiences and iTravel. Ask KEFI where the group meets. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Handbalancing",
-   "type": "other",
-   "days": [
-    "fri"
-   ],
-   "start": "10:00",
-   "end": "11:30",
-   "price_q": 130,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Handstand practice with Hannah",
-   "description": "With Hannah. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2370,8 +2390,8 @@
    "blurb": "Jiu-jitsu basics, then open mat",
    "description": "With Tom and Jonathan. 75 minutes of class, then 30 minutes of open mat. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2390,8 +2410,8 @@
    "blurb": "Guided ice bath",
    "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2410,8 +2430,8 @@
    "blurb": "Breathwork with Roberto",
    "description": "With Roberto. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "KEFI Collective",
@@ -2430,8 +2450,8 @@
    "blurb": "Guided ice bath",
    "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-27"
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
   },
   {
    "host": "Sarnai",
