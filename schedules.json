@@ -141,228 +141,6 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
-   "title": "Morning Meditation + Vinyasa Yoga",
-   "type": "yoga",
-   "date": "2026-12-27",
-   "days": [
-    "sun"
-   ],
-   "start": "07:00",
-   "end": "09:00",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=144570724",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Clara Martinez",
-   "description": "With Clara Martinez. Main Platform. US$35. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 35
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Slow Flow Vinyasa Yoga (1 hr)",
-   "type": "yoga",
-   "date": "2026-12-27",
-   "days": [
-    "sun"
-   ],
-   "start": "07:30",
-   "end": "08:30",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=147271276",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Victoria França",
-   "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20,
-   "status": "cancelled"
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Vinyasa Yoga Class",
-   "type": "yoga",
-   "date": "2026-12-27",
-   "days": [
-    "sun"
-   ],
-   "start": "07:30",
-   "end": "08:30",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=149547404",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Victoria França",
-   "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Vinyasa Yoga Class",
-   "type": "yoga",
-   "date": "2026-12-27",
-   "days": [
-    "sun"
-   ],
-   "start": "09:15",
-   "end": "10:15",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=147271354",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Victoria França",
-   "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Athletic Yoga",
-   "type": "yoga",
-   "date": "2026-12-27",
-   "days": [
-    "sun"
-   ],
-   "start": "09:45",
-   "end": "10:45",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=141598252",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Katy Lyn",
-   "description": "With Katy Lyn. Main Platform. US$29. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 29
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Hatha Yoga",
-   "type": "yoga",
-   "date": "2026-12-27",
-   "days": [
-    "sun"
-   ],
-   "start": "11:00",
-   "end": "12:30",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=147146391",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Clara Martinez",
-   "description": "With Clara Martinez. Secret Garden - Upper. US$25. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 25
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Primary Series Ashtanga Yoga",
-   "type": "yoga",
-   "date": "2026-12-27",
-   "days": [
-    "sun"
-   ],
-   "start": "11:30",
-   "end": "13:00",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=143653291",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Vito Ayerdi",
-   "description": "With Vito Ayerdi. Main Platform. US$29. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 29,
-   "status": "cancelled"
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Vinyasa Yoga Class",
-   "type": "yoga",
-   "date": "2026-12-27",
-   "days": [
-    "sun"
-   ],
-   "start": "11:30",
-   "end": "13:00",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=149556733",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Katy Lyn",
-   "description": "With Katy Lyn. Main Platform. US$29. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 29
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Yin Yoga",
-   "type": "yoga",
-   "date": "2026-12-27",
-   "days": [
-    "sun"
-   ],
-   "start": "15:30",
-   "end": "17:00",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=139876954",
-   "contact": "+1 737 383 1831",
-   "blurb": "With Mahana Cordonnier",
-   "description": "With Mahana Cordonnier. Main Platform. US$29. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 29
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Sauna",
-   "type": "healing",
-   "date": "2026-12-27",
-   "days": [
-    "sun"
-   ],
-   "start": "15:45",
-   "end": "17:45",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=147692135",
-   "contact": "+1 737 383 1831",
-   "blurb": "Sauna session",
-   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
-   "title": "Sauna",
-   "type": "healing",
-   "date": "2026-12-27",
-   "days": [
-    "sun"
-   ],
-   "start": "18:00",
-   "end": "20:00",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-27&session=144319946",
-   "contact": "+1 737 383 1831",
-   "blurb": "Sauna session",
-   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
    "title": "Morning Meditation and Ashtanga Yoga",
    "type": "yoga",
    "date": "2026-12-28",
@@ -543,26 +321,6 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
-   "title": "Sauna",
-   "type": "healing",
-   "date": "2026-12-28",
-   "days": [
-    "mon"
-   ],
-   "start": "15:45",
-   "end": "17:45",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=147692180",
-   "contact": "+1 737 383 1831",
-   "blurb": "Sauna session",
-   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
    "title": "Grounded & Centered Yoga Flow",
    "type": "yoga",
    "date": "2026-12-28",
@@ -578,6 +336,26 @@
    "description": "With Lau Figueiredo. Main Platform. US$29. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 29
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "date": "2026-12-28",
+   "days": [
+    "mon"
+   ],
+   "start": "15:45",
+   "end": "17:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-28&session=147692180",
+   "contact": "+1 737 383 1831",
+   "blurb": "Sauna session",
+   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -1023,26 +801,6 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
-   "title": "Sauna",
-   "type": "healing",
-   "date": "2026-12-30",
-   "days": [
-    "wed"
-   ],
-   "start": "15:45",
-   "end": "17:45",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-30&session=147691916",
-   "contact": "+1 737 383 1831",
-   "blurb": "Sauna session",
-   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
    "title": "Frequency & Flow- Live Music Yoga Class",
    "type": "yoga",
    "date": "2026-12-30",
@@ -1058,6 +816,26 @@
    "description": "With Be Kassel & Jorge Guzman. Main Platform. US$34. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 34
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "date": "2026-12-30",
+   "days": [
+    "wed"
+   ],
+   "start": "15:45",
+   "end": "17:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-30&session=147691916",
+   "contact": "+1 737 383 1831",
+   "blurb": "Sauna session",
+   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -1904,26 +1682,6 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
-   "title": "Sauna",
-   "type": "healing",
-   "date": "2027-01-04",
-   "days": [
-    "mon"
-   ],
-   "start": "15:45",
-   "end": "17:45",
-   "price_q": "",
-   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-04&session=147692177",
-   "contact": "+1 737 383 1831",
-   "blurb": "Sauna session",
-   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
-   "source": "eaglesnestatitlan.com",
-   "price_usd": 20
-  },
-  {
-   "host": "Eagle's Nest Atitlán",
-   "place": "Eagle's Nest Atitlán",
-   "town": "San Marcos",
    "title": "Grounded & Centered Yoga Flow",
    "type": "yoga",
    "date": "2027-01-04",
@@ -1939,6 +1697,26 @@
    "description": "With Lau Figueiredo. Main Platform. US$29. Book on their page. Guests staying there join free.",
    "source": "eaglesnestatitlan.com",
    "price_usd": 29
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "date": "2027-01-04",
+   "days": [
+    "mon"
+   ],
+   "start": "15:45",
+   "end": "17:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-04&session=147692177",
+   "contact": "+1 737 383 1831",
+   "blurb": "Sauna session",
+   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
   },
   {
    "host": "Eagle's Nest Atitlán",
@@ -1975,6 +1753,267 @@
    "end": "20:00",
    "price_q": "",
    "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-04&session=144319959",
+   "contact": "+1 737 383 1831",
+   "blurb": "Sauna session",
+   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Morning Meditation + Somatic Yoga",
+   "type": "yoga",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "07:00",
+   "end": "09:00",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=145379905",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Hannah Cunha",
+   "description": "With Hannah Cunha. Main Platform. US$35. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 35
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Vinyasa Yoga Class",
+   "type": "yoga",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=147072084",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Katy Lyn",
+   "description": "With Katy Lyn. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Hatha-Vinyasa Yoga",
+   "type": "yoga",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "09:15",
+   "end": "10:15",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=147072394",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Lau Figueiredo",
+   "description": "With Lau Figueiredo. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Yin Yoga",
+   "type": "yoga",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "09:45",
+   "end": "10:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=142070357",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Hannah Cunha",
+   "description": "With Hannah Cunha. Main Platform. US$29. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 29
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Align and Flow",
+   "type": "yoga",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "11:00",
+   "end": "12:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=147067817",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Be Kassel",
+   "description": "With Be Kassel. Secret Garden - Upper. US$25. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 25
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Hatha-Vinyasa Yoga",
+   "type": "yoga",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "11:30",
+   "end": "13:00",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=146994468",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Clara Martinez",
+   "description": "With Clara Martinez. Main Platform. US$29. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 29
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Clase de Hatha en Español",
+   "type": "yoga",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "13:15",
+   "end": "14:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=144573240",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Satya Yoga",
+   "description": "With Satya Yoga. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Vinyasa Yoga Class",
+   "type": "yoga",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "13:45",
+   "end": "14:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=145410493",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Katy Lyn",
+   "description": "With Katy Lyn. Main Platform. US$29. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 29
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Hatha Yoga",
+   "type": "yoga",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "15:15",
+   "end": "16:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=147073731",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Satya Yoga",
+   "description": "With Satya Yoga. Secret Garden - Upper. US$23. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 23
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Aerial Silks",
+   "type": "other",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "15:45",
+   "end": "17:15",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=147017558",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Ale Sandoval",
+   "description": "With Ale Sandoval. Main Platform. US$45. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 45
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "15:45",
+   "end": "17:45",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=147692251",
+   "contact": "+1 737 383 1831",
+   "blurb": "Sauna session",
+   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "18:00",
+   "end": "21:00",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=144319967",
+   "contact": "+1 737 383 1831",
+   "blurb": "Sauna session",
+   "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20,
+   "status": "cancelled"
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
+   "title": "Sauna",
+   "type": "healing",
+   "date": "2027-01-05",
+   "days": [
+    "tue"
+   ],
+   "start": "18:00",
+   "end": "20:00",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2027-01-05&session=144319967",
    "contact": "+1 737 383 1831",
    "blurb": "Sauna session",
    "description": "Sauna. US$20. Book on their page. Guests staying there join free.",
@@ -2460,7 +2499,7 @@
    "link": "https://sarnai.co/yoga",
    "contact": "+502 3634 9385",
    "source": "sarnai.co",
-   "title": "Vinyasa Flow",
+   "title": "Holistic Hatha Yoga",
    "type": "yoga",
    "days": [
     "mon"
@@ -2468,8 +2507,8 @@
    "start": "09:00",
    "end": "10:30",
    "price_q": 100,
-   "blurb": "Rooftop class with Olivia",
-   "description": "With Olivia. Rooftop shala. Drop in, no reservation needed."
+   "blurb": "Rooftop class with Laura",
+   "description": "With Laura. Rooftop shala. Drop in, no reservation needed."
   },
   {
    "host": "Sarnai",
@@ -2478,7 +2517,7 @@
    "link": "https://sarnai.co/yoga",
    "contact": "+502 3634 9385",
    "source": "sarnai.co",
-   "title": "Holistic Hatha Yoga",
+   "title": "Yoga: Elemental Embodiment",
    "type": "yoga",
    "days": [
     "tue"
@@ -2486,8 +2525,8 @@
    "start": "09:00",
    "end": "10:30",
    "price_q": 100,
-   "blurb": "Rooftop class with Laura",
-   "description": "With Laura. Rooftop shala. Drop in, no reservation needed."
+   "blurb": "Rooftop class with Robin",
+   "description": "With Robin. Rooftop shala. Drop in, no reservation needed."
   },
   {
    "host": "Sarnai",
@@ -2504,26 +2543,8 @@
    "start": "09:00",
    "end": "10:30",
    "price_q": 100,
-   "blurb": "Rooftop class with Olivia",
-   "description": "With Olivia. Rooftop shala. Drop in, no reservation needed."
-  },
-  {
-   "host": "Sarnai",
-   "place": "Sarnai Rooftop Yoga Shala",
-   "town": "San Marcos",
-   "link": "https://sarnai.co/yoga",
-   "contact": "+502 3634 9385",
-   "source": "sarnai.co",
-   "title": "Slow Flow & Sound",
-   "type": "yoga",
-   "days": [
-    "thu"
-   ],
-   "start": "09:00",
-   "end": "10:30",
-   "price_q": 100,
-   "blurb": "Rooftop class with Kiki",
-   "description": "With Kiki. Rooftop shala. Drop in, no reservation needed."
+   "blurb": "Rooftop class with Ingrid",
+   "description": "With Ingrid. Rooftop shala. Drop in, no reservation needed."
   },
   {
    "host": "Sarnai",
@@ -2622,7 +2643,7 @@
    "link": "https://sarnai.co/yoga",
    "contact": "+502 3634 9385",
    "source": "sarnai.co",
-   "title": "Restorative Yin",
+   "title": "Flow to Yin Yoga",
    "type": "yoga",
    "days": [
     "thu"
@@ -2630,8 +2651,8 @@
    "start": "16:00",
    "end": "17:30",
    "price_q": 100,
-   "blurb": "Rooftop class with Olivia",
-   "description": "With Olivia. Rooftop shala. Drop in, no reservation needed."
+   "blurb": "Rooftop class with Lau",
+   "description": "With Lau. Rooftop shala. Drop in, no reservation needed."
   },
   {
    "host": "Sarnai",

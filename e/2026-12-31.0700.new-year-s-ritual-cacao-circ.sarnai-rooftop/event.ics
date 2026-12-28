@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.0700.new-year-s-ritual-cacao-circ.sarnai-rooftop@quepas
+ aatitlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T130000Z
+DTEND:20261231T150000Z
+SUMMARY:New Year's Ritual & Cacao Circle
+LOCATION:Sarnai Rooftop Yoga Shala\, San Marcos La Laguna\, Sololá\, G
+ uatemala
+DESCRIPTION:Morning ritual and cacao circle on the Sarnai rooftop\, on
+  this week's timetable in place of the Thursday morning class.\nPrice:
+  Q250\nHost: Sarnai\nhttps://sarnai.co/yoga\nhttps://quepasaatitlan.co
+ m/e/2026-12-31.0700.new-year-s-ritual-cacao-circ.sarnai-rooftop/\nFrom
+  Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
