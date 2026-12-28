@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-05.0830.hatha-class-with-olivia.maltiox-arts-a@quepasaatit
+ lan.com
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T143000Z
+DTEND:20270105T160000Z
+SUMMARY:Hatha Class with Olivia
+LOCATION:Maltiox Arts and Healing Center\, Tzununá\, Sololá\, Guatemal
+ a
+DESCRIPTION:With Olivia. Drop-in Q100\; 4 classes Q360\, 8 classes Q68
+ 0. Q125 with a morning drink.\nPrice: Q100\nHost: Maltiox Arts and Hea
+ ling Center\nhttps://www.instagram.com/maltiox_arts_healing_center/\nh
+ ttps://quepasaatitlan.com/e/2027-01-05.0830.hatha-class-with-olivia.ma
+ ltiox-arts-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

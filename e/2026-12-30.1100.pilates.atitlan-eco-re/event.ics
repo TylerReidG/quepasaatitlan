@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30.1100.pilates.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T170000Z
+DTEND:20261230T180000Z
+SUMMARY:Pilates
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:With Erin. From their weekly schedule on Instagram.\nPrice
+ : Q100\nHost: Atitlan Eco Retreat\nhttps://www.instagram.com/atitlanec
+ oretreat/\nhttps://quepasaatitlan.com/e/2026-12-30.1100.pilates.atitla
+ n-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "venues": [
   {
    "name": "Eagle's Nest Atitlán",
@@ -193,7 +193,7 @@
    "capture": "Instagram: highlight, stories; also WhatsApp group posts",
    "status": "In the app from Instagram",
    "contact": "",
-   "note": "Looked on 23 Dec 2026: its site has no classes or calendar page, only a retreat on 8 to 13 March 2027. The yoga master class comes from an older Instagram highlight and is not confirmed on the site.",
+   "note": "Looked on 23 Dec 2026: its site has no classes or calendar page, only a retreat on 8 to 13 March 2027. The yoga master class comes from an older Instagram highlight and is not confirmed on the site. The yoga master class was taken off on 28 Dec 2026: the Instagram scan no longer counts it as current.",
    "checked": "2026-12-23"
   },
   {
@@ -448,8 +448,8 @@
    "capture": "Their site and WhatsApp group posts",
    "status": "In the app from Instagram",
    "contact": "",
-   "note": "",
-   "checked": "2026-12-20"
+   "note": "Looked on 28 Dec 2026: its site lists no drop-in classes; only a week-long course with lodging in January. The Thursday mushroom workshop comes from a flyer in town.",
+   "checked": "2026-12-28"
   },
   {
    "name": "Atitlan Eco Retreat (Doron Yoga, Buddha Cafe)",
@@ -463,8 +463,8 @@
    "capture": "Instagram: Weekly Schedule highlight; also its website",
    "status": "In the app from Instagram",
    "contact": "+502 4101 6627",
-   "note": "Daily yoga. Same place as Doron Yoga & Zen Center. One event filed from Instagram so far.",
-   "checked": "2026-12-20"
+   "note": "Daily yoga. Same place as Doron Yoga & Zen Center. One event filed from Instagram so far. Looked on 28 Dec 2026: its site states yoga at 7:30 and a yoga or wellness session at 11:00, with no weekdays or prices, and a movie night with no day. The Instagram scan gives the full week.",
+   "checked": "2026-12-28"
   },
   {
    "name": "Love Probiotics",
@@ -523,8 +523,8 @@
    "capture": "WhatsApp group posts",
    "status": "In the app from WhatsApp posts only",
    "contact": "+502 5555 0720",
-   "note": "",
-   "checked": "2026-12-20"
+   "note": "Looked on 28 Dec 2026: its site posts no schedule; its event pages are from 2024.",
+   "checked": "2026-12-28"
   },
   {
    "name": "Casa Kula",
@@ -538,8 +538,8 @@
    "capture": "Instagram: weekly post, stories",
    "status": "In the app from Instagram",
    "contact": "",
-   "note": "",
-   "checked": "2026-12-20"
+   "note": "Looked on 28 Dec 2026: no website of its own found; a booking site lists only multi-day retreats.",
+   "checked": "2026-12-28"
   },
   {
    "name": "Lomas de Tzununá",
@@ -643,8 +643,8 @@
    "capture": "Events calendar on its website",
    "status": "In the app from WhatsApp posts only",
    "contact": "",
-   "note": "Held drop-in events in early December. Only retreats are listed ahead on 20 Dec.",
-   "checked": "2026-12-20"
+   "note": "Held drop-in events in early December. Only retreats are listed ahead on 20 Dec. Looked on 28 Dec 2026: its calendar lists the AcuDetox clinic only for 1, 8 and 15 December (Tuesdays 10:00 to 12:00) and holds only retreats from January to March 2027.",
+   "checked": "2026-12-28"
   },
   {
    "name": "Ix Balam",
@@ -673,8 +673,8 @@
    "capture": "Upcoming courses on its website",
    "status": "In the app from WhatsApp posts only",
    "contact": "",
-   "note": "",
-   "checked": "2026-12-20"
+   "note": "Looked on 28 Dec 2026: its events calendar is out of date (newest entry March 2025); no drop-in classes or single events found.",
+   "checked": "2026-12-28"
   },
   {
    "name": "Saasil Eco Retreat + Yoga",
@@ -902,19 +902,19 @@
    "checked": "2026-12-27"
   },
   {
-   "name": "OMOM",
+   "name": "OMOM (Omom Sound Canteen)",
    "town": "San Marcos",
    "kind": "Events, music nights",
    "website": "",
-   "instagram": "",
+   "instagram": "https://www.instagram.com/omom.sm/",
    "maps": "https://www.google.com/maps/search/?api=1&query=OMOM%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "",
-   "capture": "No schedule posted online; SELVA announces its nights here on Instagram",
+   "capture": "Instagram: posts; SELVA also announces its nights here",
    "status": "In the app from Instagram",
    "contact": "",
-   "note": "Looked on 27 Dec 2026: no own page found by search. SELVA holds its Subselva music nights here.",
-   "checked": "2026-12-27"
+   "note": "Looked on 27 Dec 2026: no own page found by search. SELVA holds its Subselva music nights here. The Instagram scan of 28 Dec 2026 names it Omom Sound Canteen. Looked again on 28 Dec 2026: nothing found by search.",
+   "checked": "2026-12-28"
   },
   {
    "name": "San Marcos Spanish School",
@@ -925,10 +925,70 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=San%20Marcos%20Spanish%20School%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "",
+   "capture": "No schedule posted online; one-to-one classes by arrangement",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "Found by search on 2026-12-27. A study-abroad listing places it in San Marcos La Laguna: one-to-one Spanish classes in the morning or afternoon, in packages of 15, 20 or 25 hours. A travel guide names its site as sanmarcosspanishschool.com; that page could not be opened in this run. Looked on 28 Dec 2026: its site still could not be opened. Two guides place it in San Marcos; one directory lists it under San Juan. Guides say classes run Monday to Saturday; no times found.",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Yoga Center of Atitlán",
+   "town": "San Marcos",
+   "kind": "Yoga",
+   "website": "",
+   "instagram": "https://www.instagram.com/yogacenterofatitlan/",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Yoga%20Center%20of%20Atitl%C3%A1n%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "https://www.instagram.com/yogacenterofatitlan/",
+   "capture": "Instagram: posts",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "From the Instagram scan on 28 Dec 2026. Looked on 28 Dec 2026: no website and no other page with this name found by search.",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Atitlán Beach Club",
+   "town": "Tzununá",
+   "kind": "Beach club, food, live music",
+   "website": "",
+   "instagram": "https://www.instagram.com/atitlanbeachclub/",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Atitl%C3%A1n%20Beach%20Club%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "https://www.instagram.com/atitlanbeachclub/",
+   "capture": "Instagram: posts",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "From the Instagram scan on 28 Dec 2026. A press article from April 2026 places it beside the main pier in Tzununá, with food, drinks and live music or DJs. Looked on 28 Dec 2026: no website and no dated events found.",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Burrito House",
+   "town": "San Marcos",
+   "kind": "Restaurant, open mic",
+   "website": "",
+   "instagram": "https://www.instagram.com/burrito_house_atitlan/",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Burrito%20House%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "https://www.instagram.com/burrito_house_atitlan/",
+   "capture": "WhatsApp group posts; Instagram: posts",
+   "status": "In the app from WhatsApp posts only",
+   "contact": "",
+   "note": "From the Instagram scan on 28 Dec 2026. A WhatsApp post announces an open mic on Mondays at 18:00 (written there as Borrito House). Looked on 28 Dec 2026: no website found; a restaurant guide lists it in San Marcos.",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Atitlan Organics",
+   "town": "Tzununá",
+   "kind": "Permaculture farm, courses",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Atitlan%20Organics%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
    "capture": "",
    "status": "Not checked yet",
    "contact": "",
-   "note": "Found by search on 2026-12-27. A study-abroad listing places it in San Marcos La Laguna: one-to-one Spanish classes in the morning or afternoon, in packages of 15, 20 or 25 hours. A travel guide names its site as sanmarcosspanishschool.com; that page could not be opened in this run.",
+   "note": "Found by search on 2026-12-28. A retreat listing places it in Tzununá: permaculture courses, yoga and herbal medicine workshops. Its own site could not be opened in this run. It may be the same place as Bambu Guest House; not confirmed.",
    "checked": ""
   }
  ]

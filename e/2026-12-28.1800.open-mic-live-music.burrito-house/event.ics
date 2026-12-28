@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28.1800.open-mic-live-music.burrito-house@quepasaatitlan.c
+ om
+DTSTAMP:20261228T000000Z
+DTSTART:20261229T000000Z
+DTEND:20261229T030000Z
+SUMMARY:Open Mic Live Music
+LOCATION:Burrito House\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Weekly open mic with live music. No cover: buy a drink. Mu
+ sicians and artists are welcome to play.\nHost: Burrito House\nhttps:/
+ /quepasaatitlan.com/e/2026-12-28.1800.open-mic-live-music.burrito-hous
+ e/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

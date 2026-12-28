@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28.0830.hatha-pranayama-with-lu.maltiox-arts-a@quepasaatit
+ lan.com
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T143000Z
+DTEND:20261228T160000Z
+SUMMARY:Hatha & Pranayama with Lu
+LOCATION:Maltiox Arts and Healing Center\, Tzununá\, Sololá\, Guatemal
+ a
+DESCRIPTION:With Lu. Drop-in Q100\; 4 classes Q360\, 8 classes Q680. Q
+ 125 with a morning drink.\nPrice: Q100\nHost: Maltiox Arts and Healing
+  Center\nhttps://www.instagram.com/maltiox_arts_healing_center/\nhttps
+ ://quepasaatitlan.com/e/2026-12-28.0830.hatha-pranayama-with-lu.maltio
+ x-arts-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03.0830.satyananda-yoga-with-eli.maltiox-arts-a@quepasaati
+ tlan.com
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T143000Z
+DTEND:20270103T160000Z
+SUMMARY:Satyananda Yoga with Eli
+LOCATION:Maltiox Arts and Healing Center\, Tzununá\, Sololá\, Guatemal
+ a
+DESCRIPTION:With Eli. Drop-in Q100\; 4 classes Q360\, 8 classes Q680. 
+ Q125 with a morning drink.\nPrice: Q100\nHost: Maltiox Arts and Healin
+ g Center\nhttps://www.instagram.com/maltiox_arts_healing_center/\nhttp
+ s://quepasaatitlan.com/e/2027-01-03.0830.satyananda-yoga-with-eli.malt
+ iox-arts-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

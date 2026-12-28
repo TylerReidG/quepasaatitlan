@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02.1530.ecstatic-dance.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T213000Z
+DTEND:20270103T000000Z
+SUMMARY:Ecstatic Dance
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Weekly ecstatic dance\, by donation. From their weekly sch
+ edule on Instagram.\nHost: Atitlan Eco Retreat\nhttps://www.instagram.
+ com/atitlanecoretreat/\nhttps://quepasaatitlan.com/e/2027-01-02.1530.e
+ cstatic-dance.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

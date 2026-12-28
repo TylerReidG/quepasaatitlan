@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.1630.acroyoga-jam.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T223000Z
+DTEND:20270101T000000Z
+SUMMARY:Acroyoga Jam
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Weekly acroyoga jam\, by donation. From their weekly sched
+ ule on Instagram.\nHost: Atitlan Eco Retreat\nhttps://www.instagram.co
+ m/atitlanecoretreat/\nhttps://quepasaatitlan.com/e/2026-12-31.1630.acr
+ oyoga-jam.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

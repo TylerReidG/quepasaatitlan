@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-05.1100.hatha-vinyasa.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T170000Z
+DTEND:20270105T180000Z
+SUMMARY:Hatha-Vinyasa
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:With Erin. From their weekly schedule on Instagram.\nPrice
+ : Q100\nHost: Atitlan Eco Retreat\nhttps://www.instagram.com/atitlanec
+ oretreat/\nhttps://quepasaatitlan.com/e/2027-01-05.1100.hatha-vinyasa.
+ atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
