@@ -16,9 +16,9 @@
    "note": "146 events from the sheet, 0 new, 0 new posters"
   },
   "web scan": {
-   "at": "2026-12-27T20:34:29Z",
-   "changed": 5,
-   "note": "KEFI classes now for 28 Dec-3 Jan (20 classes: 3 new, 2 gone); Eagle's Nest 92 classes for 27 Dec-4 Jan (2 changed on 31 Dec, 4 cancelled kept); 0 events changed; 1 practitioner added (Simon) with picture; 32 short descriptions; venue pages could not be opened this run (web fetch was not approved)"
+   "at": "2026-12-28T01:32:57Z",
+   "changed": 3,
+   "note": "0 events or classes added, changed or removed: Eagle's Nest 92 classes for 27 Dec-4 Jan unchanged (4 cancelled kept), KEFI week 28 Dec-3 Jan and Sarnai unchanged; 1 short description and 2 contacts written; venue pages could not be opened this run (web fetch was not approved); 1 broken link in venue"
   },
   "weekly improvement": {
    "at": "2026-12-24T03:48:59Z",
