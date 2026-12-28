@@ -63,19 +63,10 @@ with sync_playwright() as pw:
     p.goto(URL, wait_until='networkidle')
     p.wait_for_timeout(1200)
 
-    # 0. First visit: the interests screen
-    first = p.evaluate("!document.querySelector('#onb').hidden")
-    check('first visit asks what you are interested in', first)
-    if first:
-        p.locator('#onb .obc', has_text='Yoga').click(); p.locator('#onb .obc', has_text='Dance').click(); p.wait_for_timeout(150)
-        check('the button reads "Show my events" once something is picked', p.locator('#obgo').inner_text() == 'Show my events')
-        p.locator('#obgo').click(); p.wait_for_timeout(600)
-        pressed = p.evaluate("[...document.querySelectorAll('#chips .chip[aria-pressed=true]')].map(c=>c.textContent.trim())")
-        check('the calendar opens filtered to the picks', sorted(pressed) == ['Dance', 'Yoga'], pressed)
-        kinds = p.evaluate("[...new Set([...document.querySelectorAll('.day .body .ev')].map(e=>e.style.getPropertyValue('--c')))]")
-        check('only the picked kinds of event show', 0 < len(kinds) <= 2, kinds)
-        p.locator('#chips .chip.all').click(); p.wait_for_timeout(400)
-        check('the filter can be changed back to All', p.evaluate("document.querySelector('#chips .chip.all').getAttribute('aria-pressed')") == 'true')
+    # 0. A first visit lands straight on the full schedule: no question first, every event and class, in all towns
+    land = p.evaluate("({all:document.querySelector('#chips .chip.every').getAttribute('aria-pressed'),on:document.querySelectorAll('#chips .chip[aria-pressed=true]').length,town:(document.querySelector('#town')||{value:'all'}).value,cal:!document.querySelector('#cal').hidden,top:!!document.elementFromPoint(195,420).closest('#cal')})")
+    check('a first visit lands on the schedule with All on, in all towns', land == {'all': 'true', 'on': 1, 'town': 'all', 'cal': True, 'top': True}, land)
+    p.locator('#chips .chip.all').click(); p.wait_for_timeout(400)
 
     # 1. Opens on today
     s0 = state()
