@@ -274,6 +274,24 @@
   "price_usd": 30
  },
  {
+  "event_id": "2027-01-02-0900-bhakti-day",
+  "date": "2027-01-02",
+  "start": "09:00",
+  "end": "21:00",
+  "title": "Bhakti Day",
+  "type": "cultural",
+  "place": "Karuna Atitlán",
+  "town": "Tzununá",
+  "price_q": "",
+  "host": "Karuna Atitlán",
+  "link": "https://www.karunaatitlan.com/schedule",
+  "description": "Bhakti Day on Karuna's schedule: 12 hours from 9 am. The page gives no programme or price.",
+  "status": "new",
+  "source": "karunaatitlan.com",
+  "blurb": "Full day of bhakti at Karuna",
+  "contact": "https://www.karunaatitlan.com/schedule"
+ },
+ {
   "event_id": "2027-01-03-1200-sunday-community-kirtan",
   "date": "2027-01-03",
   "start": "12:00",
@@ -490,6 +508,24 @@
   "contact": "https://www.instagram.com/gaiadancetemple/"
  },
  {
+  "event_id": "2027-01-07-1500-secret-kirtan",
+  "date": "2027-01-07",
+  "start": "15:00",
+  "end": "17:00",
+  "title": "Secret Kirtan",
+  "type": "music",
+  "place": "Karuna Atitlán",
+  "town": "Tzununá",
+  "price_q": "",
+  "host": "Karuna Atitlán",
+  "link": "https://www.karunaatitlan.com/schedule",
+  "description": "Weekly Thursday kirtan on Karuna's schedule, two hours from 3 pm. The page gives no price.",
+  "status": "new",
+  "source": "karunaatitlan.com",
+  "blurb": "Afternoon of devotional singing",
+  "contact": "https://www.karunaatitlan.com/schedule"
+ },
+ {
   "event_id": "2027-01-08-1300-the-art-of-self-love",
   "date": "2027-01-08",
   "start": "13:00",
@@ -542,6 +578,24 @@
   "source": "Gaia Dance Temple on Instagram",
   "blurb": "Weekly ecstatic dance by the river",
   "contact": "https://www.instagram.com/gaiadancetemple/"
+ },
+ {
+  "event_id": "2027-01-10-1200-sunday-community-kirtan",
+  "date": "2027-01-10",
+  "start": "12:00",
+  "end": "15:00",
+  "title": "Sunday Community Kirtan",
+  "type": "music",
+  "place": "Karuna Atitlán",
+  "town": "Tzununá",
+  "price_q": "",
+  "host": "Karuna Atitlán",
+  "link": "https://www.karunaatitlan.com/offerings/community-kirtan",
+  "description": "Weekly gathering of devotional singing with cacao, overlooking the lake.",
+  "status": "new",
+  "source": "karunaatitlan.com",
+  "blurb": "Sing mantras together, with cacao",
+  "contact": "https://www.karunaatitlan.com/offerings/community-kirtan"
  },
  {
   "event_id": "2027-01-13-1430-sound-ceremony",
@@ -848,6 +902,24 @@
   "source": "atitlanvida.com",
   "blurb": "The town's patron-saint festival",
   "contact": ""
+ },
+ {
+  "event_id": "2027-04-23-1430-chanting-concert",
+  "date": "2027-04-23",
+  "start": "14:30",
+  "end": "17:00",
+  "title": "Chanting Concert",
+  "type": "music",
+  "place": "Casa Floresta",
+  "town": "San Marcos",
+  "price_q": "",
+  "host": "Casa Floresta",
+  "link": "https://www.casaflorestaretreats.com/weekly-offerings",
+  "description": "Charity chanting concert with Jaya and Hayley Saraswati. Recommended donation Q100, for the Water for Life project.",
+  "status": "new",
+  "source": "casaflorestaretreats.com",
+  "blurb": "Charity concert of devotional chanting",
+  "contact": "https://www.casaflorestaretreats.com/weekly-offerings"
  },
  {
   "event_id": "2027-07-20-embodied-writers-retreat",
