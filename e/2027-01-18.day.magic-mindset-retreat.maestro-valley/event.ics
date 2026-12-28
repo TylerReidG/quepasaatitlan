@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-18.day.magic-mindset-retreat.maestro-valley@quepasaatitlan
+ .com
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Magic Mindset Retreat
+LOCATION:Maestro Valley\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Five-day Magic Mindset retreat\, January 18-22\, 2027\, at
+  Maestro Valley. Sold out.\nHost: Bioculture Retreats\nhttps://www.ins
+ tagram.com/maysyoga/p/DhIpFRhmz07/\nhttps://quepasaatitlan.com/e/2027-
+ 01-18.day.magic-mindset-retreat.maestro-valley/\nFrom Qué Pasa\, quepa
+ saatitlan.com
+END:VEVENT
+END:VCALENDAR

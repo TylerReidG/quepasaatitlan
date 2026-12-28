@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-08.day.magic-mindset-retreat-round-.maestro-valley@quepasa
+ atitlan.com
+DTSTAMP:20271108T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Magic Mindset Retreat — Round 2
+LOCATION:Maestro Valley\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Second round of the Magic Mindset retreat\, November 8-12\
+ , 2027\, at Maestro Valley. Application required.\nHost: Bioculture Re
+ treats\nhttps://www.instagram.com/maysyoga/p/DhIpFRhmz07/\nhttps://que
+ pasaatitlan.com/e/2027-11-08.day.magic-mindset-retreat-round-.maestro-
+ valley/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

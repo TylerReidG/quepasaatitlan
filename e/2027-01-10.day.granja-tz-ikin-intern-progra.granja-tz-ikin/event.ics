@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10.day.granja-tz-ikin-intern-progra.granja-tz-ikin@quepasa
+ atitlan.com
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Granja Tz'ikin Intern Program
+LOCATION:Granja Tz'ikin\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Two-week or one-month farm internship starting January 10\
+ , 2027\, with weekday farm work\, a permaculture design course\, share
+ d dormitory and weekday meals.\nHost: Granja Tz'ikin / CreaSol Permacu
+ lture\nhttps://creasolpermaculture.com/apply-internship\nhttps://quepa
+ saatitlan.com/e/2027-01-10.day.granja-tz-ikin-intern-progra.granja-tz-
+ ikin/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

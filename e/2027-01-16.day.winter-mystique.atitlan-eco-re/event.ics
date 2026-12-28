@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16.day.winter-mystique.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Winter Mystique
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Six live gatherings with Laura Kalea\, January 16 to Febru
+ ary 20\, 2027: ritual\, breathwork\, embodied practices and reflection
+ \, online and in person.\nHost: Laura Kalea\nhttps://yourfuturespirit.
+ mytentary.com/p/gbiqXE\nhttps://quepasaatitlan.com/e/2027-01-16.day.wi
+ nter-mystique.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

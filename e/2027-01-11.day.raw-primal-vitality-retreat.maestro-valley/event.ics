@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-11.day.raw-primal-vitality-retreat.maestro-valley@quepasaa
+ titlan.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Raw Primal Vitality Retreat
+LOCATION:Maestro Valley\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Application-only retreat with Christian Van Camp\, January
+  11-15\, 2027\, at Maestro Valley.\nHost: Christian Van Camp\, Biocult
+ ure Retreats\nhttps://www.instagram.com/maysyoga/p/DhIpFRhmz07/\nhttps
+ ://quepasaatitlan.com/e/2027-01-11.day.raw-primal-vitality-retreat.mae
+ stro-valley/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

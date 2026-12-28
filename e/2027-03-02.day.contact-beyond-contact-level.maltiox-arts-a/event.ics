@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-02.day.contact-beyond-contact-level.maltiox-arts-a@quepasa
+ atitlan.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Contact Beyond Contact — Level 2 Facilitator Training
+LOCATION:Maltiox Arts and Healing Center\, Tzununá\, Sololá\, Guatemal
+ a
+DESCRIPTION:Level 2 somatic facilitator training\, March 2-7\, 2027: C
+ ontact Improvisation\, Authentic Movement\, bodywork\, Qigong and Yoga
+ .\nHost: Vangelis Legakis\, Unity Space\nhttps://www.instagram.com/con
+ tactbeyondcontact/reel/DfOcUNOyOOD/\nhttps://quepasaatitlan.com/e/2027
+ -03-02.day.contact-beyond-contact-level.maltiox-arts-a/\nFrom Qué Pasa
+ \, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
