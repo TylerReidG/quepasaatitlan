@@ -645,6 +645,26 @@
    "host": "Eagle's Nest Atitlán",
    "place": "Eagle's Nest Atitlán",
    "town": "San Marcos",
+   "title": "Vinyasa Yoga Class",
+   "type": "yoga",
+   "date": "2026-12-31",
+   "days": [
+    "thu"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": "",
+   "link": "https://eaglesnestatitlan.com/en/classes?day=2026-12-31&session=149710893",
+   "contact": "+1 737 383 1831",
+   "blurb": "With Victoria França",
+   "description": "With Victoria França. Secret Garden - Upper. US$20. Book on their page. Guests staying there join free.",
+   "source": "eaglesnestatitlan.com",
+   "price_usd": 20
+  },
+  {
+   "host": "Eagle's Nest Atitlán",
+   "place": "Eagle's Nest Atitlán",
+   "town": "San Marcos",
    "title": "1Hr Ashtanga Yoga",
    "type": "yoga",
    "date": "2026-12-31",
@@ -2350,6 +2370,66 @@
    "contact": "+502 4571 9999",
    "blurb": "Guided ice bath",
    "description": "With KEFI Collective. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Sivananda Yoga",
+   "type": "yoga",
+   "days": [
+    "tue"
+   ],
+   "start": "08:15",
+   "end": "09:45",
+   "price_q": 100,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Classic Sivananda class with Romano",
+   "description": "With Romano. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Acro Jam & Circus Flow",
+   "type": "other",
+   "days": [
+    "wed"
+   ],
+   "start": "11:30",
+   "end": "14:00",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Open jam for acro and circus play",
+   "description": "With KEFI and Atitlán Circus. Q20 to Q50. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "KEFI's weekly schedule",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "Gathering Garden",
+   "town": "San Marcos",
+   "title": "Adventure Day",
+   "type": "other",
+   "days": [
+    "fri"
+   ],
+   "start": "09:15",
+   "end": "13:15",
+   "price_q": 150,
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Four-hour group outing",
+   "description": "With Unicorn Experiences and iTravel. Ask KEFI where the group meets. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
    "valid_from": "2026-12-28",
    "valid_to": "2027-01-03"
