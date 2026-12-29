@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-13.1100.lino-printmaking-and-screen-.trece-cielos@quepasaa
+ titlan.com
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T170000Z
+DTEND:20270114T010000Z
+SUMMARY:Lino Printmaking and Screen Printing
+LOCATION:Trece Cielos\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:With Xibalba Art Studio. Come by during these hours.\nPric
+ e: Q100\nHost: Trece Cielos\nhttps://www.instagram.com/trececielos.ati
+ tlan/p/DhHR21gBVUw/\nhttps://quepasaatitlan.com/e/2027-01-13.1100.lino
+ -printmaking-and-screen-.trece-cielos/\nFrom Qué Pasa\, quepasaatitlan
+ .com
+END:VEVENT
+END:VCALENDAR
