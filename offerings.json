@@ -457,5 +457,53 @@
   "source": "WhatsApp events group",
   "price": "Q950 for 90 minutes",
   "photo": "posters/1TevRa0ZFAAi4PXITDnYtDPDmV4QhPw.jpg"
+ },
+ {
+  "name": "Lia Sheyen",
+  "type": "dance",
+  "town": "Tzununá",
+  "title": "Therapeutic art sessions",
+  "about": "Private 3-hour art sessions called Coming Home to Yourself; materials and optional cacao included. She also leads the weekly Be Moved conscious dance at Atitlán Eco Retreats.",
+  "contact": "+39 335 700 4568",
+  "link": "",
+  "posted": "2026-12-23",
+  "source": "WhatsApp events group",
+  "price": "Q750 for 3 hours"
+ },
+ {
+  "name": "Atitlán Immersion",
+  "type": "other",
+  "town": "",
+  "title": "Guided tours",
+  "about": "Guided tours around Lake Atitlán: Maya culture, waterfalls, coffee and cacao. Also events, group experiences and private experiences.",
+  "contact": "+502 4836 6554",
+  "link": "",
+  "posted": "2026-12-28",
+  "source": "WhatsApp events group",
+  "price": ""
+ },
+ {
+  "name": "Karla Herrera",
+  "type": "other",
+  "town": "San Marcos",
+  "title": "Hair styling",
+  "about": "European-trained hair stylist: colour, balayage, highlights and men's styles. Works in San Marcos La Laguna, Tzununá and Panajachel.",
+  "contact": "+502 5833 4804",
+  "link": "",
+  "posted": "2026-12-28",
+  "source": "WhatsApp events group",
+  "price": ""
+ },
+ {
+  "name": "Maybeanayamaka",
+  "type": "other",
+  "town": "",
+  "title": "Hair braiding",
+  "about": "Hair braiding (trenzas), done with patience as an art and a tradition.",
+  "contact": "33 3383 4343",
+  "link": "",
+  "posted": "2026-12-28",
+  "source": "WhatsApp events group",
+  "price": ""
  }
 ]

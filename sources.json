@@ -9,6 +9,16 @@
    "kind": "venue",
    "status": "rejected",
    "reason": "test entry"
+  },
+  {
+   "name": "Sage Kai",
+   "town": "San Marcos",
+   "url": "https://sparkly-toggle-275645.framer.app/",
+   "contact": "",
+   "added": "2026-12-28",
+   "kind": "practitioner",
+   "status": "rejected",
+   "reason": "kambo with claims to treat illness"
   }
  ]
 }
