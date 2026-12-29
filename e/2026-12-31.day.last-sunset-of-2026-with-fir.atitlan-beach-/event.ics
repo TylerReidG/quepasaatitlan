@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.day.last-sunset-of-2026-with-fir.atitlan-beach-@quepasa
+ atitlan.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Last Sunset of 2026 with Fire & Spritz
+LOCATION:Atitlán Beach Club\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Lakeside sunset firepit with an Aperol and wine drink spec
+ ial.\nHost: Atitlán Beach Club\nhttps://www.instagram.com/p/DhdkVjbHYu
+ u/\nhttps://quepasaatitlan.com/e/2026-12-31.day.last-sunset-of-2026-wi
+ th-fir.atitlan-beach-/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

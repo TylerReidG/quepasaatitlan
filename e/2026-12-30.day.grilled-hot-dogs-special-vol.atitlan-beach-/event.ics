@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30.day.grilled-hot-dogs-special-vol.atitlan-beach-@quepasa
+ atitlan.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Grilled Hot Dogs Special + Volleyball Tournament
+LOCATION:Atitlán Beach Club\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Grilled hot dogs special and friendly volleyball matches i
+ n front of the lake.\nHost: Atitlán Beach Club\nhttps://www.instagram.
+ com/p/DhdkVjbHYuu/\nhttps://quepasaatitlan.com/e/2026-12-30.day.grille
+ d-hot-dogs-special-vol.atitlan-beach-/\nFrom Qué Pasa\, quepasaatitlan
+ .com
+END:VEVENT
+END:VCALENDAR
