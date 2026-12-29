@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "venues": [
   {
    "name": "Eagle's Nest Atitlán",
@@ -204,12 +204,12 @@
    "instagram": "",
    "maps": "https://www.google.com/maps/search/?api=1&query=Sant%C3%A9%20Atitl%C3%A1n%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
-   "schedule": "",
-   "capture": "WhatsApp group posts",
-   "status": "In the app from WhatsApp posts only",
+   "schedule": "https://luma.com/sante",
+   "capture": "Event calendar on Luma; the place is in San Pablo La Laguna",
+   "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Checked 22 Dec 2026: its own event pages give the address KM 171, San Pablo La Laguna, on the road between San Pablo and San Marcos. To decide whether it belongs here.",
-   "checked": "2026-12-20"
+   "note": "Checked 22 and 29 Dec 2026: its own event pages give the address KM 171, San Pablo La Laguna, on the road between San Pablo and San Marcos. That is outside this calendar, so its events are left out. To decide whether it belongs here.",
+   "checked": "2026-12-29"
   },
   {
    "name": "Wachalal Atitlán",
@@ -223,8 +223,8 @@
    "capture": "WhatsApp group posts",
    "status": "Missing: schedule is not online",
    "contact": "+502 3719 5722",
-   "note": "Checked 22 Dec 2026: hotel listings that carry its own phone number give its address as San Pedro La Laguna. That is outside this calendar's area. Its New Year's Eve party was taken off the calendar on 27 Dec 2026.",
-   "checked": "2026-12-20"
+   "note": "Checked 22 and 29 Dec 2026: hotel listings that carry its own phone number give its address as San Pedro La Laguna. That is outside this calendar's area. Its New Year's Eve party was taken off the calendar on 27 Dec 2026.",
+   "checked": "2026-12-29"
   },
   {
    "name": "El Dragón / Amo Atitlán",
@@ -295,11 +295,11 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Eco%20Hotel%20La%20Paz%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "",
-   "capture": "No schedule posted online; other sites only say it has daily yoga",
+   "capture": "No schedule posted online; classes come from posters in town and WhatsApp posts",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 21 Dec 2026: no own website and no timetable found.",
-   "checked": "2026-12-21"
+   "note": "Looked on 21 and 29 Dec 2026: no own website and no timetable found online. The classes in the app come from posters in town and WhatsApp posts.",
+   "checked": "2026-12-29"
   },
   {
    "name": "Hostel Fé San Marcos",
@@ -313,8 +313,8 @@
    "capture": "No schedule posted online",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 21 Dec 2026: no own website; a Facebook page exists but shows no timetable to read.",
-   "checked": "2026-12-21"
+   "note": "Looked on 21 and 29 Dec 2026: no own website that could be opened; a Facebook page exists but shows no timetable to read.",
+   "checked": "2026-12-29"
   },
   {
    "name": "Roots of Mayan People Center",
@@ -328,8 +328,8 @@
    "capture": "No schedule posted online",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 21 Dec 2026: nothing found online under this name.",
-   "checked": "2026-12-21"
+   "note": "Looked on 21 and 29 Dec 2026: nothing found online under this name.",
+   "checked": "2026-12-29"
   },
   {
    "name": "Satya's Reiki, Intuitive Massage & Yoga",
@@ -343,8 +343,8 @@
    "capture": "No schedule posted online",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 21 Dec 2026: nothing found online for this practitioner.",
-   "checked": "2026-12-21"
+   "note": "Looked on 21 and 29 Dec 2026: nothing found online for this practitioner.",
+   "checked": "2026-12-29"
   },
   {
    "name": "Kaivalya",
@@ -418,8 +418,8 @@
    "capture": "Their pages and ticket page, read 3 times a day",
    "status": "In the app from Instagram",
    "contact": "",
-   "note": "Their Instagram bio states the weekly schedule.",
-   "checked": "2026-12-20"
+   "note": "Their Instagram bio states the weekly schedule. Looked on 29 Dec 2026: its site is a placeholder; the ticket page for the Sunday ecstatic dance says doors open at 3:30 pm and it costs Q100 at the door.",
+   "checked": "2026-12-29"
   },
   {
    "name": "Karuna Atitlán",
@@ -430,11 +430,11 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Karuna%20Atitl%C3%A1n%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJc23l8PW1joUR8g_y3s4HOiE",
    "maps_verified": true,
    "schedule": "https://www.karunaatitlan.com/offerings",
-   "capture": "Their web page",
+   "capture": "Their web page: offerings and a booking calendar",
    "status": "In the app, read automatically",
    "contact": "",
    "note": "",
-   "checked": "2026-12-20"
+   "checked": "2026-12-29"
   },
   {
    "name": "Fungi Academy",
@@ -479,7 +479,7 @@
    "status": "In the app from Instagram",
    "contact": "+502 3737 5645",
    "note": "Its Instagram announces a Friday Pizza Night every week with no start time, so it is not listed as a class. Dated pizza nights and markets come from its posts.",
-   "checked": "2026-12-20"
+   "checked": "2026-12-29"
   },
   {
    "name": "Maltiox Arts and Healing Center",
@@ -493,14 +493,14 @@
    "capture": "Instagram: bio, weekly post, stories; also WhatsApp group posts",
    "status": "In the app from Instagram",
    "contact": "+502 3209 4386",
-   "note": "",
-   "checked": "2026-12-20"
+   "note": "Looked on 29 Dec 2026: no own website found. The site maltiox.community belongs to another business and lists no classes.",
+   "checked": "2026-12-29"
   },
   {
    "name": "Trece Cielos",
    "town": "Tzununá",
    "kind": "Cafe, events",
-   "website": "",
+   "website": "https://linktr.ee/Trece.cielos",
    "instagram": "https://www.instagram.com/trececielos.atitlan/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Trece%20Cielos%20Cafeteria%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJSUxSK9q1joURQgmw6zIYjIw",
    "maps_verified": true,
@@ -509,7 +509,7 @@
    "status": "In the app from Instagram",
    "contact": "",
    "note": "Language lessons in Kaqchikel and Tz'utujil on Wednesdays from 2 pm to 4 pm (Q100 an hour, booked on Tuesdays) and an open mic on Thursdays at 5 pm were added on 25 Dec 2026 from the Instagram scan.",
-   "checked": "2026-12-20"
+   "checked": "2026-12-29"
   },
   {
    "name": "El Picnic",
@@ -980,15 +980,60 @@
    "name": "Atitlan Organics",
    "town": "Tzununá",
    "kind": "Permaculture farm, courses",
-   "website": "",
+   "website": "https://atitlanorganics.com/",
    "instagram": "",
    "maps": "https://www.google.com/maps/search/?api=1&query=Atitlan%20Organics%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "",
-   "capture": "",
+   "capture": "No schedule posted online; its site only points to Bambu Guest House and two other projects",
+   "status": "Missing: schedule is not online",
+   "contact": "",
+   "note": "Found by search on 2026-12-28. Looked on 29 Dec 2026: its own site loads and says the farm has grown into three projects, one of them Bambu Guest House in Tzununá. It lists no tours, courses or dates. An old Bambu page places the farm just up the road from the guest house, so they are two places.",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Venga Atitlán",
+   "town": "San Marcos",
+   "kind": "Bouldering gym, paddle tours, sauna",
+   "website": "https://www.vengaatitlan.com/",
+   "instagram": "https://www.instagram.com/venga_atitlan/",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Venga%20Atitl%C3%A1n%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "https://www.vengaatitlan.com/adventures",
+   "capture": "Text on its website",
    "status": "Not checked yet",
    "contact": "",
-   "note": "Found by search on 2026-12-28. A retreat listing places it in Tzununá: permaculture courses, yoga and herbal medicine workshops. Its own site could not be opened in this run. It may be the same place as Bambu Guest House; not confirmed.",
+   "note": "Found by search on 2026-12-29. Its own site places it in San Marcos La Laguna. Its bouldering gym is open to the public on Monday, Wednesday and Friday mornings; paddle tours are on request.",
+   "checked": ""
+  },
+  {
+   "name": "San Marcos Holistic Cottage",
+   "town": "San Marcos",
+   "kind": "Therapies, Reiki and massage courses",
+   "website": "https://www.sanmholisticcottage.com/",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=San%20Marcos%20Holistic%20Cottage%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "",
+   "capture": "No timetable; courses are arranged at the cottage or by message",
+   "status": "Not checked yet",
+   "contact": "",
+   "note": "Found by search on 2026-12-29. Its own site places it in San Marcos La Laguna. It teaches Reiki, massage and reflexology courses to visitors, with no fixed days.",
+   "checked": ""
+  },
+  {
+   "name": "Lush Atitlán",
+   "town": "San Marcos",
+   "kind": "Hotel, garden music sessions",
+   "website": "https://www.lushatitlan.com/events",
+   "instagram": "https://www.instagram.com/lushatitlan/",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Lush%20Atitl%C3%A1n%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "https://www.lushatitlan.com/events",
+   "capture": "Text on its website, with no dates",
+   "status": "Not checked yet",
+   "contact": "",
+   "note": "Found by search on 2026-12-29. Its own site places it in San Marcos La Laguna. It hosts Lush Garden Sessions in the dry season, November to April, from the afternoon to 10 pm; the page gives no dates and does not say if visitors who do not stay there can come.",
    "checked": ""
   }
  ]

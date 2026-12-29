@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-29.1200.colorpulse-embodiment-creati.eco-hotel-la-p@quepas
+ aatitlan.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261229T180000Z
+DTEND:20261229T200000Z
+SUMMARY:ColorPulse: Embodiment & Creative Flow
+LOCATION:Eco Hotel La Paz\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:With Lia. Conscious movement and intuitive art\, in Englis
+ h and Spanish. Sliding scale Q130-200. Art materials are provided. Pla
+ ces are limited.\nHost: Eco Hotel La Paz\nhttps://mailchi.mp/e2fbe8e3b
+ ee1/colorpulse\nhttps://quepasaatitlan.com/e/2026-12-29.1200.colorpuls
+ e-embodiment-creati.eco-hotel-la-p/\nFrom Qué Pasa\, quepasaatitlan.co
+ m
+END:VEVENT
+END:VCALENDAR

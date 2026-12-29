@@ -2138,26 +2138,6 @@
    "host": "KEFI Collective",
    "place": "Gathering Garden",
    "town": "San Marcos",
-   "title": "Sivananda Yoga",
-   "type": "yoga",
-   "days": [
-    "tue"
-   ],
-   "start": "08:15",
-   "end": "09:45",
-   "price_q": 100,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Classic Sivananda class with Romano",
-   "description": "With Romano. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-28",
-   "valid_to": "2027-01-03"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
    "title": "Jiu-Jitsu + Open Mat",
    "type": "other",
    "days": [
@@ -2258,26 +2238,6 @@
    "host": "KEFI Collective",
    "place": "Gathering Garden",
    "town": "San Marcos",
-   "title": "Acro Jam & Circus Flow",
-   "type": "other",
-   "days": [
-    "wed"
-   ],
-   "start": "11:30",
-   "end": "14:00",
-   "price_q": "",
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Open jam for acro and circus play",
-   "description": "With KEFI and Atitlán Circus. Q20 to Q50. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-28",
-   "valid_to": "2027-01-03"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
    "title": "Muay Thai: Self Defense + Open Mat",
    "type": "other",
    "days": [
@@ -2298,46 +2258,6 @@
    "host": "KEFI Collective",
    "place": "Gathering Garden",
    "town": "San Marcos",
-   "title": "Sun Awakening: Calisthenics Workshop",
-   "type": "other",
-   "days": [
-    "thu"
-   ],
-   "start": "12:00",
-   "end": "13:30",
-   "price_q": 200,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Calisthenics workshop with Jonathan",
-   "description": "With Jonathan. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-28",
-   "valid_to": "2027-01-03"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Sky Awakening: Aerial, Dance & Pole",
-   "type": "dance",
-   "days": [
-    "thu"
-   ],
-   "start": "14:00",
-   "end": "15:30",
-   "price_q": 200,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Aerial, dance and pole with Kaleesa and Karla",
-   "description": "With Kaleesa and Karla. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-28",
-   "valid_to": "2027-01-03"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
    "title": "Stretch & Strength Yoga",
    "type": "yoga",
    "days": [
@@ -2350,26 +2270,6 @@
    "contact": "+502 4571 9999",
    "blurb": "Stretch and strength with Romano",
    "description": "With Romano. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
-   "source": "KEFI's weekly schedule",
-   "valid_from": "2026-12-28",
-   "valid_to": "2027-01-03"
-  },
-  {
-   "host": "KEFI Collective",
-   "place": "Gathering Garden",
-   "town": "San Marcos",
-   "title": "Adventure Day",
-   "type": "other",
-   "days": [
-    "fri"
-   ],
-   "start": "09:15",
-   "end": "13:15",
-   "price_q": 150,
-   "link": "https://www.unicornreborn.com/kefi",
-   "contact": "+502 4571 9999",
-   "blurb": "Four-hour group outing",
-   "description": "With Unicorn Experiences and iTravel. Ask KEFI where the group meets. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
    "source": "KEFI's weekly schedule",
    "valid_from": "2026-12-28",
    "valid_to": "2027-01-03"
@@ -4281,6 +4181,44 @@
    "description": "Weekly open mic with live music. No cover: buy a drink. Musicians and artists are welcome to play.",
    "source": "WhatsApp events group",
    "seen": "2026-12-28"
+  },
+  {
+   "host": "Eco Hotel La Paz",
+   "place": "Eco Hotel La Paz",
+   "town": "San Marcos",
+   "title": "Community Kirtan",
+   "type": "music",
+   "days": [
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "",
+   "price_q": "",
+   "link": "",
+   "contact": "",
+   "blurb": "Weekly community chanting",
+   "description": "Weekly community kirtan, Fridays at 4 pm. From a poster in town.",
+   "source": "a poster in town",
+   "seen": "2026-12-28"
+  },
+  {
+   "host": "Eco Hotel La Paz",
+   "place": "Eco Hotel La Paz",
+   "town": "San Marcos",
+   "title": "ColorPulse: Embodiment & Creative Flow",
+   "type": "workshop",
+   "days": [
+    "tue"
+   ],
+   "start": "12:00",
+   "end": "14:00",
+   "price_q": "",
+   "link": "https://mailchi.mp/e2fbe8e3bee1/colorpulse",
+   "contact": "+39 335 700 4568",
+   "blurb": "With Lia",
+   "description": "With Lia. Conscious movement and intuitive art, in English and Spanish. Sliding scale Q130-200. Art materials are provided. Places are limited.",
+   "source": "WhatsApp events group",
+   "seen": "2026-12-29"
   }
  ]
 }
