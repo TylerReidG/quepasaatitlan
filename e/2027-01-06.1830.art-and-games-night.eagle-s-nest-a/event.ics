@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-06.1830.art-and-games-night.eagle-s-nest-a@quepasaatitlan.
+ com
+DTSTAMP:20270106T000000Z
+DTSTART:20270107T003000Z
+DTEND:20270107T013000Z
+SUMMARY:Art and Games Night
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:Weekly evening in the cafe and lounge. Free entry.\nPrice:
+  Free\nHost: Eagle's Nest Atitlán\nhttps://eaglesnestatitlan.com/en/cl
+ asses?day=2027-01-06&session=128965223\nhttps://quepasaatitlan.com/e/2
+ 027-01-06.1830.art-and-games-night.eagle-s-nest-a/\nFrom Qué Pasa\, qu
+ epasaatitlan.com
+END:VEVENT
+END:VCALENDAR
