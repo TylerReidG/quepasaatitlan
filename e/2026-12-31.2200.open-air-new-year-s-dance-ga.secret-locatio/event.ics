@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.2200.open-air-new-year-s-dance-ga.secret-locatio@quepas
+ aatitlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270101T040000Z
+DTEND:20270101T050000Z
+SUMMARY:Open Air New Year's Dance Gathering
+LOCATION:Secret location\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Open-air dance gathering from 22:00 on Dec 31 until 10:00 
+ on Jan 1. Live curated DJ sets\, bonfire\, VIP area\, private terrace\
+ , food and drinks. Invite only\, Q30 with a drink. Secret location.\nP
+ rice: Q30\nHost: Burrito House\nhttps://www.instagram.com/burrito_hous
+ e_atitlan/\nhttps://quepasaatitlan.com/e/2026-12-31.2200.open-air-new-
+ year-s-dance-ga.secret-locatio/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
