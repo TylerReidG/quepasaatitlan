@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.1730.new-year-party.amo-atitlan@quepasaatitlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T233000Z
+DTEND:20270101T003000Z
+SUMMARY:New Year Party
+LOCATION:Amo Atitlán\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:New Year Party at Amo Atitlán on Dec 31. La Pimienta plays
+  5:30-10:00 PM\, then Spicy Jam Pot from 10:00 PM to 12:30 AM.\nHost: 
+ Amo Atitlán\nhttps://www.instagram.com/amoatitlan/\nhttps://quepasaati
+ tlan.com/e/2026-12-31.1730.new-year-party.amo-atitlan/\nFrom Qué Pasa\
+ , quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
