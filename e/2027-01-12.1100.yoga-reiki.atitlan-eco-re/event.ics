@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-12.1100.yoga-reiki.atitlan-eco-re@quepasaatitlan.com
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T170000Z
+DTEND:20270112T183000Z
+SUMMARY:Yoga & Reiki
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:With Livvy. From their weekly schedule on Instagram.\nPric
+ e: Q120\nHost: Atitlan Eco Retreat\nhttps://www.instagram.com/stories/
+ highlights/18091915403523814/\nhttps://quepasaatitlan.com/e/2027-01-12
+ .1100.yoga-reiki.atitlan-eco-re/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "venues": [
   {
    "name": "Eagle's Nest Atitlán",
@@ -70,7 +70,7 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Del%20Lago%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJ65f3yV20joUROVqXpOzqUOc",
    "maps_verified": true,
    "schedule": "https://www.instagram.com/dellagoatitlan/",
-   "capture": "Instagram: pinned post, weekly post",
+   "capture": "Instagram: weekly pinned post",
    "status": "In the app from Instagram",
    "contact": "",
    "note": "Also listed as Del Lago Atitlan and Hostel Del Lago. 18 classes from their weekly posts. Pranayama with Romano on Fridays at 12:00 noon was added on 25 Dec 2026 from the Instagram scan. Its own site shows no timetable; it says classes start from Q70.",
@@ -358,8 +358,8 @@
    "capture": "No schedule posted online",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 21 Dec 2026: older listings place Kaivalya Yoga School at Mahadevi Ashram in Tzununá; no current page found.",
-   "checked": "2026-12-21"
+   "note": "Looked on 30 Dec 2026: older listings place Kaivalya Yoga School at Mahadevi Ashram in Tzununá; the newest reviews are from 2018 and no current page was found.",
+   "checked": "2026-12-30"
   },
   {
    "name": "Blind Lemon's",
@@ -373,8 +373,8 @@
    "capture": "No schedule posted online",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 21 Dec 2026: its old website now shows unrelated content; its Instagram shows no timetable.",
-   "checked": "2026-12-21"
+   "note": "Looked on 30 Dec 2026: its old website now shows unrelated content, and no current page states its music nights. An old travel listing mentions a weekly blues night with no time.",
+   "checked": "2026-12-30"
   },
   {
    "name": "Keith's Cacao",
@@ -388,8 +388,8 @@
    "capture": "Events list on its website; most are online, one week a year is in San Marcos",
    "status": "In the app, read automatically",
    "contact": "",
-   "note": "Homecoming week, 1 to 7 March 2027, is in the app. No weekly ceremony is posted.",
-   "checked": "2026-12-21"
+   "note": "Homecoming week, 1 to 7 March 2027, is in the app; its events page still showed it on 30 Dec 2026. No weekly ceremony is posted.",
+   "checked": "2026-12-30"
   },
   {
    "name": "LavaLove Cacao",
@@ -403,8 +403,8 @@
    "capture": "Text on its website: Friday cacao ceremony, Monday fire ceremony, Wayeb dates on their own pages",
    "status": "In the app, read automatically",
    "contact": "",
-   "note": "Friday and Monday ceremonies and Wayeb 2027 are in the app.",
-   "checked": "2026-12-21"
+   "note": "Friday and Monday ceremonies and Wayeb 2027 are in the app. On 30 Dec 2026 its site could not be opened, so the ceremonies were not confirmed again.",
+   "checked": "2026-12-30"
   },
   {
    "name": "Gaia Dance Temple",
@@ -475,7 +475,7 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Love%20Probiotics%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJg94nB8i1joURAO7BGAFCcT8",
    "maps_verified": true,
    "schedule": "",
-   "capture": "Instagram: stories, weekly post; also WhatsApp group posts",
+   "capture": "Instagram: posts; also WhatsApp group posts",
    "status": "In the app from Instagram",
    "contact": "+502 3737 5645",
    "note": "Its Instagram announces a Friday Pizza Night every week with no start time, so it is not listed as a class. Dated pizza nights and markets come from its posts.",
@@ -490,7 +490,7 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Maltiox%20Arts%20and%20Healing%20Center%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJzenxcu61joURPfQbJ-Q4xFU",
    "maps_verified": true,
    "schedule": "",
-   "capture": "Instagram: bio, weekly post, stories; also WhatsApp group posts",
+   "capture": "Instagram: posts, old highlights; also WhatsApp group posts",
    "status": "In the app from Instagram",
    "contact": "+502 3209 4386",
    "note": "Looked on 29 Dec 2026: no own website found. The site maltiox.community belongs to another business and lists no classes.",
@@ -505,7 +505,7 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Trece%20Cielos%20Cafeteria%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJSUxSK9q1joURQgmw6zIYjIw",
    "maps_verified": true,
    "schedule": "",
-   "capture": "Instagram: bio, weekly post, stories; also WhatsApp group posts",
+   "capture": "Instagram: weekly posts, Open Mic highlight; also WhatsApp group posts",
    "status": "In the app from Instagram",
    "contact": "",
    "note": "Language lessons in Kaqchikel and Tz'utujil on Wednesdays from 2 pm to 4 pm (Q100 an hour, booked on Tuesdays) and an open mic on Thursdays at 5 pm were added on 25 Dec 2026 from the Instagram scan.",
@@ -535,7 +535,7 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Casa%20Kula%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala&query_place_id=ChIJa-vpAeW1joUR_XvjdFU8-Eo",
    "maps_verified": true,
    "schedule": "",
-   "capture": "Instagram: weekly post, stories",
+   "capture": "Instagram: calendar post, stories",
    "status": "In the app from Instagram",
    "contact": "",
    "note": "Looked on 28 Dec 2026: no website of its own found; a booking site lists only multi-day retreats.",
@@ -553,8 +553,8 @@
    "capture": "No schedule posted online; hotel with a retreat space for hire",
    "status": "Missing: schedule is not online",
    "contact": "+502 4790 3098",
-   "note": "Looked on 21 Dec 2026: its site states no classes or dated events.",
-   "checked": "2026-12-21"
+   "note": "Looked on 30 Dec 2026: its site states no classes or dated events. Day visitors can use the pool with a minimum spend of Q120 in the restaurant, and book the temazcal or a massage.",
+   "checked": "2026-12-30"
   },
   {
    "name": "The Seed Habitat",
@@ -568,8 +568,8 @@
    "capture": "No schedule posted online; private retreat estate for whole groups",
    "status": "Missing: schedule is not online",
    "contact": "+502 4544 3218",
-   "note": "Looked on 21 Dec 2026: its site lists no dated retreats or drop-in classes.",
-   "checked": "2026-12-21"
+   "note": "Looked on 30 Dec 2026: its site is for groups that book the whole estate. It mentions a few retreats open to single guests, with no dates.",
+   "checked": "2026-12-30"
   },
   {
    "name": "Casa Awänímä",
@@ -583,8 +583,8 @@
    "capture": "Daily Activities list on its website; retreats on its upcoming-retreats page",
    "status": "In the app, read automatically",
    "contact": "+502 3703 4224",
-   "note": "Weekly activities and 2027 retreats are in the app. awanima.com is its cacao brand; the lodge is at casaawanima.com.",
-   "checked": "2026-12-21"
+   "note": "Weekly activities and 2027 retreats are in the app. Its activities page still showed all four weekly activities on 30 Dec 2026. awanima.com is its cacao brand; the lodge is at casaawanima.com.",
+   "checked": "2026-12-30"
   },
   {
    "name": "Mahadevi Ashram",
@@ -598,14 +598,14 @@
    "capture": "No schedule posted online",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 21 Dec 2026: loveevolveawaken.com is its founders' school site and lists no local schedule; no own page found.",
-   "checked": "2026-12-21"
+   "note": "Looked on 30 Dec 2026: loveevolveawaken.com is its founders' school site; it names the ashram at Lake Atitlán but lists retreats only in other countries. No own page and no local schedule found.",
+   "checked": "2026-12-30"
   },
   {
    "name": "Bambu Guest House",
    "town": "Tzununá",
    "kind": "Guest house, events",
-   "website": "https://www.bambuguesthouse.com/",
+   "website": "https://bambuguesthouse.com/",
    "instagram": "https://www.instagram.com/bambuguesthousegt/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Bambu%20Guest%20House%2C%20Tzunun%C3%A1%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
@@ -613,8 +613,8 @@
    "capture": "No schedule posted online; classes come from WhatsApp group posts",
    "status": "In the app from WhatsApp posts only",
    "contact": "+502 3298 0158",
-   "note": "Looked on 22 Dec 2026: its site is for retreat groups and lists no timetable. Sauna and fire circle can be booked.",
-   "checked": "2026-12-22"
+   "note": "Looked on 30 Dec 2026: its site is for retreat groups and lists no timetable. A sauna with cold plunge and an evening fire circle can be booked at least 2 hours ahead.",
+   "checked": "2026-12-30"
   },
   {
    "name": "Nova Yoga",
@@ -895,7 +895,7 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=SELVA%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "https://www.instagram.com/selvaatitlan/",
-   "capture": "Instagram: posts, stories",
+   "capture": "Instagram: posts, stories, weekly post, highlight",
    "status": "In the app from Instagram",
    "contact": "",
    "note": "From the Instagram scan on 26 Dec 2026. A collective that runs music nights, not a hall of its own: its Subselva nights are held at OMOM. Looked on 27 Dec 2026: no website found by search.",
@@ -941,9 +941,9 @@
    "maps_verified": false,
    "schedule": "https://www.instagram.com/yogacenterofatitlan/",
    "capture": "Instagram: posts",
-   "status": "Missing: schedule is not online",
+   "status": "In the app from Instagram",
    "contact": "",
-   "note": "From the Instagram scan on 28 Dec 2026. Looked on 28 Dec 2026: no website and no other page with this name found by search.",
+   "note": "Two daily classes, Monday to Saturday, are in the app from its Instagram posts. Looked on 28 Dec 2026: no website and no other page with this name found by search.",
    "checked": "2026-12-28"
   },
   {
@@ -1002,9 +1002,9 @@
    "schedule": "https://www.vengaatitlan.com/adventures",
    "capture": "Text on its website",
    "status": "Not checked yet",
-   "contact": "",
-   "note": "Found by search on 2026-12-29. Its own site places it in San Marcos La Laguna. Its bouldering gym is open to the public on Monday, Wednesday and Friday mornings; paddle tours are on request.",
-   "checked": ""
+   "contact": "+502 4599 0265",
+   "note": "Found by search on 2026-12-29. Its own site places it in San Marcos La Laguna. Looked on 30 Dec 2026: its schedule page could not be opened, so no class is listed yet. A travel guide says the bouldering gym is open to the public on Monday, Wednesday and Friday mornings; this is not confirmed on its own page. Paddle tours are on request.",
+   "checked": "2026-12-30"
   },
   {
    "name": "San Marcos Holistic Cottage",
@@ -1016,24 +1016,54 @@
    "maps_verified": false,
    "schedule": "",
    "capture": "No timetable; courses are arranged at the cottage or by message",
-   "status": "Not checked yet",
-   "contact": "",
-   "note": "Found by search on 2026-12-29. Its own site places it in San Marcos La Laguna. It teaches Reiki, massage and reflexology courses to visitors, with no fixed days.",
-   "checked": ""
+   "status": "Missing: schedule is not online",
+   "contact": "+502 3183 7662",
+   "note": "Found by search on 2026-12-29. Its own site places it in San Marcos La Laguna. Looked on 30 Dec 2026: it teaches Reiki, massage and reflexology courses with prices but no fixed days; students agree the dates with the teacher or sign up on the board at the door.",
+   "checked": "2026-12-30"
   },
   {
    "name": "Lush Atitlán",
    "town": "San Marcos",
    "kind": "Hotel, garden music sessions",
-   "website": "https://www.lushatitlan.com/events",
+   "website": "https://www.lushatitlan.com/",
    "instagram": "https://www.instagram.com/lushatitlan/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Lush%20Atitl%C3%A1n%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "https://www.lushatitlan.com/events",
    "capture": "Text on its website, with no dates",
+   "status": "Missing: schedule is not online",
+   "contact": "+502 5484 9042",
+   "note": "Found by search on 2026-12-29. Its own site places it in San Marcos La Laguna. It hosts Lush Garden Sessions in the dry season, November to April. Looked on 30 Dec 2026: its events page could not be opened and its other pages give no dates; an old programme from 2021 is still online.",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Casa Paloma",
+   "town": "San Marcos",
+   "kind": "Writing and Spanish retreats",
+   "website": "https://www.joycemaynard.com/retreats",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Casa%20Paloma%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "https://www.joycemaynard.com/retreats",
+   "capture": "Retreat dates as text on its host's website",
    "status": "Not checked yet",
    "contact": "",
-   "note": "Found by search on 2026-12-29. Its own site places it in San Marcos La Laguna. It hosts Lush Garden Sessions in the dry season, November to April, from the afternoon to 10 pm; the page gives no dates and does not say if visitors who do not stay there can come.",
+   "note": "Found by search on 2026-12-30. The host's own site places it by San Marcos La Laguna. It is the writer Joyce Maynard's home and retreat centre; it runs week-long writing and Spanish retreats in March 2027, by registration only.",
+   "checked": ""
+  },
+  {
+   "name": "GlobalCenter",
+   "town": "San Marcos",
+   "kind": "Holistic centre, silence retreats",
+   "website": "",
+   "instagram": "",
+   "maps": "https://www.google.com/maps/search/?api=1&query=GlobalCenter%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
+   "maps_verified": false,
+   "schedule": "https://bookretreats.com/r/6-day-silence-retreat-rewrite-your-book-of-life-in-guatemala",
+   "capture": "Retreats on a booking site; no own page found",
+   "status": "Not checked yet",
+   "contact": "",
+   "note": "Found by search on 2026-12-30. A booking site places it in San Marcos La Laguna, a 10 minute walk uphill from the road. It lists a 6-day silence retreat from 4 to 9 January 2027. No own website found.",
    "checked": ""
   }
  ]

@@ -50,7 +50,7 @@
    ]
   },
   "Atitlan Eco Retreat": {
-   "about": "Retreat centre in Tzununá, home of Doron Yoga and the Buddha Cafe. Yoga at 7:30 and 11 am most days, Q100, plus dance, breathwork, temazcal and a movie night.",
+   "about": "Retreat centre in Tzununá, home of Doron Yoga and the Buddha Cafe. Yoga at 7:30 and 11 am most days, Q100, plus a dance class and breathwork.",
    "contact": "+502 4101 6627",
    "places": [
     "Doron Yoga & Zen Center",
@@ -138,6 +138,11 @@
   "Burrito House": {
    "about": "Restaurant in San Marcos. Open mic with live music on Mondays from 6 pm; no cover, buy a drink.",
    "schedule": "https://www.instagram.com/burrito_house_atitlan/"
+  },
+  "Yoga Center of Atitlán": {
+   "about": "Yoga centre in San Marcos. Hatha yoga at 3 pm and seated meditation at 4 pm, Monday to Saturday, by donation of Q50 to Q100. Reserve by message.",
+   "schedule": "https://www.instagram.com/yogacenterofatitlan/",
+   "contact": "https://www.instagram.com/yogacenterofatitlan/"
   }
  },
  "classes": [
@@ -2795,7 +2800,7 @@
    "host": "Hostal Del Lago",
    "place": "Hostal Del Lago",
    "town": "San Marcos",
-   "title": "Vinyasa Yoga",
+   "title": "Sivananda Yoga (Rishikesh Sequence)",
    "type": "yoga",
    "days": [
     "fri"
@@ -2803,10 +2808,10 @@
    "start": "10:15",
    "end": "",
    "price_q": 80,
-   "link": "https://www.instagram.com/dellagoatitlan/p/DhDpR0wB4MP/",
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhgKbH3tbVU/",
    "contact": "",
-   "blurb": "With Victoria on the lake platform",
-   "description": "With Victoria. On Del Lago's lakefront yoga platform. Cash only.",
+   "blurb": "With Romano on the lake platform",
+   "description": "With Romano. On Del Lago's lakefront yoga platform. Cash only.",
    "source": "Instagram @dellagoatitlan"
   },
   {
@@ -2976,33 +2981,15 @@
    "host": "Atitlan Eco Retreat",
    "place": "Atitlan Eco Retreat",
    "town": "Tzununá",
-   "title": "Aromatherapy & Yoga",
+   "title": "Yogalates",
    "type": "yoga",
    "days": [
     "mon"
    ],
-   "start": "11:00",
-   "end": "12:00",
+   "start": "11:30",
+   "end": "12:30",
    "price_q": 100,
-   "link": "https://www.instagram.com/atitlanecoretreat/",
-   "contact": "+502 4101 6627",
-   "blurb": "With Erin",
-   "description": "With Erin. From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat"
-  },
-  {
-   "host": "Atitlan Eco Retreat",
-   "place": "Atitlan Eco Retreat",
-   "town": "Tzununá",
-   "title": "Playfulness Yoga",
-   "type": "yoga",
-   "days": [
-    "tue"
-   ],
-   "start": "07:30",
-   "end": "08:30",
-   "price_q": 100,
-   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "link": "https://www.instagram.com/stories/highlights/18091915403523814/",
    "contact": "+502 4101 6627",
    "blurb": "With Livvy",
    "description": "With Livvy. From their weekly schedule on Instagram.",
@@ -3012,18 +2999,36 @@
    "host": "Atitlan Eco Retreat",
    "place": "Atitlan Eco Retreat",
    "town": "Tzununá",
-   "title": "Hatha-Vinyasa",
+   "title": "Hatha-Vinyasa Flow",
+   "type": "yoga",
+   "days": [
+    "tue"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "price_q": 100,
+   "link": "https://www.instagram.com/stories/highlights/18091915403523814/",
+   "contact": "+502 4101 6627",
+   "blurb": "With Shai",
+   "description": "With Shai. From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Yoga & Reiki",
    "type": "yoga",
    "days": [
     "tue"
    ],
    "start": "11:00",
-   "end": "12:00",
-   "price_q": 100,
-   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "end": "12:30",
+   "price_q": 120,
+   "link": "https://www.instagram.com/stories/highlights/18091915403523814/",
    "contact": "+502 4101 6627",
-   "blurb": "With Erin",
-   "description": "With Erin. From their weekly schedule on Instagram.",
+   "blurb": "With Livvy",
+   "description": "With Livvy. From their weekly schedule on Instagram.",
    "source": "Instagram @atitlanecoretreat"
   },
   {
@@ -3048,25 +3053,7 @@
    "host": "Atitlan Eco Retreat",
    "place": "Atitlan Eco Retreat",
    "town": "Tzununá",
-   "title": "Movie Night",
-   "type": "cultural",
-   "days": [
-    "tue"
-   ],
-   "start": "19:00",
-   "end": "21:00",
-   "price_q": 30,
-   "link": "https://www.instagram.com/atitlanecoretreat/",
-   "contact": "+502 4101 6627",
-   "blurb": "Weekly movie night with popcorn",
-   "description": "Weekly movie night with popcorn. From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat"
-  },
-  {
-   "host": "Atitlan Eco Retreat",
-   "place": "Atitlan Eco Retreat",
-   "town": "Tzununá",
-   "title": "Yoga & Meditation",
+   "title": "Power Hatha",
    "type": "yoga",
    "days": [
     "wed"
@@ -3074,17 +3061,17 @@
    "start": "07:30",
    "end": "08:30",
    "price_q": 100,
-   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "link": "https://www.instagram.com/stories/highlights/18091915403523814/",
    "contact": "+502 4101 6627",
-   "blurb": "With Shai",
-   "description": "With Shai. From their weekly schedule on Instagram.",
+   "blurb": "With Luiz",
+   "description": "With Luiz. From their weekly schedule on Instagram.",
    "source": "Instagram @atitlanecoretreat"
   },
   {
    "host": "Atitlan Eco Retreat",
    "place": "Atitlan Eco Retreat",
    "town": "Tzununá",
-   "title": "Pilates",
+   "title": "Aromatherapy Yoga",
    "type": "yoga",
    "days": [
     "wed"
@@ -3092,7 +3079,7 @@
    "start": "11:00",
    "end": "12:00",
    "price_q": 100,
-   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "link": "https://www.instagram.com/stories/highlights/18091915403523814/",
    "contact": "+502 4101 6627",
    "blurb": "With Erin",
    "description": "With Erin. From their weekly schedule on Instagram.",
@@ -3120,7 +3107,7 @@
    "host": "Atitlan Eco Retreat",
    "place": "Atitlan Eco Retreat",
    "town": "Tzununá",
-   "title": "Power Hatha",
+   "title": "Hatha-Vinyasa Flow",
    "type": "yoga",
    "days": [
     "thu"
@@ -3128,10 +3115,10 @@
    "start": "07:30",
    "end": "08:30",
    "price_q": 100,
-   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "link": "https://www.instagram.com/stories/highlights/18091915403523814/",
    "contact": "+502 4101 6627",
-   "blurb": "With Luiz",
-   "description": "With Luiz. From their weekly schedule on Instagram.",
+   "blurb": "With Paras",
+   "description": "With Paras. From their weekly schedule on Instagram.",
    "source": "Instagram @atitlanecoretreat"
   },
   {
@@ -3156,72 +3143,37 @@
    "host": "Atitlan Eco Retreat",
    "place": "Atitlan Eco Retreat",
    "town": "Tzununá",
-   "title": "Contact Impro Jam",
-   "type": "dance",
-   "days": [
-    "thu"
-   ],
-   "start": "14:00",
-   "end": "16:15",
-   "price_q": 30,
-   "link": "https://www.instagram.com/atitlanecoretreat/",
-   "contact": "+502 4101 6627",
-   "blurb": "Weekly at Atitlan Eco Retreat",
-   "description": "From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat"
-  },
-  {
-   "host": "Atitlan Eco Retreat",
-   "place": "Atitlan Eco Retreat",
-   "town": "Tzununá",
-   "title": "Acroyoga Jam",
+   "title": "New Year's Yoga Flow",
    "type": "yoga",
-   "days": [
-    "thu"
-   ],
-   "start": "16:30",
-   "end": "18:00",
-   "price_q": "",
-   "link": "https://www.instagram.com/atitlanecoretreat/",
-   "contact": "+502 4101 6627",
-   "blurb": "Weekly jam, by donation",
-   "description": "Weekly acroyoga jam, by donation. From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat"
-  },
-  {
-   "host": "Atitlan Eco Retreat",
-   "place": "Atitlan Eco Retreat",
-   "town": "Tzununá",
-   "title": "Yoga & Reiki",
-   "type": "yoga",
+   "date": "2027-01-01",
    "days": [
     "fri"
    ],
    "start": "07:30",
-   "end": "08:30",
+   "end": "09:00",
    "price_q": 100,
-   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "link": "https://www.instagram.com/stories/highlights/18091915403523814/",
    "contact": "+502 4101 6627",
-   "blurb": "With Livvy",
-   "description": "With Livvy. From their weekly schedule on Instagram.",
+   "blurb": "New Year's Day class with Livvy",
+   "description": "With Livvy. A special class for New Year's Day. From their weekly schedule on Instagram.",
    "source": "Instagram @atitlanecoretreat"
   },
   {
    "host": "Atitlan Eco Retreat",
    "place": "Atitlan Eco Retreat",
    "town": "Tzununá",
-   "title": "Temazcal Ceremony",
-   "type": "healing",
+   "title": "Pilates",
+   "type": "yoga",
    "days": [
     "fri"
    ],
    "start": "11:00",
-   "end": "13:00",
-   "price_q": 250,
-   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "end": "12:00",
+   "price_q": 100,
+   "link": "https://www.instagram.com/stories/highlights/18091915403523814/",
    "contact": "+502 4101 6627",
-   "blurb": "With Rosamaya",
-   "description": "With Rosamaya. From their weekly schedule on Instagram.",
+   "blurb": "With Erin",
+   "description": "With Erin. From their weekly schedule on Instagram.",
    "source": "Instagram @atitlanecoretreat"
   },
   {
@@ -3234,7 +3186,7 @@
     "fri"
    ],
    "start": "15:00",
-   "end": "16:30",
+   "end": "16:15",
    "price_q": 120,
    "link": "https://www.instagram.com/atitlanecoretreat/",
    "contact": "+502 4101 6627",
@@ -3246,54 +3198,36 @@
    "host": "Atitlan Eco Retreat",
    "place": "Atitlan Eco Retreat",
    "town": "Tzununá",
-   "title": "Vinyasa Yoga",
+   "title": "Hatha-Vinyasa Flow",
    "type": "yoga",
    "days": [
     "sat"
    ],
    "start": "08:00",
    "end": "09:00",
+   "price_q": 100,
+   "link": "https://www.instagram.com/stories/highlights/18091915403523814/",
+   "contact": "+502 4101 6627",
+   "blurb": "With Shai",
+   "description": "With Shai. From their weekly schedule on Instagram.",
+   "source": "Instagram @atitlanecoretreat"
+  },
+  {
+   "host": "Atitlan Eco Retreat",
+   "place": "Atitlan Eco Retreat",
+   "town": "Tzununá",
+   "title": "Community Yoga Class",
+   "type": "yoga",
+   "days": [
+    "sun"
+   ],
+   "start": "08:00",
+   "end": "09:00",
    "price_q": 0,
-   "link": "https://www.instagram.com/atitlanecoretreat/",
+   "link": "https://www.instagram.com/stories/highlights/18091915403523814/",
    "contact": "+502 4101 6627",
-   "blurb": "Free Community Day class with Erin",
-   "description": "With Erin. Free class on Community Day. From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat"
-  },
-  {
-   "host": "Atitlan Eco Retreat",
-   "place": "Atitlan Eco Retreat",
-   "town": "Tzununá",
-   "title": "Waterfall Hike",
-   "type": "other",
-   "days": [
-    "sat"
-   ],
-   "start": "10:00",
-   "end": "13:00",
-   "price_q": "",
-   "link": "https://www.instagram.com/atitlanecoretreat/",
-   "contact": "+502 4101 6627",
-   "blurb": "Weekly at Atitlan Eco Retreat",
-   "description": "From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat"
-  },
-  {
-   "host": "Atitlan Eco Retreat",
-   "place": "Atitlan Eco Retreat",
-   "town": "Tzununá",
-   "title": "Ecstatic Dance",
-   "type": "dance",
-   "days": [
-    "sat"
-   ],
-   "start": "15:30",
-   "end": "18:00",
-   "price_q": "",
-   "link": "https://www.instagram.com/atitlanecoretreat/",
-   "contact": "+502 4101 6627",
-   "blurb": "Weekly dance, by donation",
-   "description": "Weekly ecstatic dance, by donation. From their weekly schedule on Instagram.",
+   "blurb": "Free community class with Paras",
+   "description": "With Paras. Free community class. From their weekly schedule on Instagram.",
    "source": "Instagram @atitlanecoretreat"
   },
   {
@@ -4045,10 +3979,10 @@
    "days": [
     "fri"
    ],
-   "start": "12:00",
+   "start": "14:00",
    "end": "",
    "price_q": 80,
-   "link": "https://www.instagram.com/p/DhQt5iitYg3/",
+   "link": "https://www.instagram.com/dellagoatitlan/p/DhgKbH3tbVU/",
    "contact": "",
    "blurb": "With Romano on the lake platform",
    "description": "With Romano. On Del Lago's lakefront yoga platform. Cash only.",
@@ -4088,6 +4022,24 @@
    "contact": "",
    "blurb": "Poetry, live music and comedy",
    "description": "Hosted by Walking Francis. Slam poetry, live music and stand-up comedy.",
+   "source": "Instagram @trececielos.atitlan"
+  },
+  {
+   "host": "Trece Cielos",
+   "place": "Trece Cielos",
+   "town": "Tzununá",
+   "title": "Psychedelic Film Night",
+   "type": "cultural",
+   "days": [
+    "sat"
+   ],
+   "start": "18:30",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.instagram.com/p/Dhbd9hbTbN_/",
+   "contact": "",
+   "blurb": "Weekly film night",
+   "description": "A psychedelic film every Saturday evening. They ask you to reply on WhatsApp if you plan to come.",
    "source": "Instagram @trececielos.atitlan"
   },
   {
@@ -4278,6 +4230,52 @@
    "description": "With Lia. Conscious movement and intuitive art, in English and Spanish. Sliding scale Q130-200. Art materials are provided. Places are limited.",
    "source": "WhatsApp events group",
    "seen": "2026-12-29"
+  },
+  {
+   "host": "Yoga Center of Atitlán",
+   "place": "Yoga Center of Atitlán",
+   "town": "San Marcos",
+   "title": "Hatha Yoga",
+   "type": "yoga",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "start": "15:00",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.instagram.com/yogacenterofatitlan/p/DgVMu_0BziC/",
+   "contact": "https://www.instagram.com/yogacenterofatitlan/",
+   "blurb": "Afternoon hatha, by donation",
+   "description": "Hatha yoga for all levels, Monday to Saturday. Donation of Q50 to Q100 a class. Reserve first by private message on their Instagram.",
+   "source": "Instagram @yogacenterofatitlan"
+  },
+  {
+   "host": "Yoga Center of Atitlán",
+   "place": "Yoga Center of Atitlán",
+   "town": "San Marcos",
+   "title": "Seated Meditation",
+   "type": "healing",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "start": "16:00",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.instagram.com/yogacenterofatitlan/p/DgVNEKhBUWB/",
+   "contact": "https://www.instagram.com/yogacenterofatitlan/",
+   "blurb": "Breath awareness and mudras",
+   "description": "Seated meditation with breath awareness and mudras, Monday to Saturday. Donation of Q50 to Q100. Reserve first by private message on their Instagram.",
+   "source": "Instagram @yogacenterofatitlan"
   }
  ]
 }
