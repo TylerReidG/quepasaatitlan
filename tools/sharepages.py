@@ -90,7 +90,8 @@ def ics(r, date, key):
     x = lambda t: re.sub(r'\r?\n', r'\\n', re.sub(r'([;,])', r'\\\1', str(t).replace('\\', '\\\\')))
     start, end = str(r.get('start') or '').strip(), str(r.get('end') or '').strip()
     d = datetime.date.fromisoformat(date)
-    if T24.match(start):
+    fest = T24.match(start) and start.zfill(5) <= '12:00' and not T24.match(end) and 'festival' in str(r.get('title') or '').lower()   # a festival day runs all day, as in the app
+    if T24.match(start) and not fest:
         a = datetime.datetime.combine(d, datetime.time(*map(int, start.split(':'))))
         b = datetime.datetime.combine(d, datetime.time(*map(int, end.split(':')))) if T24.match(end) and end.zfill(5) > start.zfill(5) else min(a + datetime.timedelta(minutes=60), datetime.datetime.combine(d, datetime.time(23, 59)))
         utc = lambda t: (t + OFFSET).strftime('%Y%m%dT%H%M%SZ')

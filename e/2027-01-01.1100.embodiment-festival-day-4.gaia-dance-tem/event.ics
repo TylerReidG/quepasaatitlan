@@ -7,8 +7,8 @@ BEGIN:VEVENT
 UID:2027-01-01.1100.embodiment-festival-day-4.gaia-dance-tem@quepasaat
  itlan.com
 DTSTAMP:20270101T000000Z
-DTSTART:20270101T170000Z
-DTEND:20270101T180000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 SUMMARY:Embodiment Festival — Day 4
 LOCATION:Gaia Dance Temple\, Tzununá\, Sololá\, Guatemala
 DESCRIPTION:Day 4 of Embodiment Ecstatic Dance Festival (4-day pass Q1

@@ -7,8 +7,8 @@ BEGIN:VEVENT
 UID:2026-12-31.1000.embodiment-festival-day-3-ny.gaia-dance-tem@quepas
  aatitlan.com
 DTSTAMP:20261231T000000Z
-DTSTART:20261231T160000Z
-DTEND:20261231T170000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
 SUMMARY:Embodiment Festival — Day 3 (NYE)
 LOCATION:Gaia Dance Temple\, Tzununá\, Sololá\, Guatemala
 DESCRIPTION:Day 3 / NYE of Embodiment Ecstatic Dance Festival (4-day p

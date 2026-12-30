@@ -7,8 +7,8 @@ BEGIN:VEVENT
 UID:2026-12-29.1000.embodiment-festival-day-1.gaia-dance-tem@quepasaat
  itlan.com
 DTSTAMP:20261229T000000Z
-DTSTART:20261229T160000Z
-DTEND:20261229T170000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
 SUMMARY:Embodiment Festival — Day 1
 LOCATION:Gaia Dance Temple\, Tzununá\, Sololá\, Guatemala
 DESCRIPTION:Day 1 of Embodiment Ecstatic Dance Festival (4-day pass Q1
