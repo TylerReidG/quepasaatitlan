@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.1000.lavalove-cacao-ceremony.lavalove-cacao@quepasaatit
+ lan.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T160000Z
+DTEND:20270101T170000Z
+SUMMARY:LavaLove Cacao Ceremony
+LOCATION:LavaLove Cacao\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Cacao ceremony on Friday\, January 1 at 10:00 AM at LavaLo
+ ve Cacao. Q300 per participant. No reservation needed.\nPrice: Q300\nH
+ ost: LavaLove Cacao\nhttps://www.instagram.com/lavalovecacao/p/DhjyDK2
+ oOXM/\nhttps://quepasaatitlan.com/e/2027-01-01.1000.lavalove-cacao-cer
+ emony.lavalove-cacao/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

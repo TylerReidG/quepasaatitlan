@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02.1600.sunset-yoga.bambu-guest-ho@quepasaatitlan.com
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T220000Z
+DTEND:20270102T233000Z
+SUMMARY:Sunset Yoga
+LOCATION:Bambu Guest House\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Saturday sunset yoga with Ash at Bambu Guest House\, Tzunu
+ ná: Hatha\, Kundalini\, Yin and the Sacred Mayan Calendar. Mayan day 7
+  Kan. Sliding scale Q50-100.\nHost: Ash\nhttps://quepasaatitlan.com/e/
+ 2027-01-02.1600.sunset-yoga.bambu-guest-ho/\nFrom Qué Pasa\, quepasaat
+ itlan.com
+END:VEVENT
+END:VCALENDAR
