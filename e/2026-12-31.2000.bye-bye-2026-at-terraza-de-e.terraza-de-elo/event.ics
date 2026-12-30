@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.2000.bye-bye-2026-at-terraza-de-e.terraza-de-elo@quepas
+ aatitlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270101T020000Z
+DTEND:20270101T030000Z
+SUMMARY:Bye Bye 2026 at Terraza de Eloa
+LOCATION:Terraza de Eloa\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:NYE party at Terraza de Eloa (Smooth Place): live reggae w
+ ith Borizfonck\, fire show\, bonfire\, DJs and after party. Flyer: 20:
+ 00-05:00\; post text: 22:00-05:00. Cover Q50 includes a beer.\nPrice: 
+ Q50\nhttps://quepasaatitlan.com/e/2026-12-31.2000.bye-bye-2026-at-terr
+ aza-de-e.terraza-de-elo/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31.1600.el-portal-ancestral-night.la-sagrada-mez@quepasaat
+ itlan.com
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T220000Z
+DTEND:20270101T040000Z
+SUMMARY:El Portal Ancestral Night
+LOCATION:La Sagrada Mezcalería\, San Marcos La Laguna\, Sololá\, Guate
+ mala
+DESCRIPTION:New Year's Eve pre-party at La Sagrada Mezcalería\, 16:00-
+ 22:00\, with DJs DJ Borizfonck and DJ IMS Health\, and Octli.\nHost: L
+ a Sagrada\nhttps://quepasaatitlan.com/e/2026-12-31.1600.el-portal-ance
+ stral-night.la-sagrada-mez/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
