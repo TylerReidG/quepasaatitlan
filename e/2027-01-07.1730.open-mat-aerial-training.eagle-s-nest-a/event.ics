@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07.1730.open-mat-aerial-training.eagle-s-nest-a@quepasaati
+ tlan.com
+DTSTAMP:20270107T000000Z
+DTSTART:20270107T233000Z
+DTEND:20270108T013000Z
+SUMMARY:Open Mat Aerial Training
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Ale Sandoval. Main Platform. Free. Book on their page
+ .\nPrice: Free\nHost: Eagle's Nest Atitlán\nhttps://eaglesnestatitlan.
+ com/en/classes?day=2027-01-07&session=145539112\nhttps://quepasaatitla
+ n.com/e/2027-01-07.1730.open-mat-aerial-training.eagle-s-nest-a/\nFrom
+  Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
