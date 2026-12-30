@@ -481,7 +481,8 @@
   "link": "",
   "posted": "2026-12-28",
   "source": "WhatsApp events group",
-  "price": ""
+  "price": "",
+  "photo": "posters/1wSEHSTWhX-94E3xKBuAYxky4E3ijsrx.jpg"
  },
  {
   "name": "Karla Herrera",
@@ -493,7 +494,8 @@
   "link": "",
   "posted": "2026-12-28",
   "source": "WhatsApp events group",
-  "price": ""
+  "price": "",
+  "photo": "posters/1KxkalS0YkwrAtNwtfGLd3YRYL7lNQBU5.jpg"
  },
  {
   "name": "Maybeanayamaka",
@@ -506,5 +508,18 @@
   "posted": "2026-12-28",
   "source": "WhatsApp events group",
   "price": ""
+ },
+ {
+  "name": "Casa Curativa",
+  "type": "healing",
+  "town": "Tzununá",
+  "title": "Spa day",
+  "about": "Spa day in Tzununá: a medicinal plant bath, a 90-minute massage, then sauna and cold plunge. Morning sessions include lunch; afternoon sessions do not.",
+  "contact": "+502 4098 2547",
+  "link": "https://www.casacurativa.com/spa",
+  "posted": "2026-12-29",
+  "source": "WhatsApp events group",
+  "price": "",
+  "photo": "posters/161Jy4304ryD6n6GxuEE2-PmmKDIn1MlY.jpg"
  }
 ]
