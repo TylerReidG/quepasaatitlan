@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "venues": [
   {
    "name": "Eagle's Nest Atitlán",
@@ -628,8 +628,8 @@
    "capture": "No schedule posted online; retreats are sold one at a time on its site",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 22 Dec 2026: Nova Yoga is a retreat company based in North Carolina that rents venues in Tzununá for some retreats. It has no studio here and lists no dated retreat now.",
-   "checked": "2026-12-22"
+   "note": "Looked on 31 Dec 2026: Nova Yoga is a retreat company based in North Carolina that rents venues in Tzununá for some retreats. It has no studio here. Its site lists no dated retreat or class in Tzununá now, only a waiting list for a New Year retreat with no dates.",
+   "checked": "2026-12-31"
   },
   {
    "name": "Sacha Center (One Light Tribe)",
@@ -658,8 +658,8 @@
    "capture": "Instagram: stories; single event pages on its website",
    "status": "In the app from Instagram",
    "contact": "+502 3026 8475",
-   "note": "Looked on 22 Dec 2026: no calendar page. An older page lists a Body Temple class on Tuesdays and Fridays at 10 am; not confirmed as still running, so it is not in the app.",
-   "checked": "2026-12-22"
+   "note": "Looked on 31 Dec 2026: its site has no events or calendar page, and no current page states the Body Temple class that an older page listed. Its single events come from Instagram posts.",
+   "checked": "2026-12-31"
   },
   {
    "name": "Casa Curativa",
@@ -688,8 +688,8 @@
    "capture": "No schedule posted online",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 22 Dec 2026: its websites are expired. Travel listings suggest the property now runs as Atitlan Eco Retreat; not confirmed.",
-   "checked": "2026-12-22"
+   "note": "Looked on 31 Dec 2026: nothing current exists under the Saasil name and its websites are expired. A travel listing for this property is now titled Atitlan Eco Retreat while its old text still says Saasil, so it very likely runs as Atitlan Eco Retreat now, which is on this list. No page says so in words.",
+   "checked": "2026-12-31"
   },
   {
    "name": "Granja Tz'ikin",
@@ -703,8 +703,8 @@
    "capture": "Text on its website: farm tour Fridays, poker Saturdays, pizza and open mic Sundays",
    "status": "In the app, read automatically",
    "contact": "+502 5755 9000",
-   "note": "The Friday farm tour is in the app. Its site gives no start time for the Saturday and Sunday nights; the Sunday Jungle Jazz Jam comes from WhatsApp posts.",
-   "checked": "2026-12-22"
+   "note": "The Friday farm tour is in the app. Looked on 31 Dec 2026: its site still gives no start time for the Saturday poker and the Sunday pizza night with open mic, and its new events page is still empty. The Sunday Jungle Jazz Jam comes from WhatsApp posts.",
+   "checked": "2026-12-31"
   },
   {
    "name": "Xibalbá Community Art Studio",
@@ -718,8 +718,8 @@
    "capture": "Weekly picture on the Trece Cielos Instagram; also WhatsApp group posts",
    "status": "In the app from Instagram",
    "contact": "+502 4098 8123",
-   "note": "Works at the cafe Trece Cielos. Its sessions are listed in the app under Trece Cielos. No own page found on 22 Dec 2026.",
-   "checked": "2026-12-22"
+   "note": "Works at the cafe Trece Cielos. Its sessions are listed in the app under Trece Cielos. No own page found on 31 Dec 2026.",
+   "checked": "2026-12-31"
   },
   {
    "name": "Casa AMMALA / MUSE / MULTIKULTI",
@@ -733,8 +733,8 @@
    "capture": "No schedule posted online",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 22 Dec 2026: nothing confirmed online under these names. A WhatsApp post names it as a place for guitar lessons.",
-   "checked": "2026-12-22"
+   "note": "Looked on 31 Dec 2026: nothing found online under any of these names. A WhatsApp post names it as a place for guitar lessons.",
+   "checked": "2026-12-31"
   },
   {
    "name": "Elephant Library (above Nectar)",
@@ -748,8 +748,8 @@
    "capture": "Notice-board poster only",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 22 Dec 2026: no own page found. A poster lists a reading circle on Mondays, with no start time.",
-   "checked": "2026-12-22"
+   "note": "Looked on 31 Dec 2026: no own page found, and no page states a start time. A poster lists a reading circle on Mondays, with no start time.",
+   "checked": "2026-12-31"
   },
   {
    "name": "Casa Surya",
@@ -763,8 +763,8 @@
    "capture": "No timetable; spa days by appointment",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 22 Dec 2026: a private house with spa days by appointment. Its owner's retreats are held at Casa Kula. Its Instagram is not confirmed.",
-   "checked": "2026-12-22"
+   "note": "Looked on 31 Dec 2026: a private house with spa days by booking only, with no fixed day or time. Its owner's workshop page lists no upcoming events, and her retreats are held at Casa Kula. Its Instagram is not confirmed.",
+   "checked": "2026-12-31"
   },
   {
    "name": "Echo Sanctuary",
@@ -1000,11 +1000,11 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Venga%20Atitl%C3%A1n%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "https://www.vengaatitlan.com/adventures",
-   "capture": "Text on its website",
-   "status": "Not checked yet",
+   "capture": "Opening hours as text on its website and its booking page",
+   "status": "In the app, read automatically",
    "contact": "+502 4599 0265",
-   "note": "Found by search on 2026-12-29. Its own site places it in San Marcos La Laguna. Looked on 30 Dec 2026: its schedule page could not be opened, so no class is listed yet. A travel guide says the bouldering gym is open to the public on Monday, Wednesday and Friday mornings; this is not confirmed on its own page. Paddle tours are on request.",
-   "checked": "2026-12-30"
+   "note": "Found by search on 2026-12-29. Its own site places it in San Marcos La Laguna. Looked on 31 Dec 2026: its booking page states that the bouldering gym is open to the public on Monday, Wednesday and Friday from 9:30 to 12:00; this is in the app. The public entry price is not confirmed on its own page. Sauna and paddle boards are for its guests or on request. Its events page shows only 2022.",
+   "checked": "2026-12-31"
   },
   {
    "name": "San Marcos Holistic Cottage",
@@ -1040,31 +1040,31 @@
    "name": "Casa Paloma",
    "town": "San Marcos",
    "kind": "Writing and Spanish retreats",
-   "website": "https://www.joycemaynard.com/retreats",
-   "instagram": "",
+   "website": "https://casapalomaretreat.com/",
+   "instagram": "https://www.instagram.com/casapalomaretreat/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Casa%20Paloma%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "https://www.joycemaynard.com/retreats",
-   "capture": "Retreat dates as text on its host's website",
-   "status": "Not checked yet",
+   "capture": "Retreat dates as text on its owner's website",
+   "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Found by search on 2026-12-30. The host's own site places it by San Marcos La Laguna. It is the writer Joyce Maynard's home and retreat centre; it runs week-long writing and Spanish retreats in March 2027, by registration only.",
-   "checked": ""
+   "note": "Found by search on 2026-12-30. Looked on 31 Dec 2026: the writer Joyce Maynard's home and retreat centre, just outside San Marcos La Laguna. It runs only week-long retreats by application: writing retreats in March 2027 and a Spanish immersion from 1 to 9 April 2027. It states nothing for drop-in visitors, so nothing is in the app.",
+   "checked": "2026-12-31"
   },
   {
    "name": "GlobalCenter",
    "town": "San Marcos",
    "kind": "Holistic centre, silence retreats",
-   "website": "",
+   "website": "https://globalheartbalance.com/",
    "instagram": "",
    "maps": "https://www.google.com/maps/search/?api=1&query=GlobalCenter%2C%20San%20Marcos%20La%20Laguna%2C%20Solol%C3%A1%2C%20Guatemala",
    "maps_verified": false,
    "schedule": "https://bookretreats.com/r/6-day-silence-retreat-rewrite-your-book-of-life-in-guatemala",
-   "capture": "Retreats on a booking site; no own page found",
-   "status": "Not checked yet",
+   "capture": "Retreat packages on its website and on a booking site; no timetable",
+   "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Found by search on 2026-12-30. A booking site places it in San Marcos La Laguna, a 10 minute walk uphill from the road. It lists a 6-day silence retreat from 4 to 9 January 2027. No own website found.",
-   "checked": ""
+   "note": "Found by search on 2026-12-30. Looked on 31 Dec 2026: a small holistic centre in the valley of San Marcos La Laguna, also called Global Heart Balance; its site and the booking site name the same host. It sells silence and healing retreats of 3 to 6 days, such as the one from 4 to 9 January 2027. It states no drop-in classes or public events.",
+   "checked": "2026-12-31"
   }
  ]
 }

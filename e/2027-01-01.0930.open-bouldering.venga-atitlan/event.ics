@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.0930.open-bouldering.venga-atitlan@quepasaatitlan.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T153000Z
+DTEND:20270101T180000Z
+SUMMARY:Open Bouldering
+LOCATION:Venga Atitlán\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:The bouldering gym is open to the public on Monday\, Wedne
+ sday and Friday mornings\, as its booking page states. Ask Venga for t
+ he entry price and shoe rental.\nHost: Venga Atitlán\nhttps://www.veng
+ aatitlan.com/adventures\nhttps://quepasaatitlan.com/e/2027-01-01.0930.
+ open-bouldering.venga-atitlan/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

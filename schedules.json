@@ -143,6 +143,11 @@
    "about": "Yoga centre in San Marcos. Hatha yoga at 3 pm and seated meditation at 4 pm, Monday to Saturday, by donation of Q50 to Q100. Reserve by message.",
    "schedule": "https://www.instagram.com/yogacenterofatitlan/",
    "contact": "https://www.instagram.com/yogacenterofatitlan/"
+  },
+  "Venga Atitlán": {
+   "about": "Guesthouse and outdoor centre with a bouldering gym, paddle boards and a sauna. The gym is open to the public on three mornings a week.",
+   "schedule": "https://www.vengaatitlan.com/adventures",
+   "contact": "+502 4599 0265"
   }
  },
  "classes": [
@@ -3396,6 +3401,24 @@
    "host": "KEFI Collective",
    "place": "KEFI Collective",
    "town": "San Marcos",
+   "title": "Rope Open Gym",
+   "type": "other",
+   "days": [
+    "tue"
+   ],
+   "start": "14:00",
+   "end": "",
+   "price_q": "",
+   "link": "https://www.unicornreborn.com/kefi",
+   "contact": "+502 4571 9999",
+   "blurb": "Open gym for rope",
+   "description": "Open gym time for rope at the Gathering Garden. From their weekly schedule on Instagram.",
+   "source": "Instagram @keficollective_"
+  },
+  {
+   "host": "KEFI Collective",
+   "place": "KEFI Collective",
+   "town": "San Marcos",
    "title": "Open Gym (Rope/Pole/Aerial)",
    "type": "other",
    "days": [
@@ -3516,7 +3539,10 @@
    "contact": "https://www.instagram.com/lavalovecacao/",
    "blurb": "Weekly cacao ceremony at the shop",
    "description": "Friday cacao ceremony at the LavaLove Cacao shop. Sign in from 9:50 am. Q250, cash or card. No reservation needed.",
-   "source": "lavalovecacao.com"
+   "source": "lavalovecacao.com",
+   "cancelled": [
+    "2027-01-01"
+   ]
   },
   {
    "host": "LavaLove Cacao",
@@ -4276,6 +4302,26 @@
    "blurb": "Breath awareness and mudras",
    "description": "Seated meditation with breath awareness and mudras, Monday to Saturday. Donation of Q50 to Q100. Reserve first by private message on their Instagram.",
    "source": "Instagram @yogacenterofatitlan"
+  },
+  {
+   "host": "Venga Atitlán",
+   "place": "Venga Atitlán",
+   "town": "San Marcos",
+   "title": "Open Bouldering",
+   "type": "other",
+   "days": [
+    "mon",
+    "wed",
+    "fri"
+   ],
+   "start": "09:30",
+   "end": "12:00",
+   "price_q": "",
+   "link": "https://www.vengaatitlan.com/adventures",
+   "contact": "+502 4599 0265",
+   "blurb": "Public climbing mornings",
+   "description": "The bouldering gym is open to the public on Monday, Wednesday and Friday mornings, as its booking page states. Ask Venga for the entry price and shoe rental.",
+   "source": "vengaatitlan.com"
   }
  ]
 }
