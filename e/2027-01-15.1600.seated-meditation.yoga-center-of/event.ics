@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-15.1600.seated-meditation.yoga-center-of@quepasaatitlan.co
+ m
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T220000Z
+DTEND:20270115T230000Z
+SUMMARY:Seated Meditation
+LOCATION:Yoga Center of Atitlán\, San Marcos La Laguna\, Sololá\, Guat
+ emala
+DESCRIPTION:Seated meditation with breath awareness and mudras\, Monda
+ y to Saturday. Donation of Q50 to Q100. Reserve first by private messa
+ ge on their Instagram.\nHost: Yoga Center of Atitlán\nhttps://www.inst
+ agram.com/yogacenterofatitlan/p/DgVNEKhBUWB/\nhttps://quepasaatitlan.c
+ om/e/2027-01-15.1600.seated-meditation.yoga-center-of/\nFrom Qué Pasa\
+ , quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
