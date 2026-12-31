@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08.0945.slow-flow-vinyasa-yoga-1-hr.eagle-s-nest-a@quepasa
+ atitlan.com
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T154500Z
+DTEND:20270108T164500Z
+SUMMARY:Slow Flow Vinyasa Yoga (1 hr)
+LOCATION:Eagle's Nest Atitlán\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:With Satya Yoga. Main Platform. US$29. Book on their page.
+  Guests staying there join free.\nPrice: US$29\nHost: Eagle's Nest Ati
+ tlán\nhttps://eaglesnestatitlan.com/en/classes?day=2027-01-08&session=
+ 145569361\nhttps://quepasaatitlan.com/e/2027-01-08.0945.slow-flow-viny
+ asa-yoga-1-hr.eagle-s-nest-a/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
