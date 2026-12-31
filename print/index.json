@@ -1,62 +1,70 @@
 {
  "eagle-s-nest-atitlan": {
   "name": "Eagle's Nest Atitlán",
-  "from": "2026-12-24"
+  "from": "2026-12-31"
  },
  "kefi-collective": {
   "name": "KEFI Collective",
-  "from": "2026-12-24"
- },
- "sarnai": {
-  "name": "Sarnai",
-  "from": "2026-12-24"
+  "from": "2026-12-31"
  },
  "atitlan-eco-retreat": {
   "name": "Atitlan Eco Retreat",
-  "from": "2026-12-24"
+  "from": "2026-12-31"
+ },
+ "sarnai": {
+  "name": "Sarnai",
+  "from": "2026-12-31"
  },
  "hostal-del-lago": {
   "name": "Hostal Del Lago",
-  "from": "2026-12-24"
+  "from": "2026-12-31"
+ },
+ "casa-floresta": {
+  "name": "Casa Floresta",
+  "from": "2026-12-31"
  },
  "karuna-atitlan": {
   "name": "Karuna Atitlán",
-  "from": "2026-12-24"
- },
- "fungi-academy": {
-  "name": "Fungi Academy",
-  "from": "2026-12-24"
- },
- "kawoq-forest": {
-  "name": "Kawoq Forest",
-  "from": "2026-12-24"
- },
- "casa-awanima": {
-  "name": "Casa Awänímä",
-  "from": "2026-12-24"
+  "from": "2026-12-31"
  },
  "gaia-dance-temple": {
   "name": "Gaia Dance Temple",
-  "from": "2026-12-24"
+  "from": "2026-12-31"
  },
- "love-probiotics": {
-  "name": "Love Probiotics",
-  "from": "2026-12-24"
- },
- "las-piramides-del-ka": {
-  "name": "Las Pirámides del Ka",
-  "from": "2026-12-24"
+ "casa-awanima": {
+  "name": "Casa Awänímä",
+  "from": "2026-12-31"
  },
  "maestro-valley": {
   "name": "Maestro Valley",
-  "from": "2026-12-24"
+  "from": "2026-12-31"
+ },
+ "kawoq-forest": {
+  "name": "Kawoq Forest",
+  "from": "2026-12-31"
  },
  "lavalove-cacao": {
   "name": "LavaLove Cacao",
-  "from": "2026-12-24"
+  "from": "2026-12-31"
  },
  "sacha-center": {
   "name": "Sacha Center",
-  "from": "2026-12-24"
+  "from": "2026-12-31"
+ },
+ "las-piramides-del-ka": {
+  "name": "Las Pirámides del Ka",
+  "from": "2026-12-31"
+ },
+ "fungi-academy": {
+  "name": "Fungi Academy",
+  "from": "2026-12-31"
+ },
+ "love-probiotics": {
+  "name": "Love Probiotics",
+  "from": "2026-12-31"
+ },
+ "arco-isis-sanctuary": {
+  "name": "Arco Isis Sanctuary",
+  "from": "2026-12-31"
  }
 }

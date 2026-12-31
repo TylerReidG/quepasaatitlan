@@ -346,11 +346,33 @@ with sync_playwright() as pw:
         if p.locator('#shx').count(): p.locator('#shx').click(); p.wait_for_timeout(300)
     p.locator('#hseg button[data-s=map]').click(); p.wait_for_timeout(4000)
     check('the map shows venue pins', p.locator('#hmap .mpin').count() > 5, p.locator('#hmapn').inner_text())
+    # Tapping a pin: its pop-up must be readable, never under the map's + and − buttons
+    over = p.evaluate("""async()=>{const m=document.querySelector('#hmap'),z=m.querySelector('.leaflet-control-zoom'),bad=[];if(!z)return ['no zoom buttons'];
+      for(const pin of [...m.querySelectorAll('.mpin')].slice(0,30)){pin.click();await new Promise(r=>setTimeout(r,600));const w=m.querySelector('.leaflet-popup-content-wrapper');if(!w){bad.push('no pop-up');continue}
+        const r=w.getBoundingClientRect(),q=z.getBoundingClientRect();if(!(r.right<=q.left||r.left>=q.right||r.bottom<=q.top||r.top>=q.bottom))bad.push(w.textContent.slice(0,30))}
+      return bad}""")
+    check("a map pin's pop-up opens clear of the + and − buttons", not over, over[:3])
     p.locator('#hseg button[data-s=venue]').click(); p.wait_for_timeout(300)
     p.locator('nav.tabs a[data-v=cal]').click(); p.wait_for_timeout(400)
     p.locator('#chips .chip.nowc').click(); p.wait_for_timeout(500)
     late = p.evaluate("""(()=>{const now=new Date(),m=now.getHours()*60+now.getMinutes();return [...document.querySelectorAll('.day.today .body .ev')].filter(b=>{const a=+b.dataset.a;return a<m-16||a>m+121}).length})()""")
     check('Now shows only what starts in the next two hours', p.evaluate("document.querySelector('#chips .chip.nowc').getAttribute('aria-pressed')") == 'true' and late == 0, late)
+    # An empty day says so where the visitor looks: its note stays under the day's header, also when the calendar is scrolled to the evening
+    p.locator('#chips .chip.all').click(); p.wait_for_timeout(300)
+    EMPTYDAY = "[...document.querySelectorAll('.day')].findIndex((d,i)=>i>=[...document.querySelectorAll('#strip .dp')].indexOf(document.querySelector('#strip .dp.tdy'))&&d.querySelector('.none'))"
+    e_i = p.evaluate(EMPTYDAY)
+    for k in ([] if e_i >= 0 else p.evaluate("[...document.querySelectorAll('#chips .chip[data-k]')].filter(b=>b.querySelector('i')).map(b=>b.dataset.k)")):
+        p.locator('#chips .chip.all').click(); p.locator('#chips .chip[data-k="' + k + '"]').click(); p.wait_for_timeout(300)   # one kind alone leaves some day empty
+        e_i = p.evaluate(EMPTYDAY)
+        if e_i >= 0: break
+    if e_i >= 0:
+        p.locator('#strip .dp').nth(e_i).click(); p.wait_for_timeout(700)
+        seen = p.evaluate("""(i)=>{const c=document.querySelector('#cal'),d=document.querySelectorAll('.day')[i],n=d.querySelector('.none'),out=[];
+          for(const t of [0,c.scrollHeight]){c.scrollTop=t;const r=n.getBoundingClientRect(),h=d.querySelector('.hd').getBoundingClientRect(),cr=c.getBoundingClientRect();
+            out.push(n.textContent.trim().length>10&&r.bottom-16>=h.bottom&&r.bottom<=cr.bottom&&document.elementFromPoint(r.left+r.width/2,r.bottom-8)===n)}
+          return out}""", e_i)
+        check('an empty day says so in view, at the top of the day and scrolled to the evening', seen == [True, True], seen)
+    p.locator('#chips .chip.all').click(); p.locator('#today').click(); p.wait_for_timeout(500)
     p.locator('#chips .chip.every').click(); p.locator('#chips .chip.freec').click(); p.wait_for_timeout(400)
     paid = p.evaluate("[...document.querySelectorAll('.day .body .ev, .day .ad .ev')].filter(b=>/(Q|US\\$)\\s?[1-9]/.test(b.textContent)&&!/donation|Free|Gratis/i.test(b.textContent)).length")
     check('Free shows nothing with a price', paid == 0, paid)
@@ -399,6 +421,10 @@ with sync_playwright() as pw:
       return [s.length,s.filter(x=>!(Object.hasOwn(j,x)&&t.some(y=>y.includes(j[x])))).slice(0,3)]}).catch(()=>[0,['?']])""")
     check("in Spanish, a practitioner's price is shown in Spanish", not pr[1], pr)
     p.locator('#hseg button[data-s=venue]').click(); p.wait_for_timeout(300)
+    # Spanish for a visitor who listens to the screen: buttons that show only a star or a picture carry a Spanish name
+    labs = p.evaluate("[...document.querySelectorAll('#hlist .fv, #hlist [data-pic]')].map(b=>b.getAttribute('aria-label')||'')")
+    eng = [l for l in labs if not (l.startswith(('Seguir a ', 'Dejar de seguir a ')) or l == 'Ver la foto')]
+    check('in Spanish, the follow star and the venue pictures are named in Spanish for a screen reader', len(labs) > 0 and not eng, eng[:3])
     if p.evaluate("!document.querySelector('#posb').hidden"):
         p.locator('nav.tabs a').last.click(); p.wait_for_timeout(300)
         p.evaluate("document.querySelector('#posb').click()"); p.wait_for_timeout(300)
@@ -554,6 +580,30 @@ with sync_playwright() as pw:
         ct.close()
     except Exception as e:
         check('the time line could be tested', False, str(e)[:160])
+    # Late in the day, when nothing more starts today, one line at the foot of the calendar offers tomorrow. A tap opens tomorrow at its first event. In the morning the line is not there.
+    try:
+        def at(hh, mm):
+            cx = b.new_context(viewport={'width': 390, 'height': 664}, is_mobile=True, has_touch=True, user_agent=UA, timezone_id=TZ, ignore_https_errors=not local)
+            q = cx.new_page(); q.on('pageerror', lambda e: errors.append('end of day: ' + str(e)[:200]))
+            q.clock.install(time=today.replace(hour=hh, minute=mm, second=0, microsecond=0))
+            q.goto(BASE, wait_until='networkidle'); q.wait_for_timeout(1000)
+            return cx, q
+        cn, q = at(23, 40)
+        if q.evaluate("document.querySelectorAll('.day.today .body .ev').length"):
+            seen = q.evaluate("(()=>{const b=document.querySelector('#tmr');if(!b)return false;const r=b.getBoundingClientRect(),c=document.querySelector('#cal').getBoundingClientRect();return r.top>=c.top&&r.bottom<=c.bottom&&document.elementFromPoint(r.left+r.width/2,r.top+r.height/2).closest('#tmr')!==null})()")
+            check('late at night the calendar says that nothing more starts today and offers tomorrow', seen)
+            if seen:
+                q.locator('#tmr').click(); q.wait_for_timeout(800)
+                st = q.evaluate("""(()=>{const pills=[...document.querySelectorAll('#strip .dp')],i=pills.indexOf(document.querySelector('#strip .dp.first')),t=pills.indexOf(document.querySelector('#strip .dp.tdy')),
+                  d=document.querySelectorAll('.day')[i],f=d.querySelector('.body .ev'),c=document.querySelector('#cal').getBoundingClientRect(),r=f&&f.getBoundingClientRect();return [i-t,!f||(r.top>=c.top&&r.top<c.bottom)]})()""")
+                check('"See tomorrow" opens tomorrow, with its first event in view', st == [1, True], st)
+        cn.close()
+        cn, q = at(6, 10)
+        if q.evaluate("[...document.querySelectorAll('.day.today .body .ev')].some(b=>+b.dataset.a>370&&!b.classList.contains('cx'))"):
+            check('in the morning, with events still to come, that line is not shown', q.locator('#tmr').count() == 0)
+        cn.close()
+    except Exception as e:
+        check('the end-of-day line could be tested', False, str(e)[:160])
     check('no script errors', not errors, errors[:3])
     check('no missing files', not failed, failed[:5])
     p.screenshot(path='/tmp/flows-last.png')

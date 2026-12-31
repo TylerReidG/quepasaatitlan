@@ -18,6 +18,11 @@
   "photos/casa-curativa-3.jpg",
   "photos/casa-curativa.jpg"
  ],
+ "Casa Floresta": [
+  "photos/casa-floresta.jpg",
+  "photos/casa-floresta-2.jpg",
+  "photos/casa-floresta-3.jpg"
+ ],
  "Casa Surya": [
   "photos/casa-surya.jpg",
   "photos/casa-surya-2.jpg",
@@ -92,8 +97,17 @@
   "photos/love-probiotics.jpg",
   "photos/love-probiotics-2.jpg"
  ],
+ "Lush Atitlán": [
+  "photos/lush-atitlan-3.jpg",
+  "photos/lush-atitlan-2.jpg"
+ ],
  "Maestro Valley": [
   "photos/maestro-valley-2.jpg"
+ ],
+ "Nova Yoga": [
+  "photos/nova-yoga-2.jpg",
+  "photos/nova-yoga.jpg",
+  "photos/nova-yoga-3.jpg"
  ],
  "Sacha Center": [
   "photos/sacha-center.jpg"
@@ -101,9 +115,12 @@
  "Sarnai": [
   "photos/sarnai-rooftop-yoga.jpg"
  ],
+ "Shamana Yoga Retreat Center": [],
+ "Starry Mountain": [],
  "Starry Mountain / Aerial Atitlan": [],
  "The Seed Habitat": [
   "photos/the-seed-habitat.jpg",
   "photos/the-seed-habitat-2.jpg"
- ]
+ ],
+ "Trece Cielos": []
 }
