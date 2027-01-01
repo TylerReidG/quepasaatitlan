@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07.1700.echos-of-the-soul-voice-libe.shamana@quepasaatitla
+ n.com
+DTSTAMP:20270107T000000Z
+DTSTART:20270107T230000Z
+DTEND:20270108T000000Z
+SUMMARY:Echos of the Soul Voice Liberation Workshop
+LOCATION:Shamana\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Voice liberation workshop with Yuli Shafriri (Cloud of I) 
+ at Shamana\, San Marcos\, 17:00. Explores the connection to music\, vo
+ ice and expression.\nHost: Shamana\nhttps://www.instagram.com/shamana_
+ atitlan/\nhttps://quepasaatitlan.com/e/2027-01-07.1700.echos-of-the-so
+ ul-voice-libe.shamana/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
