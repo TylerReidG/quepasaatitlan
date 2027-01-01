@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16.1500.hatha-yoga.yoga-center-of@quepasaatitlan.com
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T210000Z
+DTEND:20270116T220000Z
+SUMMARY:Hatha Yoga
+LOCATION:Yoga Center of Atitlán\, San Marcos La Laguna\, Sololá\, Guat
+ emala
+DESCRIPTION:Hatha yoga for all levels\, Monday to Saturday. Donation o
+ f Q50 to Q100 a class. Reserve first by private message on their Insta
+ gram.\nHost: Yoga Center of Atitlán\nhttps://www.instagram.com/yogacen
+ terofatitlan/p/DgVMu_0BziC/\nhttps://quepasaatitlan.com/e/2027-01-16.1
+ 500.hatha-yoga.yoga-center-of/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
