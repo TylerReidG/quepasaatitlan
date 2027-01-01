@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-04.1030.ashtanga-primary-series.yoga-center-of@quepasaatit
+ lan.com
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T163000Z
+DTEND:20270104T173000Z
+SUMMARY:Ashtanga Primary Series
+LOCATION:Yoga Center of Atitlán\, San Marcos La Laguna\, Sololá\, Guat
+ emala
+DESCRIPTION:Ashtanga Primary Series\, Monday to Friday. Donation of Q5
+ 0 to Q100 a class. Reserve first by private message on their Instagram
+ .\nHost: Yoga Center of Atitlán\nhttps://www.instagram.com/yogacentero
+ fatitlan/reel/DgKsuBoRQSX/\nhttps://quepasaatitlan.com/e/2027-01-04.10
+ 30.ashtanga-primary-series.yoga-center-of/\nFrom Qué Pasa\, quepasaati
+ tlan.com
+END:VEVENT
+END:VCALENDAR

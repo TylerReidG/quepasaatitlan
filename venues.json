@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "venues": [
   {
    "name": "Eagle's Nest Atitlán",
@@ -88,8 +88,8 @@
    "capture": "Needs Instagram or a photo of their board",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 23 Dec 2026: no public timetable, no Instagram and no working website found. The only class time online is from 2009.",
-   "checked": "2026-12-23"
+   "note": "Looked on 1 Jan 2027: still no public timetable, no Instagram and no working website found. Only old articles and a listing for volunteers turn up. The only class time online is from 2009.",
+   "checked": "2027-01-01"
   },
   {
    "name": "Las Pirámides del Ka",
@@ -103,8 +103,8 @@
    "capture": "Text on its website (Moon Course page)",
    "status": "In the app, read automatically",
    "contact": "https://wa.me/50253184868",
-   "note": "Looked on 23 Dec 2026: its Moon Course page states yoga at 7 am, metaphysics at 10 am and meditation at 5 pm, Monday to Saturday, open to drop-ins. It gives no dates for the week of silence.",
-   "checked": "2026-12-23"
+   "note": "Looked on 1 Jan 2027: its Moon Course page still states yoga at 7 am, metaphysics at 10 am and meditation at 5 pm, Monday to Saturday, open to drop-ins. It gives no dates for the week of silence.",
+   "checked": "2027-01-01"
   },
   {
    "name": "Eden Holistic Retreat & Event Center",
@@ -133,8 +133,8 @@
    "capture": "WhatsApp group posts",
    "status": "In the app from WhatsApp posts only",
    "contact": "+57 321 4811451",
-   "note": "Looked on 23 Dec 2026: its site shows no current timetable; its two class pages look like 2024 or 2025 and were not used. Six Friday Tribe Day classes are listed from a WhatsApp post of 18 Dec 2026. They show from 26 Dec, because 25 Dec is its Christmas Tribe Day.",
-   "checked": "2026-12-23"
+   "note": "Looked on 1 Jan 2027: its home page shows no timetable, and its class and event pages could not be read this time. A search found no newer schedule. Six Friday Tribe Day classes are listed from a WhatsApp post of 18 Dec 2026.",
+   "checked": "2027-01-01"
   },
   {
    "name": "ELOA Atitlán",
@@ -778,8 +778,8 @@
    "capture": "Retreat dates as text on its website",
    "status": "In the app from WhatsApp posts only",
    "contact": "+33 6 50 19 31 31",
-   "note": "A programme held at Granja Tz'ikin twice a year. The immersion of 15 to 21 February 2027 is in the app.",
-   "checked": "2026-12-22"
+   "note": "A programme held at Granja Tz'ikin twice a year. Looked on 1 Jan 2027: its site still gives 15 to 21 February 2027 as the next immersion. It is in the app.",
+   "checked": "2027-01-01"
   },
   {
    "name": "Taiji Tao Temple (Taui Tao Temple)",
@@ -793,8 +793,8 @@
    "capture": "No schedule posted online; teachers announce their own classes",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 22 Dec 2026: no own page. Posters spell it Taui Tao Temple. A poster lists a Monday dance class here.",
-   "checked": "2026-12-22"
+   "note": "Looked on 1 Jan 2027: still no own page and no Instagram found under either spelling. Posters spell it Taui Tao Temple. A poster lists a Monday dance class here, and it is in the app.",
+   "checked": "2027-01-01"
   },
   {
    "name": "Moonfish",
@@ -808,8 +808,8 @@
    "capture": "No schedule posted online",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "Looked on 22 Dec 2026: a cafe on the main street. Posters name it as the meeting point for Spanish classes.",
-   "checked": "2026-12-22"
+   "note": "Looked on 1 Jan 2027: a cafe on the main street. Only travel listings found; no own page and no events or classes posted online. Posters name it as the meeting point for Spanish classes.",
+   "checked": "2027-01-01"
   },
   {
    "name": "Love - Sound Temple, Healing, Events & Training",
@@ -943,7 +943,7 @@
    "capture": "Instagram: posts",
    "status": "In the app from Instagram",
    "contact": "",
-   "note": "Two daily classes, Monday to Saturday, are in the app from its Instagram posts. Looked on 28 Dec 2026: no website and no other page with this name found by search.",
+   "note": "Three classes are in the app from its Instagram posts: Ashtanga on weekday mornings, and hatha and meditation Monday to Saturday. Looked on 28 Dec 2026: no website and no other page with this name found by search.",
    "checked": "2026-12-28"
   },
   {
@@ -956,9 +956,9 @@
    "maps_verified": false,
    "schedule": "https://www.instagram.com/atitlanbeachclub/",
    "capture": "Instagram: posts",
-   "status": "Missing: schedule is not online",
+   "status": "In the app from Instagram",
    "contact": "",
-   "note": "From the Instagram scan on 28 Dec 2026. A press article from April 2026 places it beside the main pier in Tzununá, with food, drinks and live music or DJs. Looked on 28 Dec 2026: no website and no dated events found.",
+   "note": "From the Instagram scan on 28 Dec 2026. A press article from April 2026 places it beside the main pier in Tzununá, with food, drinks and live music or DJs. No website found. Its dated events come from its Instagram posts.",
    "checked": "2026-12-28"
   },
   {
