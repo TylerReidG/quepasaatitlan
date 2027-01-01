@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.1400.aerial-for-all.gathering-gard@quepasaatitlan.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000Z
+DTEND:20270101T210000Z
+SUMMARY:Aerial for All
+LOCATION:Gathering Garden\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Friday Tribe Day aerial session with silks\, cloud swing\,
+  and lyra\; donation-based. Moved today to Gathering Garden because St
+ arry Mountain is refinishing the platform.\nHost: Aerial Atitlan\nhttp
+ s://quepasaatitlan.com/e/2027-01-01.1400.aerial-for-all.gathering-gard
+ /\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

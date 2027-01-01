@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01.1530.acro-for-all.gathering-gard@quepasaatitlan.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T213000Z
+DTEND:20270101T223000Z
+SUMMARY:Acro for All
+LOCATION:Gathering Garden\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Friday Tribe Day acro yoga and human pyramids\; donation-b
+ ased. Moved today to Gathering Garden because Starry Mountain is refin
+ ishing the platform.\nHost: Aerial Atitlan\nhttps://quepasaatitlan.com
+ /e/2027-01-01.1530.acro-for-all.gathering-gard/\nFrom Qué Pasa\, quepa
+ saatitlan.com
+END:VEVENT
+END:VCALENDAR

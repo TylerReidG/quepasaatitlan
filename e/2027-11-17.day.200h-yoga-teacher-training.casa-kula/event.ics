@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-17.day.200h-yoga-teacher-training.casa-kula@quepasaatitlan
+ .com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:200h Yoga Teacher Training
+LOCATION:Casa Kula\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:200h yoga teacher training\, November 17-December 8\, 2027
+ \, listed with the 300h training on the Casa Kula calendar.\nHost: Cas
+ a Kula\nhttps://www.instagram.com/p/DhbylDoDoo_/\nhttps://quepasaatitl
+ an.com/e/2027-11-17.day.200h-yoga-teacher-training.casa-kula/\nFrom Qu
+ é Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-18.day.wild-sacred-womban-retreat.casa-awanima@quepasaatit
+ lan.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Wild Sacred Womban Retreat
+LOCATION:Casa Awänímä\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Women's retreat\, Feb 18-23\, 2027\, with ceremonies\, som
+ atic healing and breathwork. Accommodation and meals included\; for 13
+  women.\nHost: @wild.woman.medicine with Paulina and Alixe\nhttps://ww
+ w.instagram.com/p/Dgu92WeBq0e/\nhttps://quepasaatitlan.com/e/2027-02-1
+ 8.day.wild-sacred-womban-retreat.casa-awanima/\nFrom Qué Pasa\, quepas
+ aatitlan.com
+END:VEVENT
+END:VCALENDAR
