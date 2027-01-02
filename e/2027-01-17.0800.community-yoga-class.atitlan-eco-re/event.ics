@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-17.0800.community-yoga-class.atitlan-eco-re@quepasaatitlan
+ .com
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T140000Z
+DTEND:20270117T150000Z
+SUMMARY:Community Yoga Class
+LOCATION:Atitlan Eco Retreat\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:With Paras. Free community class. From their weekly schedu
+ le on Instagram.\nPrice: Free\nHost: Atitlan Eco Retreat\nhttps://www.
+ instagram.com/stories/highlights/18091915403523814/\nhttps://quepasaat
+ itlan.com/e/2027-01-17.0800.community-yoga-class.atitlan-eco-re/\nFrom
+  Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
