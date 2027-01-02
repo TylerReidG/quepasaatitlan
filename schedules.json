@@ -3085,7 +3085,7 @@
     "tue"
    ],
    "start": "17:00",
-   "end": "18:45",
+   "end": "18:15",
    "price_q": 125,
    "link": "https://www.instagram.com/atitlanecoretreat/",
    "contact": "+49 157 50393936",
@@ -3133,24 +3133,6 @@
    "host": "Atitlan Eco Retreat",
    "place": "Atitlan Eco Retreat",
    "town": "Tzununá",
-   "title": "Move Into Being Dance Class",
-   "type": "dance",
-   "days": [
-    "wed"
-   ],
-   "start": "15:00",
-   "end": "17:00",
-   "price_q": 120,
-   "link": "https://www.instagram.com/atitlanecoretreat/",
-   "contact": "+502 4101 6627",
-   "blurb": "With Lia",
-   "description": "With Lia. From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat"
-  },
-  {
-   "host": "Atitlan Eco Retreat",
-   "place": "Atitlan Eco Retreat",
-   "town": "Tzununá",
    "title": "Hatha-Vinyasa Flow",
    "type": "yoga",
    "days": [
@@ -3181,25 +3163,6 @@
    "contact": "+502 4101 6627",
    "blurb": "With Erin",
    "description": "With Erin. From their weekly schedule on Instagram.",
-   "source": "Instagram @atitlanecoretreat"
-  },
-  {
-   "host": "Atitlan Eco Retreat",
-   "place": "Atitlan Eco Retreat",
-   "town": "Tzununá",
-   "title": "New Year's Yoga Flow",
-   "type": "yoga",
-   "date": "2027-01-01",
-   "days": [
-    "fri"
-   ],
-   "start": "07:30",
-   "end": "09:00",
-   "price_q": 100,
-   "link": "https://www.instagram.com/stories/highlights/18091915403523814/",
-   "contact": "+502 4101 6627",
-   "blurb": "New Year's Day class with Livvy",
-   "description": "With Livvy. A special class for New Year's Day. From their weekly schedule on Instagram.",
    "source": "Instagram @atitlanecoretreat"
   },
   {
@@ -3563,6 +3526,24 @@
    "source": "Instagram @keficollective_"
   },
   {
+   "host": "KEFI Collective",
+   "place": "KEFI Collective",
+   "town": "San Marcos",
+   "title": "Sky Awakening Aerial Dance & Pole",
+   "type": "dance",
+   "days": [
+    "thu"
+   ],
+   "start": "14:00",
+   "end": "15:30",
+   "price_q": 200,
+   "link": "https://www.instagram.com/p/DheWNe4hMLf/",
+   "contact": "+502 4571 9999",
+   "blurb": "With Kaleesa & Karla",
+   "description": "Aerial dance and pole class with Kaleesa and Karla. At the Gathering Garden, inside Unicorn Reborn. Message KEFI on WhatsApp to reserve.",
+   "source": "Instagram @keficollective_"
+  },
+  {
    "host": "LavaLove Cacao",
    "place": "LavaLove Cacao",
    "town": "San Marcos",
@@ -3578,10 +3559,7 @@
    "contact": "https://www.instagram.com/lavalovecacao/",
    "blurb": "Weekly cacao ceremony at the shop",
    "description": "Friday cacao ceremony at the LavaLove Cacao shop. Sign in from 9:50 am. Q250, cash or card. No reservation needed.",
-   "source": "lavalovecacao.com",
-   "cancelled": [
-    "2027-01-01"
-   ]
+   "source": "lavalovecacao.com"
   },
   {
    "host": "LavaLove Cacao",
@@ -3932,7 +3910,7 @@
    "blurb": "With Tana",
    "description": "With Tana. Part of the Friday Tribe Day. By donation.",
    "source": "WhatsApp events group",
-   "seen": "2026-12-18",
+   "seen": "2027-01-01",
    "valid_from": "2026-12-26"
   },
   {
@@ -3952,7 +3930,7 @@
    "blurb": "With Louise",
    "description": "With Louise. Strength and flexibility training, part of the Friday Tribe Day. By donation.",
    "source": "WhatsApp events group",
-   "seen": "2026-12-18",
+   "seen": "2027-01-01",
    "valid_from": "2026-12-26"
   },
   {
@@ -3972,7 +3950,7 @@
    "blurb": "Silks, cloud swing and lyra, all levels",
    "description": "An aerial session on silks, cloud swing and lyra for all levels, part of the Friday Tribe Day. By donation.",
    "source": "WhatsApp events group",
-   "seen": "2026-12-18",
+   "seen": "2027-01-01",
    "valid_from": "2026-12-26"
   },
   {
@@ -3992,7 +3970,7 @@
    "blurb": "Acro yoga and human pyramids",
    "description": "Acro yoga, acro dance and human pyramids for all levels, part of the Friday Tribe Day. By donation.",
    "source": "WhatsApp events group",
-   "seen": "2026-12-18",
+   "seen": "2027-01-01",
    "valid_from": "2026-12-26"
   },
   {
@@ -4012,7 +3990,7 @@
    "blurb": "Open training, chess and movement",
    "description": "Open-air community jam and training, with a chess club and movement. Free, donations welcome. Children and families are welcome.",
    "source": "WhatsApp events group",
-   "seen": "2026-12-18",
+   "seen": "2027-01-01",
    "valid_from": "2026-12-26"
   },
   {
@@ -4032,7 +4010,7 @@
    "blurb": "Community fire circle",
    "description": "A community fire circle above Starry Mountain, part of the Friday Tribe Day. By donation.",
    "source": "WhatsApp events group",
-   "seen": "2026-12-18",
+   "seen": "2027-01-01",
    "valid_from": "2026-12-26"
   },
   {
@@ -4256,7 +4234,7 @@
    "blurb": "Weekly open mic with live music",
    "description": "Weekly open mic with live music. No cover: buy a drink. Musicians and artists are welcome to play.",
    "source": "WhatsApp events group",
-   "seen": "2026-12-28"
+   "seen": "2027-01-01"
   },
   {
    "host": "Eco Hotel La Paz",

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "venues": [
   {
    "name": "Eagle's Nest Atitlán",
@@ -148,8 +148,8 @@
    "capture": "WhatsApp group posts",
    "status": "In the app from WhatsApp posts only",
    "contact": "",
-   "note": "Looked on 23 Dec 2026: a hostel on the main street. No own website; no schedule could be read online. Its events come from WhatsApp posts.",
-   "checked": "2026-12-23"
+   "note": "Looked on 2 Jan 2027: a hostel on the main street. A hostel booking site lists it there and names no regular events. No own website; no schedule could be read online. Its events come from WhatsApp posts.",
+   "checked": "2027-01-02"
   },
   {
    "name": "La Sagrada",
@@ -163,8 +163,8 @@
    "capture": "WhatsApp group posts",
    "status": "In the app from WhatsApp posts only",
    "contact": "",
-   "note": "Looked on 23 Dec 2026: no website, and its Instagram could not be opened. No music night could be confirmed online. Its events come from WhatsApp posts.",
-   "checked": "2026-12-23"
+   "note": "Looked on 2 Jan 2027: still no website, and a search found no page with its music nights. Its events come from WhatsApp posts.",
+   "checked": "2027-01-02"
   },
   {
    "name": "Casa Floresta (Sound Ceremony)",
@@ -178,8 +178,8 @@
    "capture": "Dated lists on its website: weekly offerings page and calendar",
    "status": "In the app, read automatically",
    "contact": "",
-   "note": "Looked on 23 Dec 2026: its site lists dated sound ceremonies, chanting concerts, voice workshops and breathwork for 2027. These are in the app. Retreats with lodging are left out.",
-   "checked": "2026-12-23"
+   "note": "Looked on 2 Jan 2027: its public offerings page lists dated sound ceremonies, chanting concerts and voice workshops up to May 2027. These are in the app; sound ceremonies on 28 April and 26 May were added. Retreats with lodging are left out.",
+   "checked": "2027-01-02"
   },
   {
    "name": "Maestro Valley",
@@ -193,8 +193,8 @@
    "capture": "Instagram: highlight, stories; also WhatsApp group posts",
    "status": "In the app from Instagram",
    "contact": "",
-   "note": "Looked on 23 Dec 2026: its site has no classes or calendar page, only a retreat on 8 to 13 March 2027. The yoga master class comes from an older Instagram highlight and is not confirmed on the site. The yoga master class was taken off on 28 Dec 2026: the Instagram scan no longer counts it as current.",
-   "checked": "2026-12-23"
+   "note": "Looked on 2 Jan 2027: its site could not be opened this time, and a search found no class schedule. On 23 Dec 2026 its site had no classes or calendar page, only a retreat on 8 to 13 March 2027. The yoga master class was taken off on 28 Dec 2026: the Instagram scan no longer counts it as current.",
+   "checked": "2027-01-02"
   },
   {
    "name": "Santé Atitlán",
@@ -823,8 +823,8 @@
    "capture": "No schedule posted online",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "From the Instagram scan, which found it on Google Maps. Looked on 23 Dec 2026: no own page and no listing found under this name. Town not confirmed.",
-   "checked": "2026-12-23"
+   "note": "From the Instagram scan, which found it on Google Maps. Looked on 2 Jan 2027: still no own page and no listing found under this name. Town not confirmed.",
+   "checked": "2027-01-02"
   },
   {
    "name": "Magic Beans House",
@@ -838,8 +838,8 @@
    "capture": "No schedule posted online; sessions by arrangement",
    "status": "Missing: schedule is not online",
    "contact": "",
-   "note": "From the Instagram scan, which found it on Google Maps. Looked on 23 Dec 2026: travel listings place it in San Marcos and describe fire ceremonies and private sessions by arrangement. No own website found.",
-   "checked": "2026-12-23"
+   "note": "From the Instagram scan, which found it on Google Maps. Looked on 2 Jan 2027: no own website or schedule found. Earlier, travel listings placed it in San Marcos and described fire ceremonies and private sessions by arrangement.",
+   "checked": "2027-01-02"
   },
   {
    "name": "Ixb'alamkej Center",
