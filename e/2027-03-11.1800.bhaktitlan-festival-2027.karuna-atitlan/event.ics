@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-11.1800.bhaktitlan-festival-2027.karuna-atitlan@quepasaati
+ tlan.com
+DTSTAMP:20270311T000000Z
+DTSTART:20270312T000000Z
+DTEND:20270312T010000Z
+SUMMARY:Bhaktitlan Festival 2027
+LOCATION:Karuna Atitlán\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Bhaktitlan festival\, Mar 11-14\, 2027\, Karuna Atitlán\, 
+ Tzununá. Headlining Ananda Das\, with Karuna Kirtan Collective\, Mysti
+ cal Yoga Farm and Sounds of Bhakti. $100 early bird before Dec 26\, $1
+ 50 after\nHost: Karuna Atitlán\nhttps://www.karunaatitlan.com/offering
+ s/bhaktitlan-festival-2027\nhttps://quepasaatitlan.com/e/2027-03-11.18
+ 00.bhaktitlan-festival-2027.karuna-atitlan/\nFrom Qué Pasa\, quepasaat
+ itlan.com
+END:VEVENT
+END:VCALENDAR

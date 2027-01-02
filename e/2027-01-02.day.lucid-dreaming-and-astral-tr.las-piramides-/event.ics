@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02.day.lucid-dreaming-and-astral-tr.las-piramides-@quepasa
+ atitlan.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Lucid Dreaming and Astral Travel Week
+LOCATION:Las Pirámides del Ka\, San Marcos La Laguna\, Sololá\, Guatem
+ ala
+DESCRIPTION:Week starting Jan 2 on lucid dreaming\, astral travel\, me
+ ditation and metaphysics. Daily yoga\, metaphysics and meditation in S
+ panish and English. Individual classes sold separately.\nHost: Las Pir
+ ámides del Ka\nhttps://www.instagram.com/laspiramidesdelka/p/Dhs0OYeSE
+ y9/\nhttps://quepasaatitlan.com/e/2027-01-02.day.lucid-dreaming-and-as
+ tral-tr.las-piramides-/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03.1600.gaia-ecstatic-dance-special-.gaia-dance-tem@quepas
+ aatitlan.com
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T220000Z
+DTEND:20270103T230000Z
+SUMMARY:Gaia Ecstatic Dance: Special Musical Journey
+LOCATION:Gaia Dance Temple\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Doors 16:00\, opening circle 16:20\; Yonder 16:30\, DTO 18
+ :00\, Cloud of I 19:30 with Yuli Shafiri and Nadav Fast on violin. Q10
+ 0\; Q50 for Guatemalans.\nPrice: Q100\nHost: Gaia Dance Temple\nhttps:
+ //www.instagram.com/gaiadancetemple/p/Dhs9Op-o1d0/\nhttps://quepasaati
+ tlan.com/e/2027-01-03.1600.gaia-ecstatic-dance-special-.gaia-dance-tem
+ /\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

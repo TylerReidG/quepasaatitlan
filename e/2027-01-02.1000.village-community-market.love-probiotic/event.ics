@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02.1000.village-community-market.love-probiotic@quepasaati
+ tlan.com
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T160000Z
+DTEND:20270102T200000Z
+SUMMARY:Village Community Market
+LOCATION:Love Probiotics\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Community makers market with Fungi Academy\, first and thi
+ rd Saturdays\, 10:00-14:00. Crafts\, food\, music\, raffle and free sw
+ ap table. Handmade journals sold by a vendor. Keep pets at home.\nHost
+ : Love Probiotics\nhttps://www.instagram.com/loveprobiotics/\nhttps://
+ quepasaatitlan.com/e/2027-01-02.1000.village-community-market.love-pro
+ biotic/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

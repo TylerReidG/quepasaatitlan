@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-15.day.return-to-your-feminine-retr.maestro-valley@quepasa
+ atitlan.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Return To Your Feminine Retreat
+LOCATION:Maestro Valley\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Women's wellness retreat with Sedona Holzinger\, Nov 15-19
+ \, 2027\, at Maestro Valley. Bunk rooms from $2\,700.\nHost: Biocultur
+ e Retreats\nhttps://www.biocultureretreats.com/apply?retreat=return-to
+ -your-feminine-2026-11\nhttps://quepasaatitlan.com/e/2027-11-15.day.re
+ turn-to-your-feminine-retr.maestro-valley/\nFrom Qué Pasa\, quepasaati
+ tlan.com
+END:VEVENT
+END:VCALENDAR

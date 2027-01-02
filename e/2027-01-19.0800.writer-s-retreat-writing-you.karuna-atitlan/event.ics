@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-19.0800.writer-s-retreat-writing-you.karuna-atitlan@quepas
+ aatitlan.com
+DTSTAMP:20270119T000000Z
+DTSTART:20270119T140000Z
+DTEND:20270119T150000Z
+SUMMARY:Writer's Retreat: Writing Your Dreams True
+LOCATION:Karuna Atitlán\, Tzununá\, Sololá\, Guatemala
+DESCRIPTION:Writing retreat starting Jan 19\, 2027 at Karuna Atitlán\;
+  website lists ending as Jan 23 or Jan 24. Includes accommodation\, me
+ als\, yoga and feedback. $1\,250.\nHost: Luke and Daithi\nhttps://www.
+ karunaatitlan.com/schedule/940cdafa-02f1-4da7-ad58-fe5ea2cc8fce_180036
+ 7200\nhttps://quepasaatitlan.com/e/2027-01-19.0800.writer-s-retreat-wr
+ iting-you.karuna-atitlan/\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR

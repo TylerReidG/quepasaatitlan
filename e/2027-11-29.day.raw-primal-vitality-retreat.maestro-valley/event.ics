@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-29.day.raw-primal-vitality-retreat.maestro-valley@quepasaa
+ titlan.com
+DTSTAMP:20271129T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Raw Primal Vitality Retreat
+LOCATION:Maestro Valley\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Five-day wellness retreat with Christian Van Camp\, Nov 29
+ -Dec 3\, 2027\, at Maestro Valley. Shared bunk rooms from $2\,700.\nHo
+ st: Christian Van Camp\, Bioculture Retreats\nhttps://www.bioculturere
+ treats.com/apply?retreat=raw-primal-vitality-2026-11\nhttps://quepasaa
+ titlan.com/e/2027-11-29.day.raw-primal-vitality-retreat.maestro-valley
+ /\nFrom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
