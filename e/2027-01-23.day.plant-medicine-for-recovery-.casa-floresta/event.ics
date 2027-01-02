@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Que Pasa//quepasaatitlan.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23.day.plant-medicine-for-recovery-.casa-floresta@quepasaa
+ titlan.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Plant Medicine for Recovery Retreat
+LOCATION:Casa Floresta\, San Marcos La Laguna\, Sololá\, Guatemala
+DESCRIPTION:Plant medicine for recovery retreat\, January 23-28\, 2027
+ \, at Casa Floresta. 3 rooms left. Shared room $2\,050 each\, private 
+ room $2\,550 each. Book with a friend by Jan 10.\nHost: Casa Floresta\
+ nhttps://www.instagram.com/casaflorestaretreats/\nhttps://quepasaatitl
+ an.com/e/2027-01-23.day.plant-medicine-for-recovery-.casa-floresta/\nF
+ rom Qué Pasa\, quepasaatitlan.com
+END:VEVENT
+END:VCALENDAR
